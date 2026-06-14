@@ -1,0 +1,951 @@
+destination_type,trip_type,main_transport,accommodation_type,origin_country,destination_country,trip_duration_days,num_travelers,traveler_age,annual_income_tier,advance_booking_days,season,num_activities,dining_out_days,shopping_trips,has_travel_insurance,loyalty_program_member,first_time_visitor,travel_agent_used,visa_cost_usd,flight_cost_usd,accommodation_cost_usd,total_spend_usd
+Historical,Couple,Airplane,Resort,India,Thailand,13.0,2.0,18.0,Upper-Middle,162.0,Shoulder,17.0,3.0,15.0,1.0,1.0,0.0,1.0,,1948.0,,30012.0
+,Business,Motorcycle,3-Star Hotel,UK,UAE,40.0,2.0,67.0,Low,338.0,,13.0,41.0,14.0,0.0,0.0,,0.0,0.0,4437.0,2562.0,32125.0
+,Backpacker,Bus,Camping,Japan,Italy,5.0,6.0,63.0,Upper-Middle,96.0,Shoulder,14.0,41.0,16.0,1.0,0.0,0.0,0.0,0.0,,319.0,155427.38336310856
+Wildlife,Backpacker,Train,Motel,USA,Spain,7.0,1.0,67.0,High,,Shoulder,11.0,48.0,7.0,,1.0,0.0,0.0,20.0,2646.0,8173.0,23287.0
+,,Airplane,3-Star Hotel,China,France,58.0,6.0,,Ultra-High,352.0,Festive,17.0,44.0,18.0,0.0,0.0,1.0,1.0,,394.0,4967.0,5990.0
+Historical,Solo,Airplane,Camping,Japan,USA,4.0,1.0,48.0,Upper-Middle,316.0,Peak,19.0,59.0,12.0,0.0,0.0,0.0,0.0,300.0,2458.0,7849.0,37551.0
+beach ,Family,Car,Resort,Japan,France,23.0,5.0,66.0,Middle,306.0,Off-Peak,19.0,9.0,5.0,1.0,0.0,0.0,0.0,300.0,381.0,2834.0,14711.0
+Mountain,Business,Airplane,Motel,USA,Italy,18.0,3.0,23.0,Upper-Middle,148.0,,2.0,39.0,11.0,1.0,1.0,,0.0,,4190.0,,31729.0
+Mountain,,Airplane,Hostel,Australia,Morocco,37.0,6.0,47.0,Low,28.0,Peak,1.0,54.0,16.0,0.0,0.0,0.0,0.0,300.0,2219.0,5015.0,48080.0
+wildlife,,,Camping,Canada,UAE,39.0,3.0,63.0,High,193.0,Shoulder,2.0,4.0,18.0,0.0,0.0,0.0,0.0,,587.0,697.0,44838.0
+MOUNTAIN,Backpacker,Cruise Ship,Hostel,Japan,,50.0,6.0,64.0,Ultra-High,130.0,Festive,3.0,59.0,,1.0,0.0,1.0,1.0,200.0,2128.0,8481.0,37666.0
+Cultural,Luxury,Motorcycle,4-Star Hotel,,Maldives,2.0,7.0,50.0,Middle,342.0,Festive,8.0,25.0,13.0,1.0,0.0,0.0,,150.0,1067.0,3246.0,28846.0
+Mountain,Couple,Car,5-Star Hotel,China,France,15.0,7.0,39.0,Upper-Middle,,Shoulder,13.0,16.0,12.0,0.0,1.0,0.0,,0.0,3631.0,5258.0,39987.0
+Wellness,Solo,Car,4-Star Hotel,China,USA,,2.0,45.0,Low,144.0,Festive,15.0,,11.0,1.0,0.0,0.0,,150.0,3411.0,1730.0,8447.0
+Beach,Backpacker,Bus,Motel,India,UAE,43.0,7.0,64.0,Ultra-High,107.0,Peak,14.0,51.0,7.0,0.0,0.0,0.0,,0.0,2556.0,2764.0,45371.0
+,Luxury,,Motel,USA,Maldives,,3.0,30.0,High,1.0,Off-Peak,,,0.0,0.0,0.0,1.0,0.0,300.0,4522.0,860.0,24786.0
+,Luxury,Airplane,,UK,Maldives,16.0,7.0,62.0,Low,89.0,Shoulder,16.0,,10.0,1.0,1.0,,1.0,200.0,4131.0,9095.0,30492.0
+culinary ,Educational,Train,Camping,Canada,Thailand,,,68.0,Low,37.0,Off-Peak,11.0,24.0,1.0,1.0,0.0,1.0,0.0,0.0,4080.0,9935.0,10785.0
+City,Business,Motorcycle,Resort,,USA,,7.0,55.0,High,,Off-Peak,1.0,13.0,4.0,1.0,0.0,1.0,1.0,200.0,,,42734.0
+Historical,Educational,Airplane,,China,UAE,54.0,4.0,22.0,High,290.0,,3.0,52.0,4.0,1.0,1.0,0.0,0.0,0.0,1322.0,8821.0,14941.0
+beach ,Educational,Airplane,5-Star Hotel,France,Thailand,,5.0,57.0,Low,297.0,Shoulder,6.0,25.0,,1.0,0.0,0.0,1.0,20.0,3536.0,383.0,8986.0
+CULTURAL,Couple,,4-Star Hotel,,USA,2.0,3.0,30.0,High,331.0,Shoulder,6.0,55.0,8.0,1.0,0.0,1.0,,0.0,2423.0,,48143.0
+Culinary,Solo,Airplane,Camping,Canada,Italy,5.0,4.0,67.0,Middle,,,3.0,26.0,16.0,0.0,1.0,0.0,0.0,200.0,1785.0,7095.0,37927.0
+Wildlife,Group Tour,Cruise Ship,4-Star Hotel,Australia,USA,11.0,1.0,41.0,Upper-Middle,306.0,Festive,18.0,19.0,6.0,1.0,1.0,0.0,0.0,50.0,3280.0,1264.0,24003.0
+Culinary,Educational,Car,,Germany,Spain,56.0,7.0,37.0,Ultra-High,147.0,Off-Peak,18.0,33.0,,,0.0,0.0,0.0,300.0,2441.0,777.0,23019.0
+Adventure,Backpacker,Motorcycle,Motel,USA,Japan,59.0,6.0,31.0,Upper-Middle,10.0,Shoulder,14.0,50.0,19.0,0.0,0.0,0.0,1.0,50.0,233.0,5870.0,37472.0
+Beach,,Train,3-Star Hotel,India,UAE,20.0,4.0,,High,210.0,Peak,,46.0,6.0,1.0,1.0,,1.0,50.0,2868.0,2742.0,40860.0
+Adventure,Educational,Cruise Ship,Airbnb,UK,,54.0,6.0,28.0,Ultra-High,55.0,Peak,4.0,53.0,18.0,0.0,1.0,,0.0,,2814.0,5824.0,37526.0
+beach ,Business,Car,Airbnb,UK,Maldives,32.0,7.0,,Low,289.0,,16.0,26.0,0.0,0.0,1.0,0.0,0.0,50.0,1376.0,6954.0,26270.0
+Cultural,Solo,Motorcycle,Airbnb,Japan,France,1.0,5.0,26.0,Middle,,Shoulder,10.0,28.0,11.0,0.0,1.0,0.0,0.0,20.0,4386.0,7950.0,288804.1407698995
+Wellness,Solo,Motorcycle,,USA,,40.0,7.0,,Upper-Middle,,Peak,11.0,27.0,,1.0,1.0,0.0,1.0,0.0,2046.0,2710.0,35168.0
+City,Business,Motorcycle,Motel,,Italy,55.0,,47.0,Upper-Middle,125.0,Festive,3.0,14.0,1.0,0.0,0.0,0.0,1.0,100.0,1190.0,7897.0,29520.0
+Beach,,Motorcycle,5-Star Hotel,USA,Maldives,22.0,2.0,,High,319.0,Festive,12.0,23.0,15.0,0.0,0.0,0.0,1.0,200.0,2061.0,1874.0,43886.0
+adventure,Solo,Train,3-Star Hotel,Canada,,,3.0,27.0,High,171.0,Shoulder,5.0,29.0,15.0,0.0,,1.0,0.0,200.0,,7097.0,8003.0
+Culinary,Business,Airplane,3-Star Hotel,USA,France,55.0,5.0,23.0,Low,268.0,Festive,10.0,9.0,13.0,0.0,0.0,0.0,1.0,50.0,3975.0,9925.0,33057.0
+Beach,Group Tour,Motorcycle,Motel,UK,Thailand,11.0,2.0,57.0,High,38.0,Peak,9.0,16.0,8.0,1.0,1.0,0.0,1.0,300.0,,,35687.0
+Cultural,Luxury,Airplane,Hostel,Australia,Greece,51.0,3.0,35.0,Middle,138.0,Shoulder,5.0,13.0,19.0,,1.0,0.0,0.0,,4214.0,6541.0,2379.0
+Religious,,Motorcycle,Camping,India,Italy,24.0,1.0,55.0,Middle,181.0,,8.0,51.0,16.0,1.0,1.0,,0.0,50.0,3160.0,786.0,3257.0
+Culinary,Luxury,Cruise Ship,Hostel,India,UAE,26.0,5.0,64.0,Low,257.0,Festive,2.0,47.0,9.0,0.0,1.0,0.0,0.0,100.0,3456.0,5990.0,8740.0
+,Business,Motorcycle,Motel,Brazil,Maldives,38.0,3.0,23.0,,312.0,Peak,2.0,31.0,10.0,1.0,0.0,1.0,0.0,200.0,1153.0,8782.0,25601.0
+City,Couple,Car,Motel,France,Spain,57.0,,47.0,Low,260.0,Festive,,,3.0,0.0,0.0,1.0,1.0,200.0,4705.0,4530.0,8037.0
+histrocal,Family,Car,,China,Spain,3.0,6.0,48.0,Ultra-High,192.0,Festive,8.0,56.0,,0.0,1.0,0.0,0.0,100.0,1474.0,1624.0,28464.0
+Historical,Luxury,Car,Hostel,USA,Spain,55.0,,42.0,Upper-Middle,,Off-Peak,19.0,34.0,,1.0,1.0,1.0,0.0,200.0,4296.0,5421.0,33464.0
+Mountain,Couple,,Camping,Brazil,Thailand,31.0,5.0,47.0,Low,225.0,Festive,,4.0,18.0,1.0,,1.0,0.0,20.0,4758.0,699.0,6604.0
+Historical,Couple,Airplane,3-Star Hotel,India,Greece,14.0,2.0,63.0,Low,177.0,,2.0,48.0,19.0,1.0,0.0,0.0,0.0,50.0,1857.0,,17493.0
+culinary ,Couple,Cruise Ship,3-Star Hotel,France,Japan,6.0,1.0,36.0,Upper-Middle,152.0,Peak,3.0,5.0,,1.0,0.0,1.0,0.0,,1842.0,9760.0,17009.0
+Beach,Group Tour,Motorcycle,Motel,Australia,UAE,33.0,6.0,19.0,Low,330.0,Shoulder,5.0,46.0,12.0,0.0,1.0,1.0,0.0,20.0,1800.0,,26373.0
+Beach,Luxury,Cruise Ship,5-Star Hotel,France,Greece,20.0,6.0,64.0,Upper-Middle,164.0,,10.0,7.0,6.0,1.0,0.0,0.0,1.0,50.0,,2097.0,43075.0
+Wellness,Business,Motorcycle,Hostel,Canada,Morocco,29.0,7.0,22.0,Middle,53.0,Festive,12.0,46.0,,1.0,1.0,1.0,0.0,100.0,513.0,8880.0,8681.0
+CULTURAL,,Motorcycle,4-Star Hotel,Canada,Japan,31.0,7.0,23.0,High,,Festive,9.0,9.0,13.0,0.0,1.0,0.0,0.0,200.0,995.0,4404.0,28989.0
+Religious,,Airplane,,Canada,Thailand,35.0,7.0,46.0,Low,237.0,Peak,10.0,14.0,3.0,1.0,1.0,1.0,1.0,100.0,4331.0,4211.0,4839.0
+City,Family,Motorcycle,Motel,Germany,Spain,46.0,2.0,49.0,High,349.0,,8.0,56.0,0.0,1.0,0.0,1.0,0.0,50.0,917.0,802.0,1192.0
+CULTURAL,Couple,Bus,Resort,France,Morocco,30.0,6.0,69.0,Upper-Middle,,Shoulder,,18.0,11.0,0.0,,1.0,0.0,300.0,4865.0,6869.0,23062.0
+Wellness,Backpacker,Airplane,,USA,Japan,51.0,,44.0,High,38.0,Festive,11.0,54.0,14.0,1.0,0.0,0.0,1.0,,1548.0,7994.0,30222.0
+City,Backpacker,Car,3-Star Hotel,USA,,28.0,,62.0,,203.0,Festive,16.0,21.0,0.0,0.0,0.0,,0.0,50.0,429.0,,40189.0
+histrocal,Business,Train,5-Star Hotel,,Greece,,3.0,53.0,Middle,238.0,Festive,15.0,10.0,19.0,0.0,0.0,1.0,1.0,200.0,,,406.0
+City,Backpacker,Airplane,Airbnb,China,Italy,47.0,3.0,63.0,High,31.0,Off-Peak,,2.0,,1.0,1.0,,,150.0,459.0,810.0,170621.3411758719
+religious,,Airplane,5-Star Hotel,Japan,France,8.0,,35.0,Low,140.0,Festive,10.0,49.0,14.0,1.0,1.0,1.0,0.0,0.0,,1732.0,33030.0
+Culinary,Business,Car,3-Star Hotel,USA,UAE,,2.0,24.0,Middle,280.0,Festive,16.0,29.0,16.0,0.0,0.0,,1.0,300.0,2327.0,494.0,39161.0
+Religious,Solo,Train,3-Star Hotel,France,Maldives,35.0,,,Ultra-High,342.0,Peak,11.0,6.0,3.0,0.0,1.0,1.0,0.0,150.0,4898.0,5422.0,30036.0
+beach ,Couple,Cruise Ship,Airbnb,Australia,UAE,30.0,3.0,69.0,High,5.0,Off-Peak,13.0,29.0,5.0,0.0,1.0,0.0,,0.0,1435.0,7156.0,26176.0
+CITY,Business,Cruise Ship,4-Star Hotel,China,Japan,17.0,2.0,66.0,Ultra-High,84.0,Shoulder,19.0,,4.0,,1.0,1.0,0.0,150.0,,,35839.0
+,Backpacker,Airplane,Resort,India,Japan,25.0,3.0,73.0,Low,175.0,Shoulder,12.0,27.0,10.0,1.0,1.0,,,20.0,2247.0,4797.0,22398.0
+,Educational,Train,,India,Spain,34.0,7.0,33.0,Ultra-High,112.0,Peak,4.0,11.0,11.0,1.0,,0.0,0.0,20.0,385.0,,90144.95417791877
+Mountain,Educational,Cruise Ship,3-Star Hotel,Japan,UAE,20.0,6.0,68.0,,,Festive,11.0,25.0,3.0,1.0,0.0,1.0,0.0,20.0,171.0,3627.0,8735.0
+Cultural,Group Tour,Bus,3-Star Hotel,France,,21.0,5.0,50.0,,44.0,Off-Peak,,49.0,2.0,0.0,1.0,1.0,0.0,200.0,4644.0,5947.0,46002.0
+Wildlife,Business,Motorcycle,Airbnb,Germany,France,,5.0,51.0,Middle,350.0,Festive,12.0,50.0,,0.0,0.0,0.0,0.0,300.0,3140.0,6753.0,10224.0
+City,Luxury,Cruise Ship,Resort,Canada,France,28.0,5.0,34.0,Upper-Middle,290.0,Off-Peak,3.0,12.0,5.0,0.0,1.0,1.0,1.0,0.0,2790.0,7256.0,47005.0
+City,,Train,,Australia,Thailand,37.0,3.0,42.0,Low,,Off-Peak,2.0,,19.0,1.0,,,0.0,0.0,2945.0,1094.0,20863.0
+Wildlife,Couple,Bus,4-Star Hotel,China,USA,40.0,5.0,74.0,Ultra-High,147.0,Peak,1.0,25.0,6.0,0.0,0.0,0.0,0.0,50.0,715.0,2189.0,19327.0
+Wildlife,Business,Motorcycle,3-Star Hotel,Germany,Spain,43.0,3.0,,Middle,326.0,Shoulder,12.0,49.0,,1.0,0.0,0.0,0.0,200.0,1697.0,157.0,34266.0
+wellness,Group Tour,Motorcycle,Camping,USA,Greece,45.0,6.0,49.0,Upper-Middle,336.0,Peak,6.0,5.0,12.0,1.0,1.0,,0.0,300.0,,,42812.0
+Wildlife,Family,Train,3-Star Hotel,Australia,USA,50.0,2.0,21.0,Upper-Middle,,Peak,10.0,55.0,,0.0,1.0,1.0,0.0,150.0,3135.0,6909.0,4329.0
+Beach,Solo,Motorcycle,Motel,Brazil,UAE,47.0,1.0,60.0,Upper-Middle,119.0,Peak,,47.0,18.0,0.0,0.0,0.0,0.0,300.0,,4407.0,12296.0
+Mountain,,Car,,Canada,Morocco,36.0,7.0,65.0,Ultra-High,341.0,Shoulder,13.0,44.0,9.0,1.0,0.0,0.0,0.0,50.0,557.0,4679.0,15600.0
+City,Backpacker,Bus,Airbnb,Japan,Italy,,2.0,19.0,Ultra-High,319.0,,4.0,44.0,11.0,0.0,1.0,0.0,,150.0,3945.0,3644.0,49593.0
+CULINARY,Family,Bus,4-Star Hotel,Japan,Greece,59.0,2.0,,High,97.0,Festive,7.0,,18.0,1.0,0.0,0.0,0.0,150.0,,1282.0,12948.0
+Cultural,Couple,Train,Motel,USA,Maldives,49.0,5.0,24.0,Ultra-High,52.0,Off-Peak,,36.0,,0.0,,0.0,0.0,20.0,,604.0,5537.0
+Beach,,Cruise Ship,,Australia,Japan,31.0,4.0,30.0,Low,314.0,Off-Peak,5.0,37.0,0.0,0.0,1.0,1.0,0.0,150.0,2302.0,3349.0,44654.0
+Cultural,Luxury,Cruise Ship,Camping,,USA,48.0,1.0,70.0,,181.0,Off-Peak,6.0,7.0,10.0,1.0,0.0,0.0,1.0,150.0,546.0,4942.0,3211.0
+CITY,Group Tour,Bus,,,France,42.0,6.0,42.0,Low,247.0,Festive,7.0,0.0,19.0,0.0,,1.0,0.0,150.0,,,44727.0
+Mountain,Luxury,,3-Star Hotel,China,,59.0,3.0,41.0,Upper-Middle,116.0,Peak,16.0,1.0,,1.0,,1.0,0.0,100.0,194.0,9783.0,42973.0
+Mountain,Educational,Airplane,Hostel,USA,Thailand,42.0,2.0,30.0,Middle,26.0,Festive,12.0,32.0,10.0,,1.0,0.0,0.0,100.0,2106.0,2944.0,717.0
+Adventure,Business,Train,Airbnb,France,Thailand,36.0,5.0,29.0,Upper-Middle,303.0,Peak,19.0,32.0,6.0,0.0,0.0,0.0,0.0,,4731.0,,18771.0
+Wildlife,Educational,Motorcycle,3-Star Hotel,Germany,USA,21.0,7.0,48.0,Upper-Middle,310.0,Festive,11.0,17.0,9.0,1.0,0.0,0.0,1.0,20.0,4340.0,8968.0,27737.0
+CULINARY,Educational,Cruise Ship,Airbnb,UK,Maldives,52.0,2.0,,Low,21.0,Peak,1.0,31.0,6.0,0.0,1.0,1.0,,50.0,2008.0,6553.0,27627.0
+Beach,Couple,Motorcycle,4-Star Hotel,Brazil,Spain,18.0,3.0,19.0,Ultra-High,281.0,,9.0,,4.0,0.0,0.0,0.0,1.0,200.0,1130.0,4735.0,48712.0
+Beach,Educational,,,Australia,Japan,38.0,1.0,,,139.0,Shoulder,1.0,14.0,6.0,0.0,,1.0,0.0,20.0,,320.0,1606.0
+Mountain,,Motorcycle,,Germany,Japan,45.0,4.0,72.0,Ultra-High,,Shoulder,19.0,38.0,8.0,1.0,0.0,0.0,1.0,50.0,3171.0,5799.0,40925.0
+Mountain,Educational,Airplane,5-Star Hotel,Germany,Japan,23.0,2.0,55.0,Middle,75.0,Peak,5.0,42.0,17.0,,0.0,,0.0,200.0,3108.0,8612.0,44347.0
+Cultural,,,Motel,Germany,,31.0,5.0,60.0,Ultra-High,108.0,Peak,16.0,5.0,,1.0,0.0,,0.0,50.0,,5648.0,32238.0
+,Solo,Airplane,Airbnb,USA,Morocco,36.0,3.0,52.0,High,75.0,Shoulder,16.0,4.0,,0.0,1.0,0.0,0.0,20.0,,4429.0,40587.0
+WELLNESS,Solo,Bus,Airbnb,Brazil,France,,6.0,35.0,Middle,99.0,Peak,12.0,32.0,1.0,1.0,0.0,0.0,0.0,,4394.0,529.0,20120.0
+Mountain,Solo,Train,Resort,India,Spain,13.0,5.0,47.0,Middle,185.0,Shoulder,17.0,56.0,,1.0,0.0,1.0,0.0,200.0,1830.0,5362.0,7180.0
+,Business,Motorcycle,Camping,France,USA,39.0,1.0,37.0,Middle,84.0,Festive,5.0,55.0,0.0,,0.0,1.0,,20.0,4004.0,1382.0,521.0
+,Couple,Motorcycle,Hostel,India,,39.0,,59.0,Ultra-High,251.0,Shoulder,14.0,,,0.0,1.0,1.0,,150.0,441.0,8039.0,11177.0
+Cultural,Business,,,France,Morocco,,,19.0,Ultra-High,,Festive,14.0,23.0,7.0,1.0,1.0,1.0,0.0,20.0,2369.0,4455.0,33730.0
+City,,Car,Resort,India,Maldives,37.0,4.0,57.0,Upper-Middle,139.0,Shoulder,9.0,13.0,3.0,1.0,0.0,,0.0,200.0,3204.0,3949.0,23485.0
+Cultural,Group Tour,Airplane,,Japan,Spain,48.0,1.0,33.0,Upper-Middle,219.0,Shoulder,10.0,17.0,9.0,0.0,0.0,0.0,0.0,50.0,1827.0,3340.0,29819.0
+Religious,Couple,Bus,Hostel,France,Japan,35.0,7.0,47.0,Ultra-High,,Peak,16.0,10.0,7.0,1.0,0.0,1.0,0.0,0.0,2417.0,7443.0,19501.0
+Adventure,Solo,Airplane,5-Star Hotel,Brazil,UAE,58.0,3.0,33.0,,160.0,Off-Peak,19.0,27.0,,1.0,1.0,0.0,1.0,50.0,3124.0,8606.0,24393.0
+City,Business,Cruise Ship,Camping,China,USA,,1.0,35.0,Upper-Middle,151.0,Festive,17.0,,2.0,1.0,0.0,1.0,0.0,,951.0,8347.0,37024.0
+,Group Tour,Train,,UK,Morocco,50.0,5.0,55.0,Upper-Middle,48.0,,18.0,41.0,15.0,1.0,0.0,1.0,0.0,0.0,3917.0,59.0,47446.0
+culinary ,Family,Car,Motel,USA,USA,36.0,6.0,26.0,Upper-Middle,266.0,Peak,,46.0,,0.0,1.0,0.0,0.0,300.0,400.0,8809.0,42412.0
+BEACH,Group Tour,Motorcycle,3-Star Hotel,Canada,Maldives,48.0,4.0,,Middle,,Peak,9.0,,17.0,0.0,0.0,0.0,,300.0,,8177.0,27814.0
+WILDLIFE,Educational,Motorcycle,,Canada,Italy,14.0,1.0,34.0,Low,221.0,Shoulder,19.0,50.0,,1.0,0.0,,,,749.0,,20123.0
+Beach,Luxury,Motorcycle,Resort,China,France,13.0,6.0,37.0,Ultra-High,255.0,Shoulder,17.0,,10.0,,,1.0,0.0,0.0,4706.0,5609.0,1171.0
+Mountain,,Airplane,3-Star Hotel,UK,USA,55.0,2.0,,Middle,54.0,Peak,4.0,53.0,2.0,1.0,1.0,0.0,1.0,20.0,1569.0,7495.0,22955.0
+Religious,,Train,5-Star Hotel,France,Spain,35.0,3.0,40.0,Middle,272.0,Festive,19.0,38.0,18.0,0.0,0.0,0.0,1.0,300.0,4555.0,6801.0,40365.0
+Beach,Backpacker,Car,5-Star Hotel,China,,40.0,4.0,68.0,Middle,21.0,Festive,5.0,59.0,9.0,1.0,0.0,1.0,1.0,0.0,3042.0,,34119.0
+Beach,Backpacker,Airplane,5-Star Hotel,USA,Thailand,32.0,6.0,65.0,Upper-Middle,261.0,Festive,7.0,52.0,15.0,,0.0,0.0,0.0,100.0,3218.0,4528.0,26496.0
+Wildlife,Group Tour,,,Canada,Italy,40.0,4.0,54.0,Middle,261.0,Festive,,10.0,,1.0,0.0,0.0,,200.0,1621.0,5703.0,937.0
+Cultural,Business,Airplane,Motel,USA,Japan,51.0,,34.0,Upper-Middle,300.0,Peak,19.0,11.0,3.0,1.0,1.0,0.0,0.0,,2972.0,9252.0,35108.0
+Wildlife,Educational,Bus,Airbnb,,UAE,27.0,6.0,32.0,Upper-Middle,108.0,Shoulder,17.0,50.0,13.0,0.0,1.0,0.0,0.0,200.0,3116.0,7858.0,2282.0
+Religious,Backpacker,Train,Camping,Canada,Italy,46.0,4.0,30.0,Middle,274.0,Off-Peak,6.0,47.0,6.0,1.0,0.0,0.0,1.0,0.0,572.0,7623.0,43571.0
+City,Educational,,Hostel,,France,,1.0,39.0,High,178.0,Shoulder,16.0,29.0,12.0,0.0,0.0,0.0,0.0,50.0,1322.0,320.0,19728.0
+Historical,Luxury,Cruise Ship,Motel,Brazil,France,34.0,,68.0,Ultra-High,143.0,Peak,1.0,14.0,18.0,,,0.0,0.0,,2187.0,5291.0,22004.0
+Beach,Backpacker,Airplane,Motel,Australia,Italy,47.0,5.0,25.0,Ultra-High,288.0,Peak,15.0,57.0,12.0,1.0,1.0,0.0,1.0,200.0,3879.0,7985.0,32493.0
+Wellness,Couple,Motorcycle,Camping,Germany,Italy,23.0,3.0,43.0,Middle,11.0,Off-Peak,9.0,9.0,10.0,0.0,0.0,,1.0,20.0,1897.0,,35030.0
+Adventure,Group Tour,Bus,4-Star Hotel,Germany,Morocco,54.0,3.0,53.0,Low,39.0,Peak,3.0,58.0,10.0,1.0,1.0,0.0,1.0,200.0,3752.0,1526.0,11368.0
+,Solo,Airplane,,China,Japan,38.0,1.0,48.0,High,344.0,Festive,10.0,18.0,8.0,,1.0,,0.0,0.0,2300.0,5334.0,42779.0
+Wellness,Luxury,Train,5-Star Hotel,India,USA,34.0,1.0,48.0,Ultra-High,124.0,Off-Peak,14.0,27.0,,1.0,1.0,0.0,0.0,20.0,2898.0,3560.0,23480.0
+Historical,Luxury,Bus,Hostel,Germany,Morocco,41.0,4.0,30.0,Middle,208.0,Off-Peak,9.0,27.0,6.0,0.0,0.0,,0.0,,4878.0,7615.0,2147.0
+,Educational,Car,5-Star Hotel,Canada,Greece,11.0,5.0,64.0,High,180.0,Off-Peak,9.0,15.0,,1.0,,0.0,0.0,50.0,569.0,,38847.0
+City,Couple,Cruise Ship,,China,UAE,11.0,,67.0,Low,,Peak,,13.0,13.0,1.0,,,0.0,100.0,1946.0,,46486.0
+Beach,Backpacker,Airplane,Airbnb,Germany,UAE,23.0,6.0,22.0,Middle,240.0,Festive,19.0,,4.0,1.0,1.0,0.0,,20.0,939.0,6679.0,31706.0
+CITY,Educational,Motorcycle,Camping,USA,Italy,19.0,4.0,19.0,Low,,Festive,,,1.0,1.0,1.0,1.0,1.0,,2731.0,7247.0,2915.0
+Wildlife,Couple,Car,4-Star Hotel,USA,Greece,,1.0,40.0,Upper-Middle,363.0,Off-Peak,17.0,33.0,2.0,0.0,0.0,0.0,0.0,100.0,,3802.0,32919.0
+,Backpacker,Train,Camping,Brazil,Greece,,4.0,74.0,High,183.0,Peak,13.0,4.0,8.0,1.0,0.0,0.0,,100.0,1224.0,9843.0,19722.0
+Cultural,Luxury,Airplane,Airbnb,China,Spain,25.0,3.0,45.0,High,58.0,Off-Peak,5.0,49.0,10.0,0.0,,0.0,0.0,300.0,1481.0,5556.0,48049.0
+Wellness,Family,Airplane,4-Star Hotel,France,USA,18.0,6.0,57.0,,207.0,Festive,10.0,15.0,3.0,0.0,0.0,1.0,1.0,0.0,2706.0,660.0,37165.0
+Adventure,Educational,Train,,,Japan,4.0,5.0,40.0,Low,184.0,Off-Peak,5.0,12.0,6.0,0.0,,0.0,0.0,300.0,1834.0,8003.0,17100.0
+mountain,Family,Bus,3-Star Hotel,France,Italy,15.0,4.0,37.0,High,285.0,Shoulder,19.0,19.0,2.0,,1.0,1.0,1.0,0.0,3673.0,5813.0,957.0
+,Business,Train,Airbnb,UK,UAE,2.0,,63.0,High,330.0,,3.0,12.0,14.0,,1.0,0.0,1.0,20.0,524.0,2292.0,9896.0
+Culinary,Group Tour,Motorcycle,Motel,,Japan,27.0,2.0,23.0,Middle,267.0,,2.0,39.0,14.0,1.0,,1.0,1.0,50.0,242.0,7584.0,3828.0
+CITY,Solo,Airplane,Camping,,Japan,48.0,2.0,48.0,Middle,278.0,Shoulder,9.0,49.0,15.0,0.0,1.0,0.0,0.0,300.0,1309.0,8892.0,10289.0
+Culinary,Luxury,,Airbnb,Australia,Thailand,49.0,5.0,63.0,Low,104.0,Festive,19.0,,,1.0,0.0,1.0,0.0,0.0,596.0,3930.0,672269.6975748996
+Religious,Group Tour,Car,Camping,USA,Thailand,15.0,7.0,61.0,Upper-Middle,210.0,Peak,14.0,55.0,1.0,1.0,,0.0,0.0,150.0,771.0,9550.0,9033.0
+culinary ,Backpacker,Bus,4-Star Hotel,India,Thailand,21.0,3.0,50.0,,,Off-Peak,1.0,53.0,16.0,0.0,0.0,0.0,1.0,0.0,,813.0,6026.0
+City,Family,Motorcycle,Hostel,,Greece,53.0,3.0,30.0,Low,157.0,Shoulder,10.0,42.0,17.0,0.0,1.0,0.0,0.0,200.0,4183.0,4440.0,696.0
+CULTURAL,Business,Airplane,Resort,Australia,Thailand,,4.0,39.0,Upper-Middle,292.0,Off-Peak,18.0,45.0,8.0,0.0,0.0,0.0,1.0,150.0,1535.0,2673.0,14191.0
+culinary ,Luxury,Car,Airbnb,India,Maldives,58.0,3.0,63.0,Ultra-High,189.0,,17.0,44.0,12.0,0.0,0.0,1.0,0.0,150.0,2078.0,7616.0,33296.0
+Beach,Group Tour,Airplane,Resort,China,,32.0,7.0,47.0,High,208.0,Shoulder,8.0,52.0,17.0,0.0,,0.0,,200.0,3923.0,1838.0,35077.0
+CULTURAL,Luxury,Motorcycle,Airbnb,Germany,UAE,25.0,1.0,42.0,Ultra-High,,Off-Peak,19.0,7.0,9.0,0.0,1.0,0.0,1.0,,2938.0,4449.0,18616.0
+Beach,Educational,Bus,,Japan,France,34.0,1.0,54.0,,215.0,Shoulder,,52.0,15.0,1.0,0.0,,1.0,,1109.0,3625.0,14785.0
+Adventure,Luxury,Train,Motel,France,France,10.0,4.0,67.0,Low,191.0,Festive,8.0,54.0,7.0,0.0,0.0,1.0,0.0,0.0,440.0,3950.0,16785.0
+Culinary,Group Tour,,Motel,,Maldives,,6.0,51.0,Upper-Middle,258.0,,5.0,32.0,10.0,,0.0,0.0,0.0,50.0,2100.0,4085.0,25013.0
+Beach,,Cruise Ship,4-Star Hotel,France,Japan,3.0,2.0,36.0,Upper-Middle,76.0,Off-Peak,19.0,50.0,12.0,1.0,0.0,0.0,0.0,200.0,4164.0,5534.0,28917.0
+Historical,Family,Bus,Motel,,Greece,53.0,3.0,63.0,Upper-Middle,172.0,Off-Peak,2.0,18.0,5.0,0.0,1.0,0.0,0.0,50.0,3181.0,6405.0,33401.0
+HISTORICAL,,Motorcycle,4-Star Hotel,China,,47.0,4.0,28.0,,335.0,Peak,14.0,33.0,1.0,0.0,1.0,0.0,0.0,50.0,2333.0,6976.0,11514.0
+,,Car,Hostel,UK,France,13.0,2.0,22.0,Low,134.0,Shoulder,18.0,37.0,9.0,1.0,,1.0,0.0,300.0,173.0,948.0,42483.0
+Adventure,Family,Car,Hostel,France,France,7.0,6.0,68.0,High,168.0,Festive,6.0,16.0,12.0,0.0,1.0,0.0,0.0,20.0,1181.0,743.0,20230.0
+Culinary,Couple,,Hostel,Brazil,Thailand,59.0,2.0,45.0,High,253.0,Off-Peak,12.0,29.0,13.0,,,0.0,,,,3746.0,19815.0
+Culinary,Solo,Car,Camping,,UAE,38.0,,,High,323.0,Shoulder,2.0,,2.0,1.0,0.0,0.0,0.0,,2321.0,6614.0,19574.0
+,Luxury,Bus,Camping,USA,Morocco,23.0,,71.0,Ultra-High,97.0,Off-Peak,17.0,44.0,4.0,0.0,0.0,1.0,1.0,100.0,2717.0,1497.0,4213.0
+Historical,Group Tour,,Camping,France,UAE,10.0,3.0,25.0,Upper-Middle,,Festive,,14.0,1.0,,0.0,0.0,,20.0,4270.0,4407.0,13299.0
+City,Couple,Motorcycle,,Brazil,Greece,53.0,1.0,,,266.0,Shoulder,13.0,59.0,5.0,0.0,0.0,0.0,1.0,150.0,2523.0,5371.0,14740.0
+Culinary,Backpacker,Train,Motel,Brazil,Greece,8.0,1.0,66.0,Low,91.0,Shoulder,7.0,,3.0,1.0,1.0,,0.0,,2373.0,9196.0,48090.0
+Wellness,Educational,Airplane,Resort,China,,53.0,6.0,67.0,Upper-Middle,176.0,Peak,9.0,43.0,7.0,0.0,1.0,1.0,,100.0,4990.0,,4207.0
+Mountain,Solo,Car,Airbnb,Canada,Japan,1.0,5.0,42.0,Low,,Shoulder,1.0,46.0,3.0,1.0,1.0,0.0,0.0,20.0,108.0,1108.0,33882.0
+Beach,Family,,Airbnb,,,18.0,,18.0,Middle,351.0,Off-Peak,19.0,14.0,5.0,1.0,0.0,,1.0,300.0,1227.0,9350.0,9571.0
+Religious,Solo,Car,Camping,Germany,Morocco,39.0,,70.0,Ultra-High,12.0,,2.0,6.0,16.0,0.0,0.0,0.0,0.0,0.0,1192.0,8739.0,53686.871107265266
+,Backpacker,Bus,5-Star Hotel,Canada,Maldives,4.0,4.0,54.0,Upper-Middle,202.0,Shoulder,16.0,20.0,8.0,1.0,1.0,1.0,0.0,20.0,2292.0,3447.0,46545.0
+Cultural,Couple,Bus,4-Star Hotel,,France,9.0,6.0,22.0,High,116.0,Off-Peak,11.0,10.0,16.0,0.0,1.0,1.0,1.0,,605.0,1228.0,31478.0
+,Business,Car,,Germany,Greece,21.0,1.0,36.0,Ultra-High,301.0,Festive,7.0,35.0,,0.0,0.0,0.0,0.0,150.0,3740.0,5442.0,27634.0
+cultural,Luxury,Cruise Ship,5-Star Hotel,USA,USA,26.0,7.0,48.0,,251.0,Peak,2.0,33.0,17.0,0.0,1.0,,0.0,200.0,2463.0,3417.0,25109.0
+MOUNTAIN,Group Tour,Motorcycle,5-Star Hotel,China,Maldives,4.0,2.0,61.0,Upper-Middle,313.0,Festive,16.0,,19.0,0.0,,0.0,0.0,20.0,3685.0,4774.0,27511.0
+Adventure,Educational,Airplane,Airbnb,UK,USA,47.0,3.0,70.0,Middle,184.0,Peak,3.0,55.0,9.0,,1.0,1.0,0.0,0.0,4173.0,7724.0,2310.0
+Wellness,Couple,Bus,3-Star Hotel,Brazil,USA,,3.0,56.0,Low,11.0,Peak,13.0,18.0,8.0,0.0,1.0,0.0,0.0,300.0,,5646.0,30014.0
+city,Family,Airplane,Airbnb,,UAE,57.0,6.0,39.0,High,80.0,Shoulder,8.0,10.0,,1.0,0.0,1.0,1.0,50.0,1040.0,9564.0,35083.0
+Wellness,Educational,Car,Airbnb,USA,Morocco,59.0,5.0,58.0,High,80.0,Off-Peak,19.0,56.0,,1.0,1.0,0.0,1.0,50.0,992.0,7842.0,11220.0
+Cultural,Business,Cruise Ship,4-Star Hotel,Australia,Maldives,38.0,1.0,57.0,Low,319.0,Off-Peak,12.0,,7.0,0.0,0.0,0.0,0.0,200.0,306.0,,47096.0
+,Luxury,Motorcycle,3-Star Hotel,France,,39.0,2.0,20.0,,21.0,Shoulder,,11.0,19.0,,0.0,0.0,0.0,0.0,,,2408.0
+ADVENTURE,Family,Airplane,Resort,France,Thailand,11.0,,45.0,Middle,363.0,,15.0,38.0,8.0,0.0,1.0,,1.0,,552.0,6461.0,13775.0
+Mountain,Educational,Bus,,,Thailand,37.0,6.0,66.0,Upper-Middle,155.0,Festive,10.0,,,1.0,1.0,,0.0,,966.0,5261.0,12291.0
+,Educational,,3-Star Hotel,France,UAE,56.0,5.0,,Low,80.0,Peak,5.0,2.0,12.0,0.0,1.0,1.0,1.0,50.0,1129.0,3482.0,45833.0
+Historical,Business,,3-Star Hotel,France,Italy,31.0,5.0,26.0,High,73.0,Shoulder,17.0,3.0,15.0,0.0,1.0,1.0,0.0,200.0,4505.0,5066.0,18795.0
+Historical,Family,Cruise Ship,Resort,UK,Spain,48.0,4.0,67.0,,58.0,Festive,8.0,59.0,3.0,1.0,1.0,0.0,0.0,50.0,3152.0,917.0,3502.0
+historical,Business,Cruise Ship,Camping,Germany,France,45.0,7.0,24.0,Upper-Middle,51.0,Festive,5.0,24.0,0.0,0.0,1.0,1.0,0.0,20.0,3021.0,6391.0,21561.0
+Wellness,Group Tour,Motorcycle,Motel,,Japan,19.0,3.0,,High,191.0,Festive,2.0,11.0,10.0,0.0,0.0,1.0,,20.0,2791.0,9174.0,40603.0
+cultural,Luxury,Motorcycle,Airbnb,Japan,,26.0,7.0,55.0,Low,218.0,,11.0,13.0,13.0,0.0,0.0,1.0,1.0,150.0,4561.0,539.0,5280.0
+beach,Backpacker,Train,Resort,Australia,Morocco,22.0,3.0,73.0,,137.0,Festive,,13.0,11.0,0.0,1.0,1.0,0.0,200.0,,1067.0,26036.0
+CULINARY,Luxury,Cruise Ship,Resort,,France,41.0,4.0,27.0,Low,194.0,Peak,16.0,28.0,11.0,0.0,0.0,0.0,,300.0,3766.0,3303.0,36543.0
+Beach,Business,Airplane,Airbnb,Australia,Morocco,,5.0,46.0,Upper-Middle,298.0,Peak,17.0,16.0,18.0,1.0,0.0,0.0,0.0,100.0,1164.0,5147.0,24160.0
+,Backpacker,Car,5-Star Hotel,India,France,43.0,3.0,51.0,Low,323.0,Peak,6.0,40.0,16.0,0.0,1.0,1.0,0.0,100.0,253.0,9420.0,4077.0
+Mountain,Backpacker,Car,Hostel,Japan,Maldives,21.0,5.0,61.0,Ultra-High,238.0,Shoulder,9.0,31.0,12.0,1.0,,1.0,0.0,100.0,2156.0,1927.0,38086.0
+HISTORICAL,Family,Train,Resort,Australia,UAE,36.0,2.0,,Low,320.0,Shoulder,19.0,51.0,9.0,1.0,1.0,0.0,0.0,200.0,4809.0,1178.0,49526.0
+,Backpacker,Bus,Hostel,USA,Thailand,51.0,2.0,74.0,High,140.0,Shoulder,9.0,2.0,3.0,1.0,0.0,0.0,0.0,300.0,3627.0,7485.0,21089.0
+Wildlife,,Cruise Ship,3-Star Hotel,Canada,Morocco,38.0,,56.0,High,135.0,Peak,11.0,34.0,,0.0,0.0,0.0,1.0,20.0,1272.0,4797.0,29726.0
+Wildlife,Educational,,Resort,Germany,,47.0,,69.0,High,25.0,Peak,6.0,37.0,2.0,0.0,0.0,,0.0,50.0,1899.0,5184.0,48422.0
+Wildlife,Family,,Motel,Germany,Japan,10.0,7.0,56.0,Low,190.0,Shoulder,4.0,0.0,18.0,,1.0,1.0,0.0,20.0,3439.0,4575.0,39623.0
+,Luxury,Airplane,Camping,France,France,,7.0,60.0,Low,339.0,Off-Peak,1.0,4.0,4.0,0.0,0.0,0.0,0.0,300.0,4062.0,6976.0,21498.0
+Religious,Solo,,Resort,Australia,,16.0,4.0,21.0,Low,,Festive,17.0,50.0,9.0,0.0,0.0,1.0,0.0,100.0,4151.0,4962.0,27044.0
+Religious,,,4-Star Hotel,UK,,16.0,6.0,,Low,155.0,Peak,13.0,,6.0,0.0,1.0,1.0,0.0,,,378.0,11401.0
+Beach,,Bus,5-Star Hotel,Germany,Greece,12.0,3.0,70.0,Middle,294.0,Festive,,18.0,4.0,,0.0,1.0,0.0,200.0,109.0,7718.0,6482.0
+,Solo,Motorcycle,3-Star Hotel,,Italy,23.0,4.0,27.0,,299.0,Festive,,12.0,6.0,1.0,,1.0,0.0,20.0,3801.0,5266.0,16106.0
+City,Couple,Cruise Ship,Camping,China,Japan,,1.0,34.0,Upper-Middle,236.0,Peak,15.0,17.0,6.0,,0.0,1.0,,100.0,893.0,4604.0,341027.84147505934
+Mountain,Business,Car,Airbnb,Canada,Morocco,59.0,,60.0,Upper-Middle,314.0,,14.0,45.0,2.0,0.0,0.0,1.0,0.0,20.0,4930.0,2947.0,9916.0
+Wellness,,Airplane,Hostel,France,Spain,7.0,6.0,,Low,109.0,Peak,2.0,8.0,,0.0,1.0,0.0,1.0,50.0,,753.0,2759.0
+Beach,Couple,Airplane,4-Star Hotel,Japan,Japan,17.0,1.0,27.0,Upper-Middle,,Peak,17.0,58.0,2.0,0.0,0.0,1.0,1.0,,2464.0,1426.0,4902.0
+Culinary,Educational,Train,Airbnb,Brazil,Thailand,23.0,4.0,34.0,Middle,212.0,Peak,,32.0,16.0,0.0,0.0,1.0,0.0,150.0,,394.0,49568.0
+Adventure,Group Tour,Car,Hostel,China,Morocco,4.0,2.0,34.0,Upper-Middle,,Shoulder,5.0,14.0,1.0,0.0,0.0,0.0,1.0,150.0,567.0,5542.0,44211.0
+Wildlife,,,5-Star Hotel,India,,11.0,6.0,33.0,Ultra-High,324.0,Shoulder,3.0,17.0,6.0,1.0,0.0,0.0,0.0,20.0,4096.0,8082.0,14481.0
+Cultural,Backpacker,Train,Camping,Canada,Morocco,9.0,2.0,71.0,Upper-Middle,,Off-Peak,5.0,3.0,6.0,1.0,,0.0,1.0,,2309.0,2703.0,19437.0
+Wildlife,Solo,Car,,China,Spain,,,74.0,High,11.0,Festive,,14.0,11.0,1.0,1.0,0.0,,150.0,1657.0,2396.0,43199.0
+Culinary,Business,Car,3-Star Hotel,Australia,Greece,28.0,6.0,25.0,,,,3.0,,6.0,1.0,0.0,1.0,1.0,,4947.0,8062.0,35676.0
+Beach,Educational,Train,3-Star Hotel,Australia,Thailand,29.0,3.0,32.0,Upper-Middle,79.0,Shoulder,17.0,4.0,8.0,0.0,,1.0,0.0,300.0,4908.0,2190.0,21274.0
+,Educational,Cruise Ship,Airbnb,Canada,UAE,27.0,4.0,54.0,Middle,261.0,Off-Peak,,,12.0,0.0,1.0,1.0,,200.0,,6727.0,5461.0
+Historical,Couple,Bus,Motel,Australia,,41.0,5.0,55.0,Middle,13.0,Peak,10.0,2.0,16.0,0.0,0.0,1.0,0.0,200.0,1980.0,5843.0,49802.0
+Wellness,Couple,Cruise Ship,5-Star Hotel,Japan,UAE,,4.0,35.0,High,97.0,Peak,5.0,5.0,19.0,0.0,1.0,1.0,1.0,20.0,2438.0,,16041.0
+City,Family,Car,5-Star Hotel,Germany,USA,25.0,2.0,,High,362.0,Peak,18.0,25.0,11.0,0.0,1.0,0.0,0.0,200.0,146.0,6464.0,27795.0
+Historical,Business,Train,Motel,Germany,,,4.0,,Middle,275.0,,7.0,44.0,19.0,0.0,0.0,1.0,0.0,200.0,4373.0,,34343.0
+Culinary,Backpacker,,4-Star Hotel,China,UAE,47.0,,50.0,Low,167.0,Off-Peak,19.0,58.0,8.0,1.0,0.0,1.0,0.0,300.0,4010.0,7712.0,34007.0
+Religious,Educational,Cruise Ship,,Japan,,3.0,1.0,28.0,Upper-Middle,35.0,Peak,14.0,,7.0,1.0,1.0,0.0,,20.0,363.0,4600.0,32197.0
+Historical,Backpacker,,Motel,Germany,Spain,17.0,7.0,39.0,,154.0,,3.0,42.0,10.0,1.0,1.0,,0.0,20.0,2060.0,4027.0,25958.0
+MOUNTAIN,Couple,Car,Resort,Brazil,USA,30.0,1.0,34.0,High,336.0,,,23.0,7.0,1.0,1.0,1.0,,150.0,4992.0,8708.0,26139.0
+Beach,,Car,5-Star Hotel,China,Greece,9.0,4.0,29.0,Upper-Middle,106.0,Off-Peak,6.0,58.0,7.0,,0.0,0.0,0.0,20.0,3955.0,4221.0,42181.0
+Wellness,Couple,Airplane,Motel,UK,Thailand,3.0,7.0,67.0,,279.0,Peak,3.0,32.0,0.0,1.0,0.0,,,150.0,3335.0,1329.0,46701.0
+City,Couple,Motorcycle,Hostel,Australia,Spain,28.0,6.0,72.0,High,221.0,Peak,2.0,1.0,6.0,,1.0,1.0,0.0,300.0,1376.0,788.0,22752.0
+Mountain,Luxury,,3-Star Hotel,France,France,14.0,7.0,35.0,Middle,124.0,Shoulder,12.0,26.0,,1.0,,0.0,0.0,100.0,1358.0,559.0,13234.0
+Culinary,Business,Car,4-Star Hotel,Brazil,Thailand,32.0,2.0,69.0,,269.0,Peak,17.0,8.0,4.0,1.0,0.0,0.0,0.0,50.0,4857.0,7053.0,8570.0
+Mountain,Backpacker,Train,3-Star Hotel,Japan,Thailand,54.0,2.0,65.0,Upper-Middle,76.0,Shoulder,,41.0,0.0,0.0,1.0,1.0,0.0,20.0,2026.0,6289.0,45227.0
+Wildlife,Group Tour,Airplane,Airbnb,Japan,Thailand,10.0,,74.0,High,302.0,Shoulder,10.0,53.0,1.0,,1.0,0.0,0.0,20.0,,1293.0,9443.0
+mountain,Backpacker,Car,4-Star Hotel,Germany,France,3.0,7.0,47.0,Upper-Middle,67.0,Peak,18.0,4.0,11.0,1.0,0.0,0.0,0.0,50.0,3020.0,4237.0,38416.0
+Adventure,Luxury,Motorcycle,Airbnb,Japan,Maldives,14.0,6.0,,Upper-Middle,29.0,Shoulder,3.0,,0.0,0.0,0.0,0.0,0.0,,1139.0,3987.0,41792.0
+Culinary,Educational,Airplane,,Germany,USA,23.0,1.0,25.0,Low,232.0,Shoulder,14.0,3.0,0.0,0.0,,1.0,,,1553.0,8577.0,27882.0
+culinary,Couple,,Camping,China,UAE,,3.0,64.0,,,Off-Peak,2.0,54.0,7.0,1.0,1.0,1.0,1.0,200.0,3631.0,1630.0,25249.0
+WILDLIFE,,Airplane,Hostel,,UAE,12.0,7.0,53.0,,344.0,Off-Peak,9.0,40.0,15.0,0.0,0.0,0.0,1.0,100.0,3925.0,1295.0,20526.0
+Wellness,Couple,Car,Airbnb,Japan,,,6.0,69.0,Middle,193.0,Off-Peak,9.0,3.0,4.0,,1.0,1.0,1.0,100.0,4299.0,9866.0,38123.0
+culinary,,Car,Camping,USA,France,41.0,,24.0,Middle,296.0,Festive,8.0,39.0,15.0,0.0,0.0,1.0,0.0,20.0,2620.0,9905.0,47363.0
+histrocal,Backpacker,Cruise Ship,,Japan,Morocco,40.0,5.0,24.0,High,295.0,,19.0,51.0,17.0,1.0,0.0,1.0,0.0,20.0,4876.0,6212.0,29673.0
+Religious,,,Hostel,India,,56.0,3.0,48.0,Upper-Middle,121.0,Festive,5.0,25.0,16.0,1.0,1.0,0.0,1.0,20.0,1989.0,3228.0,11892.0
+wildlife,Educational,Train,Camping,UK,Maldives,34.0,7.0,28.0,High,69.0,Festive,1.0,29.0,1.0,1.0,1.0,1.0,0.0,300.0,2412.0,7427.0,31990.0
+Cultural,Group Tour,Bus,Hostel,Brazil,France,6.0,7.0,62.0,,269.0,Off-Peak,14.0,22.0,12.0,1.0,1.0,1.0,1.0,50.0,3182.0,6066.0,36181.0
+MOUNTAIN,Group Tour,Cruise Ship,Motel,China,Italy,,4.0,63.0,High,273.0,Festive,19.0,29.0,,0.0,0.0,0.0,0.0,200.0,1564.0,5968.0,34173.0
+Mountain,Luxury,Cruise Ship,Resort,China,Italy,41.0,1.0,,Ultra-High,51.0,Festive,2.0,56.0,14.0,0.0,0.0,1.0,0.0,200.0,1755.0,6003.0,46506.0
+CITY,Luxury,Train,Camping,USA,France,27.0,,50.0,Upper-Middle,98.0,Peak,16.0,43.0,19.0,0.0,,1.0,1.0,150.0,4056.0,6203.0,26945.0
+beach ,Couple,,5-Star Hotel,Australia,Maldives,11.0,1.0,57.0,Upper-Middle,106.0,Festive,10.0,23.0,19.0,1.0,0.0,1.0,0.0,150.0,3413.0,2856.0,38461.0
+,Couple,Cruise Ship,3-Star Hotel,China,UAE,,,65.0,,239.0,Shoulder,19.0,10.0,,0.0,1.0,0.0,0.0,0.0,,2258.0,16090.0
+Wildlife,Family,Train,Motel,France,Japan,9.0,7.0,,Ultra-High,112.0,Festive,1.0,4.0,17.0,0.0,1.0,,0.0,,2368.0,426.0,23869.0
+Adventure,Couple,Bus,3-Star Hotel,Australia,Italy,,4.0,20.0,Ultra-High,307.0,Festive,10.0,33.0,19.0,0.0,0.0,1.0,0.0,,,8053.0,45842.0
+Mountain,Educational,Train,5-Star Hotel,USA,Maldives,20.0,5.0,23.0,,324.0,Peak,13.0,19.0,16.0,0.0,0.0,,0.0,200.0,838.0,9158.0,7455.0
+Beach,Business,Cruise Ship,Resort,,Thailand,10.0,4.0,47.0,Upper-Middle,,Shoulder,14.0,43.0,,1.0,,0.0,0.0,,,6528.0,30979.0
+Religious,,Bus,Camping,Germany,Spain,22.0,5.0,43.0,Ultra-High,40.0,Festive,4.0,13.0,9.0,,0.0,,1.0,20.0,2218.0,4707.0,6871.0
+Adventure,Business,,Airbnb,Japan,Morocco,33.0,,65.0,,279.0,,4.0,38.0,14.0,0.0,0.0,1.0,1.0,150.0,1776.0,675.0,29110.0
+Adventure,Luxury,Bus,3-Star Hotel,Brazil,Thailand,,7.0,56.0,Upper-Middle,86.0,Peak,6.0,11.0,5.0,,0.0,0.0,1.0,100.0,338.0,2389.0,74534.23228127306
+,Backpacker,Motorcycle,Camping,India,Spain,30.0,4.0,,Low,172.0,,1.0,,,1.0,1.0,0.0,0.0,20.0,1484.0,2481.0,12063.0
+,Luxury,,3-Star Hotel,,,,4.0,,,34.0,Shoulder,16.0,25.0,16.0,0.0,1.0,,0.0,0.0,1849.0,781.0,6130.0
+Cultural,Family,Car,Hostel,UK,UAE,,1.0,,High,240.0,Festive,,,1.0,0.0,0.0,,0.0,100.0,3637.0,6227.0,14018.0
+Adventure,,Bus,5-Star Hotel,Brazil,France,29.0,,,,70.0,,2.0,30.0,12.0,,1.0,1.0,,0.0,2939.0,6805.0,24842.0
+Wellness,Couple,Bus,Hostel,Australia,Japan,53.0,4.0,55.0,,166.0,Shoulder,18.0,51.0,7.0,1.0,1.0,1.0,,20.0,956.0,7198.0,15443.0
+Wellness,Backpacker,Car,,UK,USA,35.0,3.0,68.0,High,339.0,Shoulder,6.0,12.0,8.0,1.0,1.0,1.0,1.0,100.0,3446.0,,36546.0
+CULINARY,Luxury,Airplane,Motel,USA,Maldives,21.0,4.0,,Upper-Middle,209.0,Shoulder,4.0,25.0,0.0,1.0,1.0,0.0,,20.0,1722.0,2976.0,18874.0
+Mountain,,Cruise Ship,5-Star Hotel,UK,France,50.0,5.0,69.0,Upper-Middle,128.0,Shoulder,18.0,51.0,19.0,1.0,1.0,1.0,0.0,20.0,3157.0,,5346.0
+,Group Tour,Airplane,Airbnb,USA,Morocco,37.0,5.0,48.0,Middle,360.0,Peak,19.0,34.0,3.0,0.0,1.0,0.0,1.0,150.0,4579.0,6440.0,28933.0
+Wildlife,Family,Cruise Ship,Motel,Canada,Morocco,,7.0,43.0,High,185.0,Shoulder,19.0,36.0,8.0,0.0,1.0,,1.0,20.0,557.0,8404.0,3206.0
+,Luxury,Motorcycle,Motel,Germany,UAE,45.0,1.0,67.0,Upper-Middle,,Peak,11.0,41.0,8.0,1.0,1.0,0.0,0.0,300.0,1533.0,8172.0,1147.0
+Historical,Business,Cruise Ship,Motel,France,France,25.0,,50.0,Middle,188.0,Shoulder,7.0,46.0,,1.0,1.0,1.0,0.0,200.0,,7632.0,42533.0
+Culinary,Family,Airplane,Hostel,USA,,39.0,6.0,54.0,,251.0,Off-Peak,13.0,37.0,14.0,,1.0,0.0,0.0,300.0,1825.0,8135.0,20530.0
+Culinary,,Train,Resort,Australia,Morocco,20.0,7.0,34.0,Middle,62.0,Peak,15.0,19.0,1.0,0.0,1.0,0.0,,0.0,4004.0,5715.0,28362.0
+City,Backpacker,Airplane,5-Star Hotel,Canada,,16.0,2.0,56.0,Upper-Middle,169.0,Festive,,28.0,4.0,0.0,1.0,1.0,0.0,50.0,3443.0,627.0,358.0
+Wellness,Solo,Train,4-Star Hotel,India,Thailand,5.0,,55.0,Ultra-High,26.0,Festive,,33.0,2.0,0.0,0.0,0.0,0.0,150.0,3981.0,,6129.0
+Historical,Group Tour,Bus,Camping,USA,Italy,14.0,5.0,26.0,High,249.0,Shoulder,7.0,31.0,12.0,,1.0,0.0,0.0,200.0,3725.0,6464.0,9398.0
+City,Family,Motorcycle,Airbnb,Australia,USA,,,54.0,Ultra-High,352.0,Off-Peak,15.0,51.0,,1.0,0.0,0.0,,100.0,4506.0,150.0,7947.0
+,Backpacker,Airplane,4-Star Hotel,,,2.0,3.0,25.0,Ultra-High,340.0,Peak,5.0,22.0,16.0,0.0,1.0,1.0,1.0,200.0,542.0,1146.0,39505.0
+Wellness,Solo,Car,Hostel,France,Morocco,20.0,3.0,,Low,179.0,Off-Peak,,5.0,9.0,0.0,1.0,1.0,0.0,20.0,992.0,4774.0,565339.3750614261
+histrocal,Family,Motorcycle,Hostel,Canada,Spain,24.0,5.0,60.0,Ultra-High,172.0,Festive,,35.0,3.0,0.0,0.0,1.0,,100.0,2463.0,9723.0,36120.0
+Wildlife,Group Tour,Motorcycle,Resort,Japan,Japan,28.0,6.0,45.0,Middle,98.0,Festive,,18.0,19.0,1.0,0.0,0.0,1.0,0.0,4181.0,2466.0,8378.0
+Wildlife,Solo,Motorcycle,Airbnb,USA,Japan,58.0,5.0,53.0,Middle,359.0,Off-Peak,3.0,25.0,0.0,0.0,0.0,1.0,1.0,0.0,2464.0,81.0,7954.0
+Wildlife,,Car,,Germany,Thailand,,2.0,45.0,Low,276.0,Off-Peak,,0.0,13.0,1.0,1.0,,0.0,50.0,237.0,4670.0,21826.0
+Wildlife,Solo,Airplane,,Brazil,Italy,57.0,1.0,30.0,Middle,282.0,Off-Peak,14.0,18.0,15.0,1.0,0.0,0.0,0.0,20.0,3339.0,3543.0,10587.0
+City,Luxury,Airplane,Camping,Canada,Greece,40.0,6.0,37.0,Upper-Middle,34.0,Festive,6.0,23.0,0.0,0.0,1.0,,1.0,,1444.0,9076.0,26694.0
+MOUNTAIN,Business,Airplane,Motel,Japan,USA,50.0,4.0,18.0,High,361.0,Peak,4.0,19.0,19.0,0.0,0.0,1.0,0.0,20.0,463.0,9377.0,49013.0
+Beach,Educational,,5-Star Hotel,UK,Spain,26.0,2.0,57.0,High,,Shoulder,11.0,48.0,,1.0,0.0,0.0,0.0,150.0,1332.0,1250.0,24451.0
+Culinary,Family,Bus,Resort,China,Morocco,13.0,5.0,68.0,,189.0,Off-Peak,15.0,58.0,16.0,0.0,,1.0,0.0,50.0,604.0,9035.0,26087.0
+Beach,Couple,Bus,4-Star Hotel,France,UAE,,5.0,19.0,Ultra-High,135.0,Off-Peak,8.0,30.0,14.0,1.0,0.0,1.0,0.0,200.0,3095.0,1509.0,39704.0
+Religious,Business,Bus,Resort,Australia,Greece,15.0,7.0,32.0,High,308.0,Peak,,19.0,0.0,0.0,0.0,0.0,0.0,0.0,544.0,2438.0,27734.0
+Wellness,Couple,Motorcycle,,Germany,Japan,36.0,7.0,,Middle,136.0,Off-Peak,3.0,3.0,3.0,1.0,0.0,1.0,1.0,100.0,3348.0,4832.0,953.0
+Mountain,Backpacker,Train,3-Star Hotel,Australia,Thailand,55.0,6.0,38.0,Upper-Middle,290.0,Festive,5.0,39.0,4.0,0.0,1.0,0.0,0.0,300.0,4442.0,5546.0,1223.0
+Beach,,Airplane,Camping,Brazil,Greece,40.0,1.0,27.0,High,289.0,Off-Peak,10.0,46.0,6.0,,0.0,0.0,,0.0,,8215.0,40014.0
+Mountain,Luxury,Car,,UK,Spain,49.0,,22.0,Upper-Middle,116.0,Shoulder,3.0,56.0,7.0,1.0,1.0,0.0,1.0,100.0,3725.0,3910.0,41053.0
+City,Backpacker,Cruise Ship,Camping,Japan,USA,5.0,7.0,25.0,Upper-Middle,184.0,,6.0,26.0,13.0,1.0,0.0,0.0,,200.0,3801.0,3934.0,29231.0
+Cultural,,Cruise Ship,,UK,Italy,3.0,2.0,37.0,Ultra-High,138.0,Off-Peak,8.0,,11.0,1.0,0.0,0.0,0.0,,1775.0,5827.0,38274.0
+Beach,Solo,Cruise Ship,Camping,France,Greece,3.0,2.0,65.0,Middle,108.0,Peak,,16.0,3.0,0.0,0.0,1.0,0.0,150.0,3403.0,136.0,38248.0
+adventure,Solo,Car,3-Star Hotel,Australia,Thailand,22.0,1.0,65.0,Middle,329.0,,7.0,5.0,13.0,1.0,1.0,1.0,0.0,200.0,2102.0,9991.0,13697.0
+culinary ,Couple,Motorcycle,Hostel,India,Greece,53.0,,59.0,High,336.0,Festive,2.0,53.0,16.0,,0.0,,1.0,200.0,,9260.0,9470.0
+City,Educational,Bus,4-Star Hotel,Germany,Spain,28.0,1.0,71.0,Low,116.0,Off-Peak,4.0,21.0,0.0,0.0,,0.0,0.0,150.0,4945.0,7503.0,15569.0
+Religious,Group Tour,Bus,Camping,Canada,France,27.0,5.0,18.0,High,223.0,Peak,,0.0,0.0,0.0,0.0,0.0,0.0,150.0,4074.0,8307.0,42446.0
+,Group Tour,Cruise Ship,4-Star Hotel,China,Italy,10.0,1.0,,,,Off-Peak,1.0,7.0,15.0,0.0,1.0,1.0,1.0,200.0,4282.0,5451.0,31785.0
+Wellness,Educational,Motorcycle,Motel,Canada,France,16.0,,32.0,Ultra-High,272.0,Peak,14.0,0.0,19.0,0.0,0.0,1.0,,,2999.0,1775.0,44142.0
+BEACH,Family,Cruise Ship,Motel,China,Thailand,24.0,3.0,45.0,Middle,199.0,Shoulder,14.0,25.0,13.0,1.0,0.0,,0.0,150.0,4946.0,8146.0,20088.0
+,Group Tour,Bus,Camping,India,Spain,16.0,3.0,42.0,Middle,260.0,,15.0,25.0,1.0,1.0,1.0,0.0,0.0,300.0,4342.0,4641.0,22568.0
+Religious,Family,,Camping,UK,Japan,5.0,1.0,25.0,High,218.0,Off-Peak,7.0,23.0,9.0,1.0,0.0,,0.0,20.0,3530.0,9237.0,9582.0
+Beach,Luxury,Bus,,France,France,,4.0,,Middle,24.0,Shoulder,2.0,,7.0,1.0,0.0,0.0,0.0,0.0,4906.0,2085.0,7586.0
+Beach,Family,Airplane,Resort,China,Italy,36.0,5.0,68.0,Ultra-High,112.0,Off-Peak,2.0,53.0,,0.0,0.0,1.0,0.0,50.0,3394.0,3910.0,29906.0
+Mountain,Family,Cruise Ship,,Brazil,Greece,25.0,3.0,25.0,High,317.0,Festive,2.0,18.0,1.0,0.0,0.0,1.0,0.0,0.0,1537.0,6288.0,27115.0
+Culinary,Luxury,Cruise Ship,Resort,India,Morocco,19.0,,53.0,Upper-Middle,150.0,Peak,19.0,55.0,11.0,1.0,1.0,1.0,0.0,0.0,121.0,2435.0,46604.0
+,Educational,Motorcycle,,Canada,Greece,34.0,7.0,66.0,Middle,275.0,Off-Peak,19.0,19.0,13.0,1.0,1.0,1.0,1.0,20.0,4335.0,8072.0,49510.0
+culinary,Family,Motorcycle,Camping,Brazil,Greece,5.0,2.0,71.0,Middle,9.0,Off-Peak,5.0,41.0,,1.0,0.0,1.0,0.0,300.0,1701.0,4159.0,10831.0
+,Family,Motorcycle,Airbnb,Canada,Greece,58.0,3.0,25.0,Low,227.0,Shoulder,19.0,21.0,2.0,1.0,1.0,1.0,0.0,20.0,4824.0,4445.0,25654.0
+culinary ,Couple,Bus,,India,USA,21.0,1.0,20.0,Ultra-High,64.0,Peak,11.0,,10.0,1.0,1.0,0.0,1.0,300.0,4056.0,2447.0,24727.0
+adventure,,Airplane,Airbnb,Japan,Maldives,59.0,5.0,27.0,Ultra-High,7.0,Off-Peak,10.0,47.0,17.0,,0.0,,1.0,200.0,2804.0,9374.0,28917.0
+City,,Bus,Airbnb,Japan,Italy,21.0,1.0,58.0,High,253.0,Shoulder,2.0,,13.0,0.0,0.0,0.0,1.0,300.0,3978.0,8913.0,37212.0
+CITY,Backpacker,Car,5-Star Hotel,,Italy,5.0,1.0,27.0,Upper-Middle,334.0,Shoulder,5.0,9.0,13.0,0.0,0.0,1.0,0.0,150.0,1595.0,1630.0,43248.0
+MOUNTAIN,Solo,Cruise Ship,Hostel,UK,Morocco,9.0,6.0,40.0,Upper-Middle,174.0,Festive,2.0,2.0,17.0,1.0,1.0,,0.0,200.0,2624.0,3357.0,40168.0
+Cultural,Educational,Motorcycle,Camping,China,USA,,1.0,,Middle,214.0,Festive,14.0,,,1.0,0.0,1.0,1.0,0.0,4804.0,5715.0,22017.0
+Adventure,Group Tour,Cruise Ship,Motel,India,USA,22.0,4.0,69.0,High,24.0,Festive,18.0,56.0,9.0,1.0,,0.0,0.0,20.0,3951.0,1038.0,23266.0
+Adventure,Family,Cruise Ship,,Japan,Morocco,4.0,2.0,28.0,Ultra-High,,Off-Peak,11.0,20.0,0.0,0.0,1.0,0.0,1.0,0.0,2189.0,5936.0,8642.0
+Wildlife,Luxury,Bus,4-Star Hotel,India,France,43.0,6.0,50.0,Upper-Middle,84.0,Peak,11.0,28.0,10.0,0.0,0.0,1.0,,200.0,1813.0,1741.0,16600.0
+City,Family,Train,4-Star Hotel,Germany,France,59.0,4.0,55.0,High,,Festive,12.0,25.0,6.0,0.0,1.0,1.0,0.0,150.0,3477.0,2865.0,19268.0
+Mountain,Educational,Car,,Canada,,29.0,2.0,72.0,,225.0,Off-Peak,7.0,26.0,16.0,,1.0,,0.0,20.0,1538.0,4010.0,32246.0
+Adventure,Family,Motorcycle,3-Star Hotel,Canada,Japan,48.0,4.0,60.0,Ultra-High,48.0,Off-Peak,2.0,13.0,13.0,0.0,1.0,0.0,1.0,150.0,,,35123.0
+Cultural,Couple,Train,Airbnb,Canada,Maldives,9.0,2.0,23.0,Ultra-High,141.0,Off-Peak,7.0,15.0,14.0,1.0,,1.0,0.0,200.0,1626.0,2853.0,4556.0
+Beach,Couple,,3-Star Hotel,Germany,UAE,,4.0,29.0,Low,226.0,Off-Peak,7.0,40.0,8.0,1.0,1.0,1.0,0.0,0.0,3865.0,3941.0,49694.0
+Beach,Backpacker,Airplane,4-Star Hotel,USA,Greece,25.0,7.0,71.0,Ultra-High,16.0,Shoulder,14.0,0.0,11.0,1.0,1.0,1.0,0.0,,4399.0,3015.0,40373.0
+Culinary,Luxury,Car,3-Star Hotel,India,UAE,,7.0,19.0,High,205.0,Festive,19.0,46.0,0.0,0.0,,0.0,,50.0,3399.0,8752.0,40314.0
+Wildlife,Educational,Airplane,Hostel,USA,Thailand,25.0,1.0,21.0,High,170.0,Off-Peak,10.0,58.0,7.0,1.0,0.0,1.0,0.0,50.0,4767.0,8484.0,22993.0
+Historical,Family,Motorcycle,Airbnb,Japan,Thailand,1.0,,,High,34.0,Peak,3.0,27.0,,1.0,0.0,0.0,0.0,50.0,163.0,2325.0,25823.0
+MOUNTAIN,Luxury,Bus,Airbnb,Canada,USA,33.0,,29.0,Upper-Middle,69.0,Peak,18.0,43.0,8.0,,1.0,1.0,0.0,0.0,904.0,9705.0,158573.2951637779
+Historical,Couple,,Resort,Brazil,France,34.0,6.0,51.0,Ultra-High,148.0,Shoulder,5.0,7.0,15.0,1.0,0.0,1.0,0.0,20.0,233.0,4077.0,12391.0
+Mountain,Backpacker,,,Brazil,Thailand,57.0,1.0,47.0,Low,219.0,Shoulder,3.0,8.0,0.0,1.0,0.0,1.0,1.0,,4236.0,4017.0,17074.0
+RELIGIOUS,Business,Bus,Airbnb,Canada,Spain,7.0,5.0,47.0,,8.0,Peak,2.0,52.0,19.0,,1.0,0.0,0.0,0.0,2949.0,5746.0,32315.0
+City,Family,,Airbnb,China,,3.0,2.0,74.0,Low,148.0,Shoulder,8.0,39.0,2.0,1.0,,1.0,0.0,20.0,3599.0,,5387.0
+Cultural,Couple,Bus,4-Star Hotel,France,France,15.0,7.0,50.0,Middle,121.0,Shoulder,11.0,0.0,1.0,0.0,,0.0,0.0,300.0,2832.0,6830.0,39548.0
+BEACH,Backpacker,Motorcycle,Camping,India,,,,29.0,High,260.0,Shoulder,8.0,44.0,2.0,0.0,1.0,,0.0,50.0,,7572.0,36334.0
+Wellness,Backpacker,Car,,Japan,Greece,32.0,2.0,69.0,,304.0,Festive,1.0,23.0,13.0,0.0,0.0,1.0,0.0,150.0,,8664.0,43774.0
+mountain,,Motorcycle,Hostel,,Thailand,,1.0,35.0,Ultra-High,295.0,,11.0,3.0,1.0,0.0,1.0,1.0,0.0,150.0,2695.0,3404.0,36779.0
+Beach,Couple,Train,5-Star Hotel,India,Japan,21.0,4.0,20.0,,,Off-Peak,,28.0,19.0,0.0,0.0,1.0,0.0,50.0,1755.0,5694.0,29159.0
+,Luxury,Airplane,Airbnb,Australia,Morocco,54.0,2.0,74.0,Ultra-High,223.0,Shoulder,10.0,49.0,14.0,0.0,1.0,1.0,1.0,20.0,765.0,,2022.0
+Historical,Family,Train,Resort,UK,Maldives,34.0,2.0,34.0,,12.0,Peak,14.0,40.0,6.0,1.0,0.0,0.0,0.0,300.0,,163.0,47879.0
+Mountain,Solo,Cruise Ship,Motel,Australia,Morocco,37.0,7.0,42.0,Upper-Middle,84.0,Peak,,57.0,15.0,0.0,1.0,0.0,0.0,,453.0,670.0,11702.0
+Wellness,Business,Motorcycle,3-Star Hotel,Australia,Morocco,54.0,5.0,41.0,Middle,16.0,Off-Peak,11.0,46.0,8.0,1.0,0.0,0.0,0.0,,3250.0,5736.0,4018.0
+Adventure,Educational,Train,3-Star Hotel,USA,Maldives,34.0,2.0,72.0,Ultra-High,155.0,Shoulder,1.0,16.0,0.0,1.0,0.0,1.0,0.0,300.0,2413.0,,46378.0
+Historical,Solo,Bus,Camping,Canada,Morocco,23.0,7.0,48.0,Upper-Middle,145.0,Festive,19.0,11.0,18.0,1.0,1.0,0.0,,20.0,907.0,9284.0,21602.0
+,Group Tour,,4-Star Hotel,Japan,France,33.0,,53.0,Ultra-High,46.0,,,29.0,2.0,0.0,0.0,1.0,0.0,300.0,2849.0,2910.0,397255.8222995639
+Religious,Educational,Train,5-Star Hotel,USA,,14.0,1.0,58.0,Upper-Middle,4.0,Peak,5.0,39.0,0.0,1.0,,1.0,0.0,0.0,4847.0,7378.0,19177.0
+CITY,,Motorcycle,Hostel,Germany,Thailand,29.0,1.0,64.0,Upper-Middle,258.0,Festive,12.0,31.0,7.0,,0.0,0.0,0.0,150.0,3471.0,7603.0,8034.0
+Adventure,Family,Bus,4-Star Hotel,Japan,Greece,,,68.0,Ultra-High,216.0,Peak,16.0,51.0,,0.0,1.0,0.0,0.0,100.0,3924.0,7651.0,15732.0
+Religious,,Train,Camping,Japan,France,58.0,7.0,,High,348.0,Festive,18.0,42.0,11.0,0.0,0.0,1.0,0.0,300.0,4954.0,6943.0,38795.0
+,Family,Train,4-Star Hotel,China,Japan,10.0,4.0,29.0,High,250.0,,9.0,1.0,19.0,0.0,,1.0,0.0,,1881.0,,8150.0
+Beach,Business,Bus,5-Star Hotel,UK,Maldives,27.0,5.0,54.0,Ultra-High,61.0,Peak,19.0,29.0,13.0,0.0,0.0,,0.0,,,1096.0,31817.0
+City,Backpacker,Airplane,3-Star Hotel,China,Thailand,50.0,1.0,49.0,Upper-Middle,73.0,Peak,15.0,1.0,18.0,0.0,1.0,1.0,1.0,,,6341.0,6106.0
+ADVENTURE,Educational,,Airbnb,USA,UAE,28.0,5.0,23.0,Middle,40.0,,10.0,21.0,14.0,,,1.0,0.0,,414.0,7799.0,12797.0
+CULTURAL,Educational,,3-Star Hotel,Australia,Maldives,27.0,7.0,25.0,,149.0,Shoulder,4.0,,6.0,1.0,0.0,1.0,0.0,300.0,,6257.0,48546.0
+Mountain,Solo,,Hostel,Australia,Spain,11.0,7.0,46.0,Middle,82.0,Festive,3.0,3.0,18.0,1.0,1.0,1.0,0.0,,2422.0,3587.0,16288.0
+Mountain,Solo,Motorcycle,Resort,Canada,Japan,21.0,3.0,54.0,Low,285.0,Off-Peak,8.0,38.0,7.0,,1.0,1.0,,300.0,3597.0,421.0,15967.0
+,Educational,Airplane,Camping,Brazil,USA,25.0,5.0,55.0,Ultra-High,329.0,Festive,19.0,28.0,8.0,0.0,1.0,0.0,,150.0,4325.0,2584.0,8028.0
+Beach,Family,Bus,Airbnb,France,France,,7.0,18.0,Low,27.0,Shoulder,,49.0,12.0,1.0,1.0,0.0,0.0,100.0,2175.0,7479.0,41106.0
+CITY,Luxury,Car,3-Star Hotel,,Spain,58.0,7.0,20.0,,94.0,Festive,4.0,49.0,11.0,1.0,0.0,1.0,0.0,300.0,4861.0,,295.0
+wellness,Educational,Car,Motel,,UAE,16.0,2.0,69.0,Middle,304.0,,15.0,41.0,2.0,1.0,1.0,1.0,1.0,300.0,3880.0,7027.0,25168.0
+Wildlife,Educational,Motorcycle,4-Star Hotel,UK,Maldives,15.0,2.0,43.0,Low,266.0,,6.0,15.0,18.0,0.0,1.0,0.0,1.0,,994.0,7350.0,29089.0
+,Family,Bus,5-Star Hotel,UK,Italy,40.0,6.0,62.0,Ultra-High,329.0,Festive,4.0,,6.0,0.0,1.0,1.0,0.0,,703.0,2587.0,33939.0
+Historical,Couple,Airplane,Hostel,UK,Spain,10.0,6.0,41.0,,224.0,Off-Peak,,20.0,6.0,0.0,0.0,0.0,1.0,50.0,3397.0,6687.0,22317.0
+,Solo,Cruise Ship,Airbnb,Canada,UAE,18.0,7.0,39.0,High,282.0,,5.0,7.0,11.0,0.0,1.0,0.0,1.0,150.0,1027.0,9247.0,5312.0
+adventure,Educational,Airplane,3-Star Hotel,Japan,Thailand,21.0,7.0,27.0,Middle,269.0,,,34.0,5.0,,1.0,,1.0,50.0,1538.0,2182.0,28590.0
+Wildlife,,Car,4-Star Hotel,Japan,,47.0,2.0,40.0,Middle,221.0,Festive,6.0,,0.0,1.0,1.0,0.0,1.0,100.0,2161.0,,6650.0
+Mountain,Family,Car,4-Star Hotel,France,Thailand,2.0,,30.0,Upper-Middle,252.0,Shoulder,14.0,40.0,2.0,1.0,1.0,1.0,0.0,0.0,3027.0,5444.0,24893.0
+Culinary,Business,Train,4-Star Hotel,,Greece,3.0,3.0,18.0,Middle,116.0,Shoulder,7.0,43.0,8.0,1.0,0.0,1.0,0.0,50.0,3092.0,5784.0,30336.0
+Cultural,Educational,Motorcycle,Resort,Australia,France,6.0,6.0,46.0,Middle,146.0,,5.0,13.0,10.0,0.0,1.0,,0.0,300.0,4237.0,2293.0,33998.0
+Adventure,Luxury,Bus,4-Star Hotel,Brazil,,37.0,,,Low,192.0,Off-Peak,15.0,,18.0,1.0,1.0,1.0,,20.0,1653.0,7678.0,5453.0
+Historical,Business,Car,Camping,UK,Japan,44.0,2.0,25.0,,303.0,Shoulder,5.0,34.0,0.0,0.0,0.0,0.0,,,4105.0,9714.0,37641.0
+city,Luxury,Airplane,Airbnb,India,UAE,52.0,2.0,52.0,Low,44.0,Festive,16.0,42.0,0.0,0.0,0.0,1.0,,300.0,3100.0,3004.0,243269.3680495435
+Beach,Backpacker,Train,Hostel,France,Thailand,38.0,1.0,39.0,Middle,201.0,Peak,18.0,,10.0,1.0,0.0,1.0,0.0,150.0,3206.0,8148.0,37914.0
+Cultural,Luxury,Bus,3-Star Hotel,UK,,16.0,2.0,45.0,High,266.0,Shoulder,1.0,5.0,14.0,1.0,0.0,,0.0,50.0,856.0,2594.0,33118.0
+,,Airplane,Resort,,USA,59.0,3.0,22.0,High,175.0,Off-Peak,6.0,34.0,0.0,1.0,0.0,,1.0,20.0,4061.0,4589.0,30088.0
+Religious,Family,Bus,Airbnb,Australia,,59.0,3.0,19.0,High,243.0,Peak,15.0,24.0,11.0,0.0,1.0,1.0,0.0,200.0,889.0,4904.0,3266.0
+,Business,Airplane,,,USA,,1.0,32.0,High,,Peak,11.0,2.0,11.0,,0.0,0.0,0.0,20.0,2804.0,1303.0,47360.0
+WILDLIFE,,Motorcycle,5-Star Hotel,Canada,Thailand,17.0,5.0,59.0,Ultra-High,362.0,Peak,10.0,42.0,,0.0,1.0,0.0,0.0,0.0,3996.0,5810.0,25526.0
+,Luxury,Airplane,Hostel,India,Thailand,14.0,7.0,61.0,Ultra-High,254.0,Off-Peak,15.0,26.0,13.0,0.0,1.0,1.0,0.0,300.0,305.0,3460.0,2561.0
+Cultural,Couple,Airplane,5-Star Hotel,Brazil,Italy,24.0,7.0,31.0,Middle,297.0,Shoulder,13.0,26.0,12.0,1.0,1.0,0.0,,50.0,4832.0,1145.0,1352.0
+City,Business,Car,,UK,Maldives,41.0,4.0,60.0,,127.0,Off-Peak,19.0,50.0,14.0,1.0,,1.0,0.0,300.0,,5029.0,21890.0
+,Solo,Car,Camping,UK,France,58.0,5.0,33.0,Upper-Middle,129.0,,9.0,15.0,12.0,1.0,1.0,1.0,1.0,300.0,,1810.0,42311.0
+Beach,Educational,Airplane,Hostel,Japan,Thailand,6.0,1.0,19.0,Ultra-High,63.0,Peak,7.0,,3.0,0.0,1.0,1.0,0.0,100.0,,4813.0,43580.0
+Beach,Couple,Car,3-Star Hotel,India,Japan,34.0,4.0,43.0,Upper-Middle,200.0,Shoulder,,,4.0,1.0,1.0,0.0,0.0,300.0,4702.0,6281.0,18044.0
+MOUNTAIN,Family,Motorcycle,3-Star Hotel,Australia,Thailand,,5.0,20.0,Upper-Middle,33.0,Festive,4.0,45.0,15.0,0.0,,1.0,1.0,300.0,2529.0,9737.0,26961.0
+Cultural,Couple,Car,5-Star Hotel,,Morocco,3.0,2.0,47.0,Low,348.0,,13.0,58.0,1.0,0.0,0.0,0.0,0.0,50.0,,7722.0,12864.0
+Mountain,Business,,Motel,Japan,Spain,19.0,7.0,58.0,Upper-Middle,221.0,Festive,14.0,17.0,10.0,1.0,0.0,0.0,0.0,150.0,2678.0,8176.0,34684.0
+Mountain,Educational,Train,Camping,Japan,UAE,54.0,6.0,62.0,Ultra-High,193.0,Peak,15.0,54.0,0.0,0.0,1.0,1.0,,0.0,4582.0,6923.0,14817.0
+City,Solo,Bus,3-Star Hotel,Australia,,28.0,5.0,67.0,Upper-Middle,304.0,,18.0,53.0,4.0,1.0,1.0,1.0,,300.0,635.0,966.0,10512.0
+MOUNTAIN,Backpacker,,,France,Thailand,59.0,,50.0,,224.0,Peak,3.0,51.0,6.0,1.0,0.0,1.0,1.0,,3885.0,6799.0,24362.0
+Wellness,Backpacker,Bus,Motel,China,,35.0,1.0,20.0,,343.0,Shoulder,18.0,5.0,15.0,0.0,1.0,0.0,1.0,,,2733.0,47673.0
+Historical,Educational,Airplane,Motel,,Maldives,8.0,7.0,29.0,Upper-Middle,,Shoulder,,48.0,3.0,,0.0,0.0,1.0,0.0,1879.0,4375.0,18878.0
+,Family,Bus,5-Star Hotel,France,,9.0,3.0,58.0,Upper-Middle,277.0,Festive,2.0,56.0,10.0,0.0,1.0,,0.0,300.0,4779.0,1526.0,11118.0
+Cultural,Couple,Cruise Ship,Hostel,UK,UAE,4.0,2.0,18.0,High,129.0,Shoulder,15.0,40.0,6.0,1.0,1.0,,0.0,300.0,,,29559.0
+Mountain,Couple,Car,5-Star Hotel,Germany,Spain,1.0,4.0,54.0,Ultra-High,156.0,Shoulder,,7.0,13.0,1.0,1.0,,0.0,20.0,1602.0,,41446.0
+,Backpacker,Car,Motel,UK,Italy,22.0,6.0,31.0,High,1.0,Off-Peak,,54.0,8.0,1.0,0.0,0.0,1.0,100.0,4117.0,4358.0,2872.0
+culinary ,Group Tour,Motorcycle,,,Italy,57.0,2.0,50.0,Middle,3.0,Peak,19.0,,8.0,1.0,0.0,1.0,0.0,100.0,3808.0,3315.0,37588.0
+Wildlife,Family,Car,Motel,Australia,Morocco,21.0,2.0,45.0,Upper-Middle,334.0,Peak,6.0,56.0,,,0.0,0.0,0.0,300.0,1111.0,594.0,19137.0
+Beach,,Bus,4-Star Hotel,France,Thailand,28.0,7.0,27.0,Middle,112.0,Peak,3.0,54.0,6.0,1.0,1.0,,0.0,0.0,3124.0,3405.0,141448.9755584767
+beach ,Educational,Motorcycle,Hostel,Japan,UAE,6.0,4.0,39.0,Middle,230.0,Festive,,15.0,9.0,0.0,0.0,0.0,1.0,,4477.0,5001.0,27947.0
+Beach,Couple,Cruise Ship,Resort,Brazil,Italy,48.0,,30.0,,129.0,Peak,4.0,40.0,6.0,1.0,1.0,0.0,1.0,300.0,481.0,,10789.0
+Mountain,Group Tour,Cruise Ship,5-Star Hotel,India,Thailand,53.0,1.0,44.0,Ultra-High,182.0,Festive,,31.0,14.0,0.0,1.0,1.0,0.0,50.0,3890.0,2071.0,7018.0
+Beach,Group Tour,Car,Motel,Japan,Morocco,2.0,,54.0,Low,78.0,Peak,16.0,0.0,18.0,1.0,1.0,1.0,0.0,150.0,547.0,5800.0,46131.0
+,Group Tour,Cruise Ship,,,Italy,16.0,4.0,27.0,Low,177.0,Shoulder,15.0,9.0,17.0,0.0,0.0,,0.0,,4100.0,7761.0,41842.0
+Wildlife,Couple,Bus,3-Star Hotel,Australia,Thailand,51.0,,69.0,Middle,,,,6.0,15.0,0.0,,1.0,0.0,20.0,2961.0,3761.0,40802.0
+Beach,,,Airbnb,Japan,Japan,35.0,7.0,73.0,Upper-Middle,249.0,Festive,9.0,36.0,13.0,0.0,1.0,1.0,,150.0,3458.0,6925.0,34869.0
+Beach,Business,Airplane,Airbnb,Canada,,30.0,3.0,66.0,Ultra-High,101.0,Off-Peak,1.0,22.0,11.0,1.0,0.0,0.0,1.0,200.0,3272.0,9328.0,14179.0
+Religious,Family,Bus,Motel,Canada,,34.0,4.0,54.0,High,144.0,Peak,12.0,6.0,16.0,0.0,,1.0,,150.0,1683.0,7848.0,10623.0
+histrocal,Luxury,Cruise Ship,3-Star Hotel,,,55.0,4.0,30.0,Upper-Middle,151.0,Shoulder,13.0,24.0,3.0,1.0,0.0,1.0,1.0,150.0,4846.0,9358.0,1102.0
+City,Group Tour,Airplane,4-Star Hotel,Germany,Japan,50.0,,52.0,Middle,,Off-Peak,11.0,50.0,,,0.0,,1.0,100.0,3585.0,9339.0,13091.0
+,Couple,Train,Resort,Brazil,Italy,54.0,,,Upper-Middle,108.0,Shoulder,6.0,45.0,4.0,1.0,1.0,0.0,0.0,150.0,122.0,2757.0,49443.0
+beach ,Educational,Airplane,3-Star Hotel,India,Greece,39.0,3.0,27.0,High,57.0,Shoulder,18.0,28.0,12.0,0.0,1.0,1.0,1.0,0.0,1105.0,3518.0,12212.0
+Culinary,Solo,Cruise Ship,Camping,Japan,Spain,23.0,6.0,54.0,Ultra-High,149.0,Shoulder,1.0,51.0,1.0,0.0,1.0,1.0,1.0,200.0,,6838.0,26830.0
+,Educational,Motorcycle,4-Star Hotel,India,Italy,13.0,7.0,69.0,Middle,329.0,Peak,,33.0,,1.0,1.0,0.0,0.0,0.0,183.0,3099.0,30099.0
+Religious,Solo,Cruise Ship,Airbnb,,UAE,21.0,4.0,53.0,Ultra-High,34.0,Shoulder,1.0,55.0,10.0,1.0,0.0,1.0,1.0,20.0,,9275.0,24084.0
+Historical,Business,Airplane,,,Morocco,21.0,4.0,54.0,High,357.0,,14.0,,2.0,0.0,1.0,0.0,0.0,,4793.0,9708.0,12159.0
+Mountain,Educational,Train,Airbnb,India,Greece,25.0,2.0,44.0,Upper-Middle,59.0,Shoulder,7.0,,,1.0,1.0,0.0,0.0,0.0,772.0,6211.0,14265.0
+culinary,,Motorcycle,,,Maldives,43.0,6.0,39.0,Upper-Middle,148.0,Off-Peak,9.0,25.0,,1.0,1.0,1.0,0.0,0.0,3414.0,1561.0,42582.0
+,Couple,Motorcycle,5-Star Hotel,,Spain,34.0,3.0,55.0,Ultra-High,224.0,Off-Peak,9.0,17.0,17.0,1.0,0.0,0.0,0.0,50.0,2840.0,2705.0,451185.44897098996
+,Business,Cruise Ship,Motel,China,Spain,14.0,7.0,64.0,,361.0,Shoulder,,31.0,,,0.0,1.0,1.0,50.0,1298.0,1095.0,45677.0
+,Group Tour,Bus,4-Star Hotel,UK,Maldives,40.0,7.0,57.0,Ultra-High,230.0,Shoulder,1.0,59.0,1.0,,0.0,0.0,1.0,,393.0,4273.0,24348.0
+wildlife,Group Tour,Airplane,Airbnb,USA,Spain,39.0,2.0,40.0,,177.0,Peak,12.0,31.0,18.0,1.0,0.0,,1.0,150.0,1935.0,7735.0,47690.0
+Religious,Couple,Train,Hostel,Australia,France,53.0,5.0,19.0,Middle,101.0,Festive,14.0,5.0,5.0,1.0,0.0,0.0,0.0,,,4584.0,40157.0
+city,Luxury,Airplane,4-Star Hotel,Australia,,33.0,4.0,38.0,,180.0,,6.0,7.0,17.0,1.0,1.0,0.0,0.0,20.0,4860.0,3488.0,40436.0
+City,Business,Motorcycle,Resort,Australia,USA,55.0,7.0,43.0,,138.0,Shoulder,1.0,1.0,18.0,1.0,1.0,1.0,0.0,,3998.0,9791.0,19064.0
+Wildlife,,Train,Hostel,Japan,Spain,51.0,1.0,,Low,,,11.0,35.0,1.0,1.0,,1.0,0.0,20.0,4910.0,,1939.0
+,Family,Cruise Ship,Resort,Germany,Maldives,,1.0,58.0,High,296.0,Off-Peak,5.0,18.0,3.0,0.0,1.0,0.0,,300.0,,6231.0,37590.0
+Mountain,Group Tour,Motorcycle,,India,France,32.0,7.0,69.0,Upper-Middle,338.0,Peak,12.0,,,1.0,1.0,1.0,,,,1126.0,34468.0
+MOUNTAIN,Solo,Train,Hostel,Brazil,Greece,55.0,,40.0,Upper-Middle,280.0,Festive,15.0,56.0,15.0,1.0,1.0,1.0,1.0,150.0,,7879.0,47182.0
+Religious,Family,,Resort,Japan,Thailand,2.0,3.0,42.0,Middle,240.0,Peak,9.0,27.0,3.0,1.0,1.0,,0.0,0.0,531.0,2264.0,13529.0
+Wellness,Solo,Airplane,4-Star Hotel,Japan,Spain,18.0,7.0,23.0,,112.0,Peak,,0.0,,,0.0,1.0,0.0,50.0,1861.0,6640.0,20337.0
+Historical,Group Tour,Airplane,Resort,Brazil,,40.0,7.0,57.0,Low,246.0,Peak,13.0,57.0,13.0,1.0,1.0,0.0,0.0,50.0,1585.0,,38931.0
+City,Couple,Car,,India,France,,2.0,,Middle,109.0,Off-Peak,,37.0,18.0,1.0,0.0,,,0.0,656.0,6441.0,23878.0
+,Educational,Motorcycle,5-Star Hotel,Australia,Maldives,14.0,1.0,20.0,High,115.0,Shoulder,15.0,12.0,8.0,0.0,1.0,0.0,,,,6339.0,16708.0
+,Backpacker,Cruise Ship,Resort,USA,Maldives,29.0,7.0,20.0,High,291.0,Shoulder,14.0,26.0,10.0,0.0,0.0,1.0,1.0,200.0,131.0,435.0,5876.0
+,Solo,Motorcycle,Airbnb,,Spain,15.0,6.0,33.0,Upper-Middle,343.0,Festive,12.0,27.0,5.0,1.0,0.0,1.0,0.0,200.0,3237.0,9277.0,37343.0
+city,Solo,,3-Star Hotel,,Italy,7.0,2.0,60.0,Middle,193.0,Off-Peak,,37.0,12.0,,1.0,0.0,0.0,150.0,2484.0,6753.0,25630.0
+,Solo,,Motel,Brazil,Japan,40.0,6.0,48.0,Upper-Middle,269.0,Shoulder,11.0,35.0,17.0,1.0,0.0,0.0,0.0,0.0,3732.0,4939.0,24069.0
+,Backpacker,Car,Airbnb,,UAE,35.0,6.0,46.0,Low,330.0,Off-Peak,12.0,3.0,10.0,1.0,1.0,0.0,1.0,300.0,1806.0,1895.0,24270.0
+histrocal,Couple,Airplane,4-Star Hotel,Germany,Italy,51.0,6.0,56.0,Middle,68.0,Peak,3.0,29.0,10.0,1.0,0.0,0.0,1.0,200.0,4326.0,4167.0,35679.0
+Historical,Family,Train,Motel,Australia,Morocco,2.0,7.0,21.0,Ultra-High,19.0,Peak,,,,0.0,0.0,0.0,0.0,300.0,3983.0,2882.0,20341.0
+CITY,Group Tour,,Hostel,Brazil,Thailand,37.0,4.0,,Middle,77.0,Shoulder,17.0,4.0,8.0,,0.0,1.0,0.0,200.0,,,9161.0
+Wildlife,Couple,,3-Star Hotel,Germany,,4.0,3.0,57.0,Middle,,Off-Peak,13.0,,3.0,1.0,1.0,1.0,1.0,150.0,4002.0,802.0,29963.0
+cultural,Backpacker,Train,,France,France,55.0,5.0,,Upper-Middle,172.0,Shoulder,8.0,28.0,8.0,0.0,1.0,1.0,0.0,100.0,4639.0,,38764.0
+Culinary,Business,Car,Airbnb,,Italy,29.0,,44.0,Ultra-High,299.0,,4.0,5.0,8.0,1.0,1.0,0.0,1.0,50.0,2703.0,4073.0,44698.0
+Religious,,,Camping,USA,Italy,58.0,6.0,44.0,High,152.0,Festive,10.0,49.0,13.0,0.0,,1.0,0.0,,1150.0,4465.0,20510.0
+Mountain,,Bus,Airbnb,Australia,Morocco,49.0,,46.0,Low,248.0,,16.0,46.0,6.0,0.0,1.0,1.0,1.0,0.0,623.0,1733.0,42823.0
+Wellness,Group Tour,Train,Resort,,France,53.0,5.0,36.0,Middle,184.0,,6.0,34.0,9.0,0.0,1.0,,1.0,20.0,565.0,611.0,2851.0
+Wildlife,Group Tour,Airplane,Airbnb,UK,Spain,53.0,5.0,42.0,Upper-Middle,238.0,Festive,1.0,25.0,15.0,1.0,0.0,,0.0,0.0,796.0,,16684.0
+Beach,Educational,Car,4-Star Hotel,,Japan,32.0,5.0,31.0,High,276.0,Off-Peak,4.0,5.0,10.0,1.0,0.0,0.0,0.0,200.0,4871.0,1602.0,18254.803164204906
+Mountain,Luxury,Cruise Ship,3-Star Hotel,,Greece,33.0,4.0,74.0,Middle,323.0,Peak,3.0,,14.0,0.0,1.0,1.0,0.0,100.0,2221.0,4600.0,32329.0
+City,Group Tour,Motorcycle,Camping,France,UAE,3.0,4.0,22.0,Low,194.0,Shoulder,18.0,16.0,2.0,1.0,,0.0,1.0,100.0,2419.0,1950.0,33991.0
+CULTURAL,Luxury,Bus,5-Star Hotel,Canada,Italy,35.0,,29.0,Ultra-High,,Peak,15.0,,2.0,0.0,0.0,1.0,1.0,300.0,1121.0,9131.0,4657.0
+Beach,Luxury,Bus,Airbnb,Germany,France,40.0,7.0,28.0,High,176.0,Off-Peak,7.0,24.0,6.0,0.0,1.0,0.0,,150.0,486.0,4186.0,47714.0
+Historical,Educational,Cruise Ship,3-Star Hotel,,Thailand,33.0,1.0,35.0,,258.0,,,3.0,14.0,0.0,1.0,0.0,0.0,20.0,1588.0,132.0,47804.0
+Historical,Couple,Motorcycle,3-Star Hotel,Japan,Spain,30.0,4.0,35.0,,89.0,Off-Peak,4.0,34.0,1.0,1.0,,0.0,0.0,200.0,1457.0,1422.0,22013.0
+city,Solo,Bus,Airbnb,USA,Morocco,56.0,,49.0,High,340.0,Festive,12.0,,19.0,,0.0,,0.0,300.0,4359.0,679.0,10271.0
+Wellness,Business,Airplane,Resort,Germany,UAE,11.0,7.0,55.0,High,177.0,Festive,9.0,0.0,9.0,,0.0,0.0,0.0,150.0,,,32773.0
+,Solo,Cruise Ship,,Brazil,Morocco,27.0,2.0,47.0,Low,,Festive,2.0,,,0.0,1.0,0.0,0.0,100.0,3888.0,2679.0,6304.0
+Culinary,Business,,Camping,India,France,6.0,2.0,67.0,Low,119.0,Off-Peak,5.0,40.0,14.0,1.0,,1.0,0.0,200.0,2864.0,716.0,12623.0
+city,Group Tour,Train,,UK,Morocco,31.0,3.0,30.0,Upper-Middle,349.0,Off-Peak,13.0,44.0,17.0,0.0,1.0,0.0,1.0,20.0,,4880.0,40023.0
+City,Luxury,Airplane,3-Star Hotel,India,Morocco,50.0,2.0,30.0,High,,Peak,6.0,30.0,0.0,1.0,1.0,1.0,0.0,,,9224.0,11882.0
+MOUNTAIN,Solo,Cruise Ship,Resort,Australia,Italy,37.0,7.0,37.0,Upper-Middle,,Festive,2.0,4.0,,,,0.0,,100.0,4022.0,4668.0,35357.0
+Cultural,Luxury,,,India,Greece,54.0,3.0,19.0,Middle,209.0,,10.0,21.0,3.0,0.0,0.0,,0.0,,3822.0,3466.0,31950.0
+Wellness,,Train,4-Star Hotel,France,USA,55.0,2.0,72.0,Upper-Middle,221.0,Festive,2.0,9.0,5.0,0.0,1.0,0.0,0.0,200.0,4474.0,2380.0,31823.0
+,,Train,Motel,Germany,Maldives,3.0,7.0,23.0,Ultra-High,92.0,Peak,9.0,23.0,19.0,1.0,0.0,1.0,,300.0,,,20160.0
+Mountain,Group Tour,Motorcycle,4-Star Hotel,Brazil,Italy,37.0,5.0,74.0,Middle,335.0,Off-Peak,1.0,57.0,,0.0,0.0,0.0,0.0,150.0,754.0,2277.0,18251.0
+Wildlife,Luxury,Bus,4-Star Hotel,Canada,France,5.0,1.0,45.0,Middle,126.0,Off-Peak,1.0,,4.0,0.0,1.0,0.0,0.0,200.0,524.0,901.0,48238.0
+Religious,Solo,Airplane,4-Star Hotel,USA,USA,10.0,3.0,44.0,Middle,53.0,Shoulder,,14.0,12.0,0.0,1.0,0.0,1.0,100.0,1323.0,3311.0,40105.0
+city,Backpacker,Bus,Airbnb,Australia,Spain,12.0,1.0,66.0,Low,361.0,Festive,10.0,43.0,10.0,1.0,1.0,1.0,1.0,150.0,4015.0,9323.0,35356.0
+,Luxury,Motorcycle,,,,47.0,1.0,48.0,High,331.0,Shoulder,,29.0,12.0,1.0,1.0,0.0,0.0,100.0,2221.0,8603.0,19591.0
+Adventure,Couple,Cruise Ship,4-Star Hotel,Brazil,Spain,14.0,4.0,61.0,,,Shoulder,8.0,53.0,,1.0,1.0,1.0,,,297.0,8879.0,2120.0
+Wildlife,,,Camping,,,,4.0,66.0,Ultra-High,,Shoulder,8.0,44.0,16.0,1.0,1.0,,,200.0,,5391.0,48723.0
+wildlife,Educational,Car,5-Star Hotel,Japan,Italy,32.0,1.0,25.0,Upper-Middle,293.0,,19.0,28.0,12.0,1.0,0.0,0.0,,0.0,3888.0,6767.0,33227.0
+Historical,Educational,Train,5-Star Hotel,Germany,France,20.0,,43.0,Middle,105.0,Off-Peak,8.0,57.0,,,0.0,0.0,0.0,300.0,,9495.0,12927.0
+,Solo,Airplane,3-Star Hotel,Germany,Spain,,3.0,30.0,Low,154.0,Shoulder,16.0,24.0,11.0,1.0,0.0,1.0,1.0,300.0,1663.0,,20035.0
+,Backpacker,Airplane,Airbnb,China,Greece,14.0,,,Ultra-High,262.0,Festive,2.0,48.0,11.0,0.0,0.0,0.0,0.0,300.0,3756.0,,24568.0
+City,Educational,Bus,,India,,34.0,3.0,,Upper-Middle,235.0,Off-Peak,15.0,15.0,7.0,1.0,0.0,0.0,1.0,50.0,3803.0,57.0,26406.0
+Cultural,Luxury,Airplane,,Japan,France,40.0,2.0,58.0,,281.0,,,43.0,1.0,0.0,0.0,1.0,0.0,200.0,1936.0,509.0,47744.0
+Cultural,Solo,Airplane,,Australia,Thailand,31.0,3.0,,,164.0,Off-Peak,14.0,50.0,16.0,1.0,0.0,1.0,0.0,0.0,4683.0,9460.0,2830.0
+cultural,Luxury,,Camping,Canada,Italy,21.0,6.0,39.0,High,262.0,Off-Peak,16.0,11.0,18.0,0.0,1.0,1.0,1.0,20.0,2168.0,652.0,38774.0
+Adventure,Luxury,Train,3-Star Hotel,UK,France,50.0,5.0,67.0,High,294.0,Peak,17.0,54.0,13.0,1.0,1.0,0.0,0.0,150.0,4045.0,2892.0,9563.0
+Religious,Solo,Train,Airbnb,Brazil,Italy,18.0,3.0,43.0,Ultra-High,,Shoulder,15.0,19.0,5.0,0.0,1.0,0.0,0.0,100.0,3439.0,7999.0,56235.84591562295
+culinary,Group Tour,Train,Airbnb,Brazil,Thailand,58.0,2.0,,Low,331.0,,14.0,53.0,12.0,1.0,0.0,0.0,0.0,150.0,,5792.0,42437.0
+,Solo,Motorcycle,Airbnb,China,Maldives,21.0,7.0,53.0,Low,,Off-Peak,11.0,18.0,2.0,,0.0,0.0,0.0,150.0,4709.0,7549.0,43276.0
+Historical,Backpacker,Train,,India,UAE,21.0,4.0,27.0,High,278.0,Off-Peak,4.0,24.0,15.0,1.0,0.0,,0.0,300.0,1366.0,9630.0,47810.0
+Historical,Educational,,5-Star Hotel,Canada,Thailand,26.0,6.0,71.0,Upper-Middle,113.0,Shoulder,6.0,10.0,3.0,0.0,1.0,1.0,1.0,300.0,1934.0,9617.0,28905.0
+Wellness,,Airplane,Motel,Brazil,Italy,56.0,4.0,26.0,Low,185.0,,15.0,22.0,19.0,0.0,1.0,1.0,0.0,100.0,3865.0,4433.0,42461.0
+City,Couple,Airplane,Hostel,,,,7.0,33.0,Middle,78.0,Off-Peak,2.0,57.0,16.0,0.0,0.0,0.0,0.0,20.0,2287.0,5670.0,3454.0
+Religious,Luxury,,Motel,USA,Morocco,48.0,6.0,53.0,Middle,74.0,Off-Peak,,,7.0,0.0,1.0,,0.0,100.0,4135.0,3512.0,44018.0
+Historical,Educational,Cruise Ship,Hostel,,Morocco,16.0,2.0,34.0,High,32.0,Festive,,31.0,16.0,0.0,1.0,0.0,0.0,0.0,2564.0,9549.0,11544.0
+Historical,Solo,Train,4-Star Hotel,India,UAE,35.0,3.0,61.0,High,302.0,Shoulder,8.0,26.0,0.0,1.0,1.0,0.0,1.0,,4354.0,8111.0,16878.0
+Wildlife,Solo,Airplane,Resort,,Japan,54.0,1.0,69.0,Ultra-High,157.0,Shoulder,9.0,26.0,15.0,1.0,1.0,1.0,0.0,,,836.0,48005.0
+Cultural,Family,Cruise Ship,Hostel,Germany,Maldives,,2.0,41.0,Ultra-High,275.0,Festive,7.0,23.0,19.0,0.0,1.0,0.0,0.0,100.0,2080.0,3184.0,13632.0
+Mountain,Business,Cruise Ship,Resort,Australia,Thailand,58.0,1.0,68.0,Ultra-High,341.0,Festive,13.0,4.0,10.0,0.0,0.0,1.0,0.0,,4221.0,1600.0,35881.0
+Mountain,Family,Airplane,3-Star Hotel,Canada,Maldives,52.0,7.0,,High,352.0,Peak,17.0,52.0,12.0,0.0,1.0,0.0,0.0,20.0,581.0,3436.0,28672.0
+Mountain,,Car,,Japan,France,5.0,7.0,59.0,Ultra-High,,Festive,2.0,55.0,0.0,,0.0,0.0,0.0,200.0,2786.0,4408.0,11623.0
+CULTURAL,Business,Airplane,,Japan,Maldives,48.0,,61.0,,249.0,Off-Peak,19.0,27.0,10.0,0.0,1.0,1.0,0.0,200.0,1170.0,3009.0,35481.0
+Historical,Business,Train,Motel,China,Italy,44.0,,,High,297.0,Festive,2.0,22.0,19.0,1.0,0.0,0.0,0.0,,3222.0,3462.0,30025.0
+Mountain,Solo,,Motel,UK,Spain,,,67.0,Low,154.0,Off-Peak,1.0,50.0,12.0,1.0,1.0,0.0,1.0,20.0,4695.0,4489.0,3686.0
+Cultural,Solo,Train,Resort,Brazil,Japan,9.0,,35.0,Low,93.0,Shoulder,1.0,54.0,11.0,0.0,0.0,0.0,1.0,0.0,2557.0,4321.0,31427.0
+histrocal,,Car,Motel,,Thailand,7.0,4.0,60.0,,126.0,Festive,,22.0,11.0,1.0,1.0,,1.0,0.0,2425.0,,3093.0
+MOUNTAIN,Business,Bus,Hostel,China,Greece,41.0,6.0,31.0,,346.0,Festive,13.0,21.0,9.0,1.0,1.0,0.0,1.0,,4020.0,7747.0,13040.0
+,Solo,Motorcycle,5-Star Hotel,USA,Morocco,,1.0,39.0,Middle,104.0,Shoulder,15.0,56.0,,1.0,0.0,0.0,1.0,0.0,4770.0,9976.0,21655.0
+Religious,Group Tour,Bus,5-Star Hotel,France,Thailand,1.0,5.0,,High,134.0,Festive,19.0,,19.0,1.0,1.0,1.0,0.0,300.0,3026.0,,2381.0
+MOUNTAIN,Business,Motorcycle,Resort,,France,49.0,4.0,52.0,Upper-Middle,157.0,Shoulder,11.0,18.0,4.0,1.0,0.0,0.0,0.0,150.0,833.0,4631.0,29977.0
+wellness,Couple,Bus,Motel,Brazil,Spain,10.0,7.0,42.0,Middle,348.0,Peak,12.0,,,0.0,,0.0,1.0,,106.0,,38615.0
+CITY,Couple,Airplane,Resort,USA,Thailand,,5.0,41.0,High,278.0,Off-Peak,17.0,37.0,9.0,0.0,0.0,1.0,0.0,150.0,3784.0,217.0,22579.0
+Wildlife,Backpacker,Airplane,5-Star Hotel,Brazil,Maldives,11.0,1.0,,Ultra-High,196.0,Peak,3.0,54.0,6.0,0.0,1.0,0.0,0.0,0.0,1018.0,941.0,33273.0
+culinary ,Educational,Cruise Ship,5-Star Hotel,China,,59.0,5.0,,Ultra-High,248.0,Peak,4.0,,13.0,1.0,1.0,0.0,1.0,,4824.0,,17657.0
+Historical,Educational,Train,Hostel,Brazil,Morocco,28.0,2.0,68.0,Upper-Middle,338.0,Festive,19.0,38.0,19.0,1.0,1.0,0.0,,50.0,1183.0,8430.0,19403.0
+Beach,Business,Cruise Ship,Hostel,UK,Spain,22.0,6.0,69.0,Ultra-High,68.0,,8.0,9.0,8.0,0.0,0.0,0.0,1.0,100.0,368.0,,34470.0
+Beach,Business,Train,5-Star Hotel,,Thailand,10.0,7.0,,High,99.0,Peak,19.0,27.0,19.0,1.0,0.0,0.0,1.0,50.0,,9390.0,24031.0
+Beach,,Airplane,5-Star Hotel,Australia,Maldives,13.0,3.0,,,207.0,Peak,4.0,43.0,13.0,0.0,,0.0,0.0,100.0,401.0,3532.0,34507.0
+Wildlife,Luxury,Train,Airbnb,UK,France,28.0,5.0,58.0,,109.0,Shoulder,12.0,,,0.0,0.0,0.0,0.0,,587.0,8381.0,25797.0
+Mountain,Luxury,Airplane,Resort,,Morocco,53.0,2.0,66.0,Middle,179.0,Off-Peak,12.0,35.0,,0.0,0.0,0.0,,,,4860.0,1226.0
+CITY,Couple,Motorcycle,Motel,India,,3.0,7.0,63.0,High,29.0,Off-Peak,4.0,42.0,12.0,0.0,,1.0,0.0,0.0,4730.0,,10833.0
+,,Motorcycle,,France,USA,27.0,2.0,27.0,Ultra-High,227.0,Off-Peak,9.0,56.0,14.0,1.0,0.0,1.0,0.0,100.0,1681.0,6473.0,34376.0
+,Backpacker,Airplane,3-Star Hotel,Germany,France,,4.0,48.0,Upper-Middle,232.0,Off-Peak,10.0,52.0,16.0,1.0,0.0,0.0,1.0,0.0,,1950.0,7002.0
+,Backpacker,Motorcycle,Camping,USA,France,39.0,3.0,50.0,Upper-Middle,74.0,Shoulder,14.0,16.0,0.0,1.0,0.0,0.0,0.0,0.0,1997.0,,34339.0
+Adventure,Backpacker,Bus,3-Star Hotel,Canada,Japan,52.0,1.0,47.0,Low,279.0,Festive,,58.0,,0.0,,1.0,0.0,150.0,816.0,,15587.0
+Beach,Solo,Cruise Ship,Resort,Japan,USA,12.0,1.0,,,322.0,,4.0,48.0,6.0,0.0,0.0,0.0,0.0,300.0,3833.0,283.0,35992.0
+Beach,Family,Cruise Ship,Hostel,Germany,Spain,45.0,7.0,19.0,High,182.0,Off-Peak,,31.0,0.0,1.0,0.0,0.0,1.0,300.0,166.0,4340.0,47624.0
+Historical,Group Tour,Bus,Camping,India,Maldives,17.0,1.0,71.0,,347.0,Off-Peak,8.0,55.0,7.0,0.0,,0.0,0.0,200.0,4843.0,,47631.0
+City,Group Tour,Bus,3-Star Hotel,,USA,27.0,4.0,50.0,Upper-Middle,106.0,Peak,4.0,16.0,12.0,1.0,,1.0,1.0,50.0,2981.0,4353.0,16715.0
+Religious,Backpacker,Train,Camping,USA,,21.0,5.0,50.0,Upper-Middle,78.0,Shoulder,6.0,1.0,9.0,0.0,1.0,0.0,1.0,150.0,4720.0,,47095.0
+Wildlife,Solo,Motorcycle,Motel,UK,,,3.0,71.0,High,324.0,,9.0,34.0,,0.0,,0.0,,300.0,2099.0,2755.0,42752.0
+Wildlife,Educational,Car,Motel,Australia,France,25.0,3.0,39.0,Middle,166.0,Shoulder,18.0,,9.0,0.0,,1.0,0.0,150.0,,2459.0,47643.0
+BEACH,Backpacker,Train,5-Star Hotel,China,UAE,26.0,1.0,48.0,Low,106.0,Festive,19.0,50.0,16.0,1.0,1.0,0.0,1.0,0.0,896.0,3037.0,17475.0
+Culinary,,Bus,Hostel,USA,,,1.0,51.0,Middle,102.0,Peak,12.0,8.0,5.0,0.0,,,0.0,0.0,3953.0,828.0,49406.0
+BEACH,Educational,Airplane,Hostel,Canada,Morocco,16.0,2.0,24.0,High,293.0,Peak,17.0,50.0,14.0,1.0,0.0,1.0,0.0,300.0,3775.0,2742.0,30802.0
+Adventure,Luxury,Cruise Ship,Hostel,,UAE,8.0,3.0,59.0,,186.0,Festive,3.0,25.0,15.0,0.0,0.0,1.0,0.0,100.0,1846.0,6323.0,42358.0
+MOUNTAIN,Couple,Airplane,Camping,Canada,Morocco,44.0,6.0,45.0,Upper-Middle,319.0,Festive,3.0,19.0,,1.0,0.0,0.0,1.0,150.0,562.0,1758.0,25758.0
+Historical,Couple,Cruise Ship,Camping,Australia,UAE,55.0,3.0,48.0,Low,,Festive,14.0,12.0,9.0,0.0,0.0,1.0,,200.0,1325.0,7963.0,14756.0
+Historical,Business,Cruise Ship,Camping,Japan,Greece,55.0,6.0,32.0,High,317.0,Off-Peak,9.0,1.0,7.0,0.0,0.0,1.0,0.0,150.0,593.0,,7065.0
+City,Couple,,Motel,Australia,Maldives,55.0,3.0,,Ultra-High,,Off-Peak,7.0,4.0,9.0,1.0,0.0,1.0,1.0,200.0,3831.0,2598.0,46488.0
+culinary ,Backpacker,Airplane,Hostel,Brazil,Maldives,21.0,7.0,56.0,Upper-Middle,98.0,Shoulder,13.0,,12.0,0.0,1.0,1.0,0.0,300.0,1818.0,2980.0,44575.0
+Wildlife,Solo,Motorcycle,5-Star Hotel,China,Maldives,38.0,6.0,55.0,,144.0,Off-Peak,8.0,32.0,11.0,0.0,1.0,0.0,0.0,100.0,4651.0,6755.0,45055.0
+adventure,Luxury,Motorcycle,3-Star Hotel,,Italy,36.0,2.0,71.0,Low,290.0,Peak,3.0,29.0,16.0,1.0,0.0,1.0,0.0,20.0,3821.0,3752.0,45347.0
+,Group Tour,Bus,4-Star Hotel,Japan,Morocco,18.0,6.0,61.0,Low,189.0,Shoulder,13.0,58.0,1.0,1.0,1.0,0.0,1.0,150.0,2892.0,,14454.0
+,Backpacker,Bus,Resort,France,,23.0,3.0,19.0,High,,Shoulder,17.0,50.0,,0.0,0.0,1.0,,0.0,912.0,9351.0,10968.0
+,Solo,Airplane,Resort,Australia,Spain,26.0,1.0,38.0,Low,145.0,Shoulder,2.0,46.0,16.0,1.0,0.0,1.0,0.0,100.0,3183.0,4220.0,25279.0
+Beach,Luxury,Bus,5-Star Hotel,Germany,Japan,36.0,5.0,54.0,Low,157.0,Off-Peak,18.0,1.0,6.0,0.0,,1.0,1.0,50.0,,6570.0,27690.0
+cultural,Couple,,Airbnb,India,Greece,3.0,2.0,26.0,High,328.0,Peak,,37.0,18.0,0.0,,0.0,0.0,,,7890.0,10193.0
+Wellness,,Bus,,China,UAE,28.0,3.0,32.0,Ultra-High,142.0,Festive,17.0,33.0,0.0,1.0,1.0,1.0,1.0,150.0,1463.0,6495.0,42417.0
+Historical,,Cruise Ship,Motel,China,Japan,22.0,6.0,58.0,High,32.0,Off-Peak,11.0,42.0,1.0,1.0,,0.0,1.0,300.0,,2963.0,29305.0
+Culinary,Backpacker,Bus,Motel,,Morocco,30.0,6.0,,High,261.0,Peak,3.0,29.0,,0.0,1.0,0.0,0.0,200.0,,8101.0,12615.0
+,Educational,Airplane,3-Star Hotel,Australia,Italy,,3.0,56.0,Upper-Middle,215.0,,2.0,38.0,1.0,1.0,1.0,1.0,0.0,50.0,3015.0,6354.0,22902.0
+City,Backpacker,Airplane,Airbnb,Australia,Thailand,,5.0,71.0,Low,,Festive,8.0,,1.0,1.0,,0.0,0.0,20.0,3704.0,5536.0,39379.0
+Mountain,Solo,Bus,Airbnb,India,Japan,40.0,,,High,227.0,Shoulder,5.0,,16.0,1.0,0.0,1.0,1.0,100.0,,5970.0,21244.0
+Mountain,Educational,Bus,Airbnb,UK,Italy,34.0,5.0,31.0,Low,291.0,Off-Peak,8.0,30.0,7.0,1.0,1.0,0.0,,200.0,683.0,106.0,45047.0
+,Backpacker,Cruise Ship,5-Star Hotel,,Thailand,32.0,1.0,25.0,,349.0,Peak,1.0,,13.0,0.0,1.0,1.0,1.0,20.0,2441.0,5663.0,33573.0
+Adventure,Family,Car,Camping,USA,Japan,35.0,2.0,34.0,Upper-Middle,191.0,Peak,17.0,14.0,0.0,1.0,1.0,0.0,1.0,100.0,4495.0,3494.0,6663.0
+,Business,Cruise Ship,Hostel,USA,Thailand,2.0,5.0,22.0,Middle,63.0,Peak,4.0,12.0,8.0,0.0,,1.0,1.0,200.0,3976.0,8728.0,41052.0
+Cultural,Luxury,Cruise Ship,4-Star Hotel,UK,,46.0,3.0,32.0,Upper-Middle,361.0,,16.0,12.0,5.0,0.0,1.0,1.0,0.0,50.0,2668.0,3206.0,15974.0
+Adventure,,Bus,,Brazil,Greece,25.0,3.0,36.0,,309.0,Off-Peak,2.0,10.0,13.0,1.0,1.0,1.0,1.0,300.0,1712.0,1520.0,22040.0
+Mountain,Business,,3-Star Hotel,,France,56.0,3.0,59.0,Ultra-High,97.0,Shoulder,2.0,49.0,3.0,,0.0,,0.0,50.0,1519.0,6339.0,44114.0
+Wellness,,Car,4-Star Hotel,France,,36.0,1.0,40.0,Low,3.0,Off-Peak,11.0,55.0,8.0,0.0,0.0,1.0,0.0,50.0,1288.0,453.0,42539.0
+Cultural,Family,Train,Camping,USA,Morocco,17.0,,,High,285.0,Shoulder,16.0,52.0,16.0,0.0,0.0,0.0,0.0,20.0,1664.0,4867.0,243677.42608215616
+beach ,Family,Car,3-Star Hotel,UK,Thailand,20.0,4.0,58.0,Ultra-High,,Peak,4.0,27.0,13.0,0.0,1.0,1.0,0.0,20.0,,697.0,12005.0
+Culinary,Couple,Bus,Camping,Australia,Maldives,38.0,6.0,32.0,Ultra-High,,Off-Peak,6.0,17.0,7.0,1.0,,1.0,1.0,200.0,1889.0,1701.0,8093.0
+Wellness,Couple,Motorcycle,Hostel,India,,16.0,4.0,,Ultra-High,127.0,Off-Peak,3.0,27.0,14.0,0.0,1.0,1.0,0.0,150.0,1173.0,4804.0,4736.0
+City,Group Tour,,3-Star Hotel,UK,Japan,,6.0,55.0,Upper-Middle,182.0,Festive,19.0,14.0,0.0,1.0,1.0,1.0,0.0,150.0,2683.0,6287.0,36723.0
+Wellness,Luxury,Airplane,Airbnb,India,UAE,51.0,4.0,65.0,Low,229.0,Off-Peak,,,,,1.0,0.0,0.0,50.0,2395.0,4398.0,27272.0
+Beach,Family,Car,5-Star Hotel,India,Maldives,15.0,6.0,38.0,High,,Festive,4.0,38.0,12.0,0.0,0.0,0.0,0.0,200.0,3365.0,9202.0,37470.0
+,Educational,,4-Star Hotel,USA,Maldives,25.0,5.0,51.0,High,281.0,Peak,13.0,,8.0,0.0,1.0,0.0,1.0,100.0,1644.0,1813.0,24084.0
+Historical,Luxury,Bus,Resort,,Greece,,1.0,,Low,309.0,Peak,9.0,,6.0,1.0,0.0,,0.0,300.0,1953.0,1701.0,37609.0
+Cultural,Group Tour,Car,Airbnb,Canada,Japan,21.0,6.0,41.0,High,225.0,Peak,15.0,50.0,16.0,,0.0,0.0,0.0,,2193.0,8479.0,28828.0
+cultural,Group Tour,Bus,,Australia,Spain,14.0,4.0,45.0,Ultra-High,82.0,Shoulder,1.0,,8.0,0.0,0.0,0.0,0.0,200.0,529.0,9874.0,11557.0
+CITY,,Bus,Airbnb,UK,Maldives,3.0,1.0,47.0,Upper-Middle,28.0,Off-Peak,15.0,5.0,12.0,0.0,,,,200.0,2347.0,,183898.33049991407
+Culinary,Group Tour,Motorcycle,4-Star Hotel,UK,Italy,10.0,6.0,41.0,Ultra-High,,Festive,19.0,,13.0,,1.0,1.0,0.0,100.0,2635.0,640.0,30130.0
+Cultural,Couple,Bus,Hostel,UK,Thailand,10.0,5.0,24.0,High,221.0,Peak,16.0,15.0,17.0,1.0,1.0,0.0,0.0,300.0,3083.0,8547.0,23261.0
+Cultural,Luxury,Train,Motel,China,Japan,,1.0,52.0,Middle,6.0,Festive,9.0,3.0,14.0,0.0,0.0,1.0,,20.0,4662.0,328.0,45605.0
+Religious,Group Tour,Bus,3-Star Hotel,USA,Greece,2.0,3.0,64.0,Upper-Middle,215.0,Festive,14.0,,9.0,1.0,,1.0,1.0,300.0,712.0,3271.0,46469.0
+Historical,Luxury,Motorcycle,3-Star Hotel,Germany,Thailand,,,20.0,Ultra-High,43.0,Peak,9.0,28.0,5.0,1.0,1.0,0.0,0.0,200.0,2323.0,8100.0,5516.0
+,Luxury,,,France,USA,22.0,3.0,,High,108.0,Festive,18.0,0.0,5.0,0.0,1.0,0.0,0.0,300.0,,2970.0,44827.0
+MOUNTAIN,Group Tour,Car,4-Star Hotel,Australia,Morocco,30.0,3.0,25.0,,355.0,Shoulder,14.0,36.0,2.0,0.0,1.0,0.0,1.0,,495.0,4179.0,9825.0
+City,Group Tour,Train,5-Star Hotel,Japan,Maldives,28.0,7.0,66.0,Upper-Middle,234.0,Festive,7.0,23.0,6.0,1.0,0.0,1.0,0.0,150.0,2303.0,,33235.0
+City,Educational,Car,Camping,China,UAE,14.0,3.0,54.0,Middle,283.0,Shoulder,11.0,6.0,0.0,0.0,0.0,,0.0,150.0,,4273.0,19079.0
+Religious,Group Tour,Car,,Canada,UAE,49.0,4.0,55.0,Middle,46.0,,9.0,15.0,19.0,0.0,0.0,0.0,0.0,20.0,857.0,3007.0,10928.0
+Adventure,Luxury,Train,Hostel,Australia,France,26.0,6.0,25.0,High,90.0,,13.0,9.0,10.0,1.0,0.0,0.0,1.0,20.0,1450.0,5036.0,40998.0
+Mountain,Backpacker,Bus,4-Star Hotel,Japan,Greece,14.0,6.0,67.0,Low,152.0,,5.0,,17.0,,0.0,1.0,,200.0,,9844.0,20444.0
+,Family,Train,Airbnb,Brazil,Italy,,5.0,72.0,Middle,144.0,Festive,11.0,52.0,12.0,1.0,0.0,1.0,0.0,0.0,2672.0,6182.0,11149.0
+City,Luxury,,Resort,India,UAE,31.0,3.0,32.0,Upper-Middle,18.0,Off-Peak,10.0,23.0,2.0,1.0,1.0,0.0,0.0,0.0,1920.0,,19629.0
+,Business,,,UK,Japan,25.0,,57.0,Upper-Middle,111.0,Shoulder,1.0,10.0,4.0,1.0,0.0,0.0,1.0,50.0,1424.0,6901.0,43070.16815900635
+Culinary,Couple,Car,5-Star Hotel,Brazil,Maldives,30.0,2.0,49.0,High,281.0,Festive,14.0,55.0,1.0,,0.0,1.0,0.0,200.0,2532.0,,34153.0
+Adventure,Couple,Bus,Camping,USA,France,21.0,,74.0,Middle,26.0,Off-Peak,5.0,6.0,12.0,1.0,1.0,0.0,0.0,,2879.0,8655.0,32699.0
+Religious,Luxury,Car,3-Star Hotel,China,Morocco,,6.0,,Low,286.0,Festive,17.0,48.0,12.0,0.0,1.0,1.0,1.0,100.0,1626.0,9555.0,27603.0
+,Solo,Bus,Camping,UK,Morocco,31.0,3.0,36.0,Low,255.0,,16.0,42.0,17.0,0.0,1.0,0.0,0.0,0.0,1385.0,949.0,33141.0
+Cultural,Family,Car,,France,Maldives,7.0,6.0,71.0,Ultra-High,238.0,Off-Peak,10.0,3.0,11.0,0.0,1.0,1.0,,50.0,384.0,5515.0,45415.0
+Adventure,Couple,Cruise Ship,4-Star Hotel,UK,USA,4.0,7.0,27.0,Low,225.0,Shoulder,9.0,23.0,13.0,0.0,0.0,0.0,,20.0,3676.0,2152.0,10633.0
+Historical,Luxury,Train,4-Star Hotel,,Japan,23.0,,49.0,Ultra-High,38.0,Peak,4.0,44.0,15.0,0.0,,1.0,1.0,200.0,,4610.0,45699.0
+CITY,Group Tour,Cruise Ship,Resort,,Greece,19.0,3.0,33.0,High,26.0,Festive,17.0,50.0,19.0,0.0,1.0,1.0,0.0,50.0,1320.0,9640.0,42681.0
+Wildlife,Group Tour,Train,,India,Spain,47.0,1.0,72.0,,325.0,Off-Peak,9.0,45.0,9.0,1.0,0.0,1.0,0.0,100.0,2724.0,9430.0,18365.0
+Culinary,Group Tour,Car,,USA,,3.0,1.0,40.0,High,323.0,Festive,16.0,30.0,14.0,1.0,1.0,,0.0,200.0,4499.0,9641.0,10285.0
+Religious,Backpacker,Cruise Ship,Motel,India,,41.0,1.0,30.0,,220.0,Peak,11.0,59.0,13.0,1.0,1.0,1.0,1.0,150.0,3445.0,,39311.0
+City,,Train,Camping,Japan,France,,5.0,73.0,Ultra-High,77.0,Shoulder,13.0,11.0,7.0,0.0,0.0,1.0,0.0,300.0,4800.0,1977.0,20565.0
+religious,Group Tour,Car,,France,Maldives,57.0,4.0,66.0,Low,1.0,Festive,10.0,52.0,3.0,1.0,,0.0,0.0,20.0,1317.0,3942.0,2129.0
+Wildlife,Family,Motorcycle,,Australia,Greece,20.0,1.0,31.0,Upper-Middle,,Shoulder,19.0,,18.0,1.0,0.0,1.0,1.0,20.0,3045.0,7030.0,18275.0
+Wellness,Backpacker,Motorcycle,,USA,,,4.0,55.0,,138.0,Off-Peak,10.0,14.0,8.0,1.0,1.0,0.0,0.0,150.0,1853.0,5502.0,30477.0
+Cultural,Family,Airplane,Resort,Germany,,3.0,1.0,72.0,Low,321.0,Off-Peak,1.0,35.0,13.0,1.0,1.0,1.0,0.0,200.0,,7194.0,5222.0
+Cultural,Solo,Bus,Hostel,China,Italy,34.0,1.0,46.0,Low,298.0,Festive,18.0,42.0,17.0,1.0,0.0,0.0,0.0,,3829.0,8760.0,1678.0
+,Educational,Cruise Ship,4-Star Hotel,USA,,15.0,,32.0,Ultra-High,124.0,Off-Peak,,,14.0,1.0,0.0,1.0,0.0,,3419.0,6957.0,22472.0
+culinary ,Family,Cruise Ship,3-Star Hotel,India,USA,50.0,5.0,,Middle,5.0,Off-Peak,8.0,27.0,19.0,1.0,1.0,,0.0,50.0,1688.0,1466.0,13153.0
+Culinary,,Cruise Ship,Airbnb,Germany,Spain,41.0,,31.0,Ultra-High,345.0,Shoulder,13.0,33.0,8.0,1.0,1.0,0.0,0.0,200.0,2244.0,,49493.0
+Adventure,Luxury,,Motel,India,Maldives,56.0,5.0,45.0,Upper-Middle,26.0,Peak,15.0,47.0,19.0,1.0,1.0,1.0,0.0,50.0,3709.0,5224.0,1968.0
+Wildlife,Group Tour,,Hostel,India,Japan,46.0,4.0,53.0,Ultra-High,11.0,Off-Peak,18.0,22.0,17.0,1.0,1.0,,1.0,100.0,4584.0,7576.0,305.0
+Religious,,Train,4-Star Hotel,USA,,10.0,4.0,27.0,Low,188.0,Festive,,8.0,10.0,0.0,1.0,1.0,0.0,50.0,,2373.0,33935.0
+,Business,Airplane,Airbnb,Canada,Thailand,28.0,4.0,28.0,Ultra-High,254.0,Off-Peak,13.0,59.0,5.0,0.0,0.0,1.0,,,3387.0,3873.0,29663.0
+Culinary,Solo,Cruise Ship,3-Star Hotel,USA,Greece,33.0,3.0,50.0,Ultra-High,215.0,Festive,17.0,37.0,13.0,0.0,,0.0,1.0,200.0,4603.0,9465.0,1715.0
+Adventure,Couple,Bus,Camping,,UAE,27.0,2.0,,Upper-Middle,355.0,Festive,16.0,20.0,3.0,0.0,0.0,0.0,0.0,20.0,181.0,5772.0,40641.0
+Wellness,Group Tour,Motorcycle,Airbnb,India,,37.0,4.0,22.0,High,286.0,,2.0,54.0,,1.0,0.0,1.0,1.0,300.0,965.0,5389.0,36672.0
+Beach,,,Motel,UK,France,3.0,4.0,55.0,Middle,44.0,,7.0,16.0,,0.0,0.0,1.0,,100.0,2988.0,1419.0,3670.0
+,Backpacker,Airplane,3-Star Hotel,Japan,Greece,21.0,7.0,67.0,Ultra-High,177.0,Festive,4.0,21.0,7.0,0.0,1.0,1.0,,50.0,1946.0,6638.0,40967.0
+Mountain,Group Tour,Bus,Camping,Australia,France,40.0,4.0,56.0,Upper-Middle,88.0,Festive,19.0,31.0,12.0,1.0,1.0,1.0,0.0,50.0,1422.0,9754.0,8974.0
+adventure,,Train,Airbnb,Brazil,Spain,53.0,4.0,31.0,High,273.0,Peak,7.0,38.0,4.0,0.0,0.0,0.0,0.0,,2664.0,4423.0,14493.0
+Wildlife,Solo,Train,Airbnb,UK,Italy,13.0,4.0,53.0,High,96.0,Off-Peak,,15.0,6.0,,1.0,1.0,0.0,50.0,1095.0,1428.0,34957.0
+Adventure,Educational,Motorcycle,Hostel,USA,Thailand,,1.0,69.0,,274.0,Off-Peak,18.0,4.0,15.0,0.0,,0.0,1.0,150.0,2956.0,,24736.0
+wildlife,Solo,Cruise Ship,Motel,Japan,UAE,47.0,2.0,53.0,Low,265.0,Shoulder,9.0,,12.0,1.0,1.0,1.0,0.0,100.0,3127.0,9911.0,21720.0
+Wellness,Business,Motorcycle,3-Star Hotel,Brazil,Maldives,9.0,1.0,43.0,Ultra-High,29.0,Shoulder,2.0,26.0,11.0,0.0,1.0,,0.0,100.0,1108.0,9935.0,2048.0
+HISTORICAL,Educational,Airplane,,Japan,Morocco,34.0,7.0,21.0,Low,150.0,,3.0,10.0,2.0,1.0,1.0,,0.0,0.0,4709.0,7576.0,38490.0
+Adventure,Business,,4-Star Hotel,France,UAE,9.0,2.0,,High,139.0,Festive,11.0,42.0,17.0,0.0,1.0,0.0,0.0,300.0,913.0,4116.0,22916.0
+Beach,Educational,Train,Hostel,India,Morocco,11.0,7.0,27.0,Ultra-High,,Peak,,11.0,3.0,,0.0,1.0,0.0,0.0,3470.0,360.0,20581.0
+city,Couple,Train,5-Star Hotel,China,Italy,39.0,6.0,34.0,High,159.0,,15.0,28.0,17.0,1.0,1.0,1.0,0.0,20.0,3603.0,,40501.0
+Cultural,Backpacker,Train,4-Star Hotel,USA,Spain,59.0,6.0,74.0,,47.0,Shoulder,13.0,7.0,3.0,0.0,1.0,1.0,0.0,,759.0,9078.0,6728.0
+,Luxury,Car,Hostel,UK,Thailand,37.0,2.0,42.0,High,236.0,Peak,19.0,39.0,,0.0,1.0,1.0,0.0,300.0,3325.0,7683.0,48937.0
+,Family,Car,Resort,Brazil,Greece,45.0,7.0,58.0,Low,4.0,Shoulder,10.0,48.0,,0.0,0.0,0.0,0.0,300.0,,6919.0,5703.0
+City,Group Tour,Bus,Camping,China,USA,36.0,1.0,34.0,Ultra-High,245.0,,19.0,47.0,18.0,1.0,1.0,,0.0,20.0,,710.0,5501.0
+Wildlife,Family,Cruise Ship,Resort,UK,,56.0,2.0,55.0,Ultra-High,,Shoulder,13.0,,12.0,0.0,0.0,1.0,1.0,150.0,1783.0,,22234.0
+Wellness,Group Tour,Train,3-Star Hotel,Australia,USA,2.0,2.0,18.0,Middle,193.0,Off-Peak,14.0,13.0,5.0,1.0,0.0,0.0,1.0,100.0,3247.0,9315.0,39179.0
+Culinary,Business,Bus,,Australia,Japan,1.0,7.0,18.0,Ultra-High,292.0,Off-Peak,14.0,,16.0,,0.0,0.0,1.0,20.0,2360.0,1508.0,27475.0
+Wellness,Business,Car,4-Star Hotel,Australia,Thailand,26.0,5.0,51.0,Ultra-High,217.0,Festive,5.0,28.0,9.0,1.0,0.0,0.0,0.0,100.0,3245.0,6717.0,44528.0
+CULTURAL,Educational,Car,Motel,China,Maldives,16.0,4.0,,,326.0,Peak,5.0,,6.0,,0.0,1.0,0.0,,308.0,7317.0,20715.0
+Wellness,Educational,Airplane,Camping,USA,Morocco,37.0,3.0,36.0,Middle,322.0,Festive,11.0,51.0,13.0,1.0,,1.0,0.0,,4930.0,9505.0,22641.0
+,Couple,Airplane,Resort,USA,Italy,32.0,6.0,49.0,Upper-Middle,,Shoulder,4.0,51.0,12.0,1.0,0.0,0.0,1.0,300.0,1845.0,2230.0,35364.0
+Mountain,Group Tour,Cruise Ship,Airbnb,China,,7.0,2.0,20.0,Low,129.0,Off-Peak,11.0,37.0,5.0,0.0,0.0,0.0,0.0,0.0,2280.0,8231.0,27697.0
+Adventure,Family,Bus,4-Star Hotel,Brazil,Italy,33.0,3.0,,High,157.0,Off-Peak,3.0,50.0,13.0,0.0,1.0,0.0,0.0,200.0,1630.0,1478.0,18281.0
+Mountain,Group Tour,Bus,Airbnb,UK,,57.0,5.0,24.0,Upper-Middle,148.0,Festive,6.0,13.0,6.0,1.0,0.0,1.0,0.0,50.0,,9874.0,39276.0
+RELIGIOUS,Group Tour,Car,,UK,UAE,26.0,3.0,45.0,Middle,,Festive,,32.0,9.0,0.0,1.0,0.0,1.0,200.0,2956.0,2806.0,48923.0
+Historical,Business,Bus,Motel,China,Maldives,47.0,3.0,,Upper-Middle,224.0,,18.0,,15.0,,0.0,1.0,0.0,200.0,1321.0,2464.0,28005.0
+beach,Backpacker,Car,4-Star Hotel,Canada,Morocco,6.0,3.0,50.0,Upper-Middle,237.0,Festive,17.0,3.0,10.0,0.0,,1.0,0.0,150.0,3880.0,3528.0,37356.0
+beach,Couple,Airplane,4-Star Hotel,China,Greece,,6.0,,Low,319.0,,2.0,25.0,6.0,1.0,1.0,1.0,0.0,,1965.0,4134.0,29072.0
+Wildlife,Educational,Airplane,,Canada,USA,21.0,6.0,63.0,Ultra-High,200.0,,13.0,7.0,6.0,0.0,1.0,1.0,0.0,150.0,3856.0,8199.0,48088.0
+Mountain,Family,Motorcycle,Resort,Japan,Thailand,52.0,6.0,28.0,Low,329.0,Festive,1.0,46.0,9.0,1.0,0.0,1.0,0.0,0.0,3004.0,6082.0,46000.0
+Beach,Family,,Camping,USA,France,46.0,3.0,51.0,Ultra-High,239.0,Off-Peak,17.0,55.0,12.0,0.0,0.0,,0.0,150.0,2170.0,4158.0,44914.0
+ADVENTURE,,Airplane,Motel,Germany,France,10.0,5.0,72.0,Ultra-High,21.0,Shoulder,16.0,27.0,,0.0,1.0,0.0,0.0,,4340.0,6838.0,43956.0
+,Couple,Airplane,3-Star Hotel,India,Japan,40.0,,60.0,Low,,Shoulder,8.0,8.0,2.0,0.0,1.0,1.0,0.0,0.0,2224.0,2029.0,41775.0
+Mountain,Luxury,Motorcycle,,UK,Italy,1.0,1.0,30.0,Ultra-High,99.0,Shoulder,5.0,12.0,5.0,1.0,1.0,0.0,1.0,150.0,1828.0,8106.0,40957.0
+Beach,Group Tour,Motorcycle,Camping,Brazil,UAE,50.0,5.0,28.0,Low,36.0,Peak,10.0,29.0,10.0,1.0,1.0,,0.0,300.0,1792.0,292.0,35831.0
+CULINARY,Group Tour,Bus,Camping,India,UAE,47.0,1.0,61.0,,,Festive,9.0,28.0,11.0,1.0,1.0,,1.0,20.0,4728.0,2187.0,24517.0
+,Educational,Bus,4-Star Hotel,,Japan,26.0,3.0,38.0,Low,,Off-Peak,12.0,19.0,11.0,1.0,1.0,,0.0,100.0,972.0,9793.0,36391.0
+Adventure,,Car,Motel,India,France,20.0,6.0,53.0,Ultra-High,171.0,Off-Peak,13.0,12.0,0.0,0.0,0.0,0.0,0.0,100.0,4862.0,6257.0,2829.0
+Mountain,Educational,Motorcycle,3-Star Hotel,Australia,Japan,39.0,4.0,42.0,High,198.0,Peak,9.0,31.0,18.0,0.0,1.0,,1.0,100.0,3472.0,3801.0,20448.0
+Beach,Group Tour,,5-Star Hotel,France,Spain,,2.0,56.0,Upper-Middle,325.0,Festive,15.0,54.0,18.0,,1.0,0.0,0.0,150.0,3572.0,9080.0,12465.0
+City,Educational,Bus,Hostel,Germany,Italy,30.0,2.0,54.0,High,141.0,Shoulder,,38.0,6.0,0.0,0.0,1.0,0.0,,257.0,2556.0,20830.0
+Wellness,Backpacker,Car,Motel,Australia,USA,55.0,,53.0,Ultra-High,112.0,,15.0,13.0,5.0,1.0,1.0,1.0,,150.0,423.0,4541.0,36419.0
+Cultural,Luxury,Car,Airbnb,France,Maldives,13.0,1.0,22.0,Middle,225.0,Off-Peak,11.0,14.0,6.0,0.0,,1.0,,0.0,346.0,6579.0,37279.0
+Historical,,Train,5-Star Hotel,USA,Spain,40.0,7.0,58.0,Low,160.0,Peak,,6.0,3.0,0.0,0.0,1.0,,0.0,800.0,3733.0,20665.0
+Adventure,Business,Airplane,Hostel,UK,USA,5.0,,33.0,Ultra-High,168.0,Festive,12.0,54.0,17.0,1.0,,1.0,,,2200.0,9439.0,2693.0
+Historical,Business,Car,3-Star Hotel,China,Maldives,38.0,7.0,51.0,Middle,200.0,,12.0,15.0,12.0,0.0,1.0,0.0,0.0,,2392.0,307.0,20153.0
+MOUNTAIN,,Bus,Resort,Brazil,,6.0,1.0,65.0,,103.0,Off-Peak,14.0,3.0,,0.0,1.0,1.0,0.0,,182.0,,12829.0
+Beach,Couple,Airplane,,USA,,45.0,3.0,30.0,Middle,327.0,Festive,,30.0,15.0,1.0,1.0,1.0,1.0,100.0,4880.0,7999.0,47827.0
+Beach,Couple,Car,5-Star Hotel,India,Thailand,38.0,4.0,30.0,Low,102.0,Peak,9.0,54.0,18.0,1.0,0.0,0.0,,150.0,3877.0,5295.0,22503.0
+City,Luxury,Cruise Ship,,France,Japan,54.0,4.0,30.0,,347.0,Festive,,54.0,17.0,0.0,0.0,1.0,1.0,200.0,576.0,5965.0,24986.0
+,,Bus,Hostel,India,Morocco,2.0,4.0,42.0,Middle,73.0,Off-Peak,,24.0,1.0,1.0,1.0,1.0,0.0,50.0,1824.0,8950.0,46653.0
+City,Business,Bus,Motel,France,Italy,28.0,3.0,23.0,Upper-Middle,67.0,Peak,8.0,21.0,14.0,,1.0,1.0,1.0,20.0,4160.0,,34052.0
+wellness,Luxury,Car,5-Star Hotel,USA,Greece,58.0,3.0,61.0,Low,216.0,Shoulder,,,15.0,,1.0,1.0,0.0,150.0,1386.0,2344.0,35031.0
+RELIGIOUS,Family,Bus,Motel,Australia,Italy,,3.0,67.0,Middle,34.0,Off-Peak,14.0,45.0,16.0,0.0,,0.0,1.0,150.0,4679.0,676.0,14670.0
+,,Cruise Ship,Resort,India,Morocco,13.0,2.0,46.0,Middle,332.0,Peak,4.0,51.0,4.0,0.0,1.0,,1.0,20.0,3255.0,5220.0,26520.0
+Cultural,Luxury,,5-Star Hotel,China,Morocco,41.0,7.0,35.0,High,,,7.0,29.0,0.0,1.0,1.0,1.0,0.0,,1862.0,,27723.0
+Culinary,Business,,Airbnb,Brazil,USA,34.0,1.0,19.0,Ultra-High,61.0,Off-Peak,17.0,42.0,8.0,1.0,0.0,1.0,,0.0,3875.0,4083.0,7895.0
+Mountain,Couple,Airplane,5-Star Hotel,Germany,Spain,33.0,,39.0,Middle,85.0,Off-Peak,5.0,,3.0,1.0,0.0,0.0,1.0,200.0,2890.0,9225.0,44839.0
+Religious,Family,Train,Airbnb,Brazil,Greece,13.0,3.0,23.0,Ultra-High,203.0,,18.0,1.0,2.0,,1.0,1.0,,,1625.0,3041.0,36543.0
+Culinary,Luxury,,Resort,Brazil,USA,32.0,7.0,26.0,Middle,110.0,Peak,11.0,6.0,13.0,0.0,1.0,1.0,0.0,150.0,740.0,1231.0,38270.0
+Beach,Educational,Motorcycle,Motel,Brazil,USA,51.0,5.0,22.0,Middle,3.0,Festive,11.0,43.0,,1.0,0.0,0.0,1.0,50.0,1483.0,8600.0,17802.0
+Wellness,Couple,Motorcycle,4-Star Hotel,Australia,Thailand,9.0,6.0,25.0,Ultra-High,61.0,Peak,1.0,25.0,,1.0,1.0,0.0,,300.0,2102.0,7607.0,46833.0
+,,Airplane,Hostel,USA,Morocco,47.0,7.0,52.0,Upper-Middle,354.0,Festive,,58.0,11.0,1.0,0.0,1.0,1.0,300.0,2184.0,4918.0,11174.0
+Culinary,Group Tour,Train,,,Maldives,35.0,6.0,30.0,Ultra-High,223.0,Off-Peak,18.0,20.0,17.0,,1.0,1.0,,100.0,1196.0,2946.0,16531.0
+City,,Car,3-Star Hotel,Germany,,,3.0,,,,Peak,2.0,25.0,14.0,1.0,1.0,,1.0,100.0,436.0,216.0,24865.0
+Beach,Backpacker,Train,Airbnb,UK,UAE,10.0,3.0,69.0,,105.0,,2.0,32.0,2.0,,0.0,1.0,1.0,50.0,,5448.0,39917.0
+Religious,Family,Car,4-Star Hotel,France,,31.0,,38.0,Middle,33.0,Festive,8.0,15.0,9.0,0.0,1.0,1.0,,150.0,1022.0,5093.0,230.0
+Religious,Couple,Car,Motel,Brazil,France,27.0,2.0,28.0,Middle,213.0,Festive,2.0,21.0,19.0,0.0,1.0,1.0,0.0,300.0,2341.0,9985.0,3075.0
+Mountain,Group Tour,Airplane,3-Star Hotel,France,Italy,50.0,4.0,49.0,Upper-Middle,182.0,Peak,2.0,44.0,16.0,,0.0,1.0,0.0,300.0,3553.0,1371.0,45231.0
+Wellness,,,5-Star Hotel,Germany,France,,5.0,29.0,Middle,,Festive,8.0,0.0,17.0,1.0,0.0,0.0,0.0,0.0,4721.0,2659.0,46247.0
+RELIGIOUS,Family,Train,Motel,France,,18.0,5.0,65.0,Middle,271.0,Festive,7.0,24.0,9.0,,1.0,1.0,,50.0,2881.0,8567.0,8129.0
+Beach,Luxury,Bus,5-Star Hotel,China,Greece,7.0,4.0,71.0,Ultra-High,,Off-Peak,11.0,1.0,4.0,0.0,,0.0,0.0,0.0,3355.0,6413.0,13738.0
+Mountain,,Airplane,Hostel,China,Morocco,15.0,1.0,66.0,Upper-Middle,335.0,Peak,11.0,7.0,12.0,0.0,0.0,1.0,0.0,50.0,984.0,2866.0,8536.0
+Wildlife,Solo,Bus,Airbnb,,Thailand,22.0,7.0,60.0,Middle,168.0,Shoulder,15.0,,3.0,1.0,0.0,1.0,0.0,300.0,,6938.0,458530.71556608455
+Historical,Couple,Bus,Hostel,Brazil,USA,41.0,,43.0,High,135.0,Festive,8.0,59.0,1.0,1.0,,1.0,0.0,100.0,,3238.0,36629.0
+Beach,Group Tour,Cruise Ship,,Canada,Spain,,3.0,29.0,Low,159.0,Festive,19.0,36.0,,0.0,1.0,0.0,0.0,0.0,2136.0,6140.0,40905.0
+city,Couple,Car,Resort,Germany,Greece,35.0,3.0,61.0,Upper-Middle,131.0,Shoulder,,34.0,13.0,0.0,0.0,0.0,1.0,150.0,4042.0,5776.0,49414.0
+Culinary,Business,Airplane,,USA,France,5.0,7.0,60.0,Low,115.0,Off-Peak,6.0,5.0,6.0,1.0,0.0,1.0,1.0,300.0,1584.0,6402.0,386893.82704986015
+Cultural,Couple,Train,,Australia,Italy,50.0,3.0,,Ultra-High,248.0,Off-Peak,,32.0,1.0,1.0,0.0,0.0,,,4804.0,5491.0,27546.0
+beach ,Solo,Motorcycle,4-Star Hotel,USA,,1.0,7.0,53.0,Ultra-High,118.0,,9.0,54.0,17.0,0.0,1.0,1.0,0.0,300.0,3616.0,,32714.0
+histrocal,Educational,Bus,Camping,UK,,35.0,5.0,38.0,Middle,157.0,Peak,18.0,59.0,4.0,0.0,1.0,1.0,1.0,300.0,4304.0,7713.0,49594.0
+Wildlife,Backpacker,,Hostel,USA,Japan,35.0,4.0,23.0,,195.0,Shoulder,9.0,11.0,17.0,1.0,,0.0,,0.0,1017.0,9465.0,49570.0
+Beach,Luxury,,Hostel,Germany,Morocco,,6.0,68.0,High,106.0,Off-Peak,6.0,19.0,,0.0,0.0,0.0,0.0,20.0,1916.0,2621.0,41692.0
+Culinary,Couple,Motorcycle,Airbnb,India,USA,32.0,2.0,29.0,Ultra-High,202.0,Festive,14.0,19.0,,,0.0,0.0,0.0,150.0,4439.0,4339.0,37438.0
+RELIGIOUS,Backpacker,Motorcycle,Resort,India,France,50.0,3.0,20.0,Low,129.0,Off-Peak,14.0,49.0,19.0,0.0,1.0,0.0,0.0,20.0,,4294.0,3348.0
+Adventure,Business,,Camping,,,34.0,1.0,,Upper-Middle,274.0,Festive,17.0,25.0,19.0,0.0,0.0,0.0,0.0,100.0,2396.0,6703.0,42313.0
+RELIGIOUS,Backpacker,Airplane,4-Star Hotel,Japan,Greece,,3.0,24.0,Low,72.0,Shoulder,7.0,48.0,12.0,,1.0,0.0,0.0,20.0,472.0,,7943.0
+,Solo,Motorcycle,4-Star Hotel,Australia,Spain,6.0,5.0,54.0,Ultra-High,148.0,Peak,18.0,36.0,4.0,0.0,,,0.0,300.0,1767.0,5142.0,12454.0
+mountain,,Train,Airbnb,India,Greece,9.0,2.0,66.0,,40.0,Shoulder,17.0,31.0,5.0,1.0,1.0,1.0,0.0,200.0,3797.0,,49831.0
+Wildlife,Backpacker,Car,Airbnb,Canada,France,32.0,2.0,51.0,Middle,,Festive,14.0,41.0,,0.0,1.0,0.0,1.0,300.0,3794.0,8556.0,19275.0
+City,Business,,Hostel,China,Greece,37.0,2.0,57.0,Low,2.0,,8.0,24.0,,,1.0,1.0,0.0,50.0,671.0,6554.0,48128.0
+Wildlife,Family,Bus,3-Star Hotel,Canada,Thailand,,5.0,40.0,Low,68.0,Festive,18.0,,11.0,0.0,0.0,1.0,0.0,300.0,1887.0,,6008.0
+Religious,Family,Train,Motel,Canada,France,,3.0,69.0,Middle,61.0,Festive,19.0,42.0,9.0,1.0,0.0,0.0,0.0,20.0,,3532.0,42467.0
+Religious,,Airplane,,USA,USA,40.0,4.0,61.0,Middle,345.0,Festive,14.0,59.0,,0.0,1.0,1.0,0.0,20.0,417.0,1735.0,2788.0
+Mountain,Backpacker,Train,3-Star Hotel,China,Spain,7.0,4.0,38.0,,106.0,Shoulder,1.0,17.0,18.0,1.0,1.0,1.0,0.0,0.0,4044.0,2235.0,25130.0
+City,Business,,3-Star Hotel,Australia,France,55.0,5.0,,Ultra-High,147.0,Festive,15.0,57.0,10.0,1.0,,0.0,,100.0,4250.0,4584.0,29333.0
+Mountain,Luxury,Cruise Ship,5-Star Hotel,France,,19.0,3.0,53.0,Middle,,Shoulder,10.0,52.0,8.0,0.0,0.0,0.0,1.0,150.0,871.0,4116.0,3529.0
+Historical,Business,,Resort,USA,USA,18.0,1.0,67.0,,71.0,Shoulder,4.0,24.0,10.0,1.0,0.0,1.0,1.0,200.0,1197.0,3480.0,24713.0
+Cultural,Family,Car,5-Star Hotel,USA,Maldives,18.0,7.0,63.0,Low,34.0,,3.0,35.0,,0.0,0.0,0.0,1.0,50.0,2677.0,4852.0,30861.0
+Cultural,Couple,Car,5-Star Hotel,Canada,Greece,31.0,6.0,41.0,Ultra-High,236.0,Off-Peak,17.0,,1.0,0.0,1.0,,0.0,0.0,,8953.0,34528.0
+Cultural,Group Tour,Airplane,4-Star Hotel,UK,,35.0,6.0,35.0,Middle,120.0,Shoulder,2.0,13.0,6.0,1.0,1.0,1.0,0.0,0.0,3315.0,3335.0,34366.0
+Cultural,Luxury,Train,Resort,France,UAE,38.0,6.0,33.0,Middle,206.0,Off-Peak,4.0,17.0,5.0,1.0,1.0,0.0,0.0,150.0,3660.0,6558.0,47413.0
+Mountain,Solo,Bus,4-Star Hotel,Australia,Morocco,,1.0,27.0,Ultra-High,269.0,Peak,11.0,48.0,16.0,,0.0,1.0,0.0,,2062.0,3257.0,28044.0
+beach ,Group Tour,Car,Camping,,USA,4.0,,53.0,,90.0,Shoulder,2.0,55.0,1.0,1.0,0.0,1.0,0.0,200.0,,,3059.0
+histrocal,Family,Cruise Ship,Hostel,India,Greece,19.0,1.0,53.0,,231.0,Peak,12.0,35.0,16.0,0.0,1.0,0.0,1.0,50.0,1980.0,4579.0,48221.0
+Wellness,Couple,Airplane,5-Star Hotel,Brazil,USA,52.0,6.0,52.0,Middle,229.0,Shoulder,12.0,30.0,2.0,0.0,1.0,0.0,0.0,200.0,2815.0,2614.0,11022.0
+mountain,Family,Airplane,Resort,Brazil,Italy,,6.0,28.0,Upper-Middle,152.0,Off-Peak,6.0,,8.0,0.0,0.0,0.0,0.0,150.0,,2315.0,405034.8567334891
+Beach,Family,Airplane,3-Star Hotel,Germany,,22.0,3.0,66.0,Ultra-High,,Shoulder,6.0,36.0,13.0,0.0,0.0,0.0,1.0,100.0,154.0,9982.0,42920.0
+City,Luxury,Car,Motel,Germany,Japan,52.0,6.0,47.0,Ultra-High,284.0,Off-Peak,5.0,40.0,0.0,0.0,1.0,1.0,0.0,200.0,1590.0,6169.0,40153.0
+Wellness,,Motorcycle,3-Star Hotel,USA,UAE,24.0,5.0,55.0,Ultra-High,303.0,Festive,12.0,2.0,5.0,0.0,0.0,0.0,0.0,,1162.0,2538.0,14697.0
+Wildlife,Group Tour,Bus,Airbnb,USA,Morocco,45.0,5.0,23.0,Middle,3.0,Peak,10.0,26.0,13.0,,0.0,0.0,0.0,150.0,3526.0,3428.0,14748.0
+,Solo,Motorcycle,Hostel,China,UAE,26.0,6.0,57.0,High,49.0,Peak,1.0,1.0,7.0,0.0,0.0,1.0,,20.0,2045.0,4142.0,31873.0
+Mountain,Family,Motorcycle,Resort,Brazil,Italy,43.0,4.0,19.0,Low,305.0,Peak,8.0,,14.0,1.0,0.0,,1.0,300.0,1861.0,,4678.0
+Religious,Solo,Cruise Ship,,Japan,Japan,30.0,3.0,32.0,High,159.0,Festive,16.0,,16.0,1.0,0.0,0.0,0.0,0.0,4092.0,8283.0,6178.0
+Mountain,Educational,,Resort,USA,Maldives,19.0,2.0,48.0,Upper-Middle,35.0,Festive,5.0,49.0,11.0,0.0,1.0,1.0,0.0,100.0,393.0,761.0,17362.0
+Beach,Luxury,Motorcycle,Camping,India,Maldives,28.0,7.0,73.0,High,117.0,Festive,1.0,13.0,10.0,1.0,1.0,1.0,0.0,50.0,,9474.0,27431.0
+Historical,Backpacker,Cruise Ship,,,Japan,22.0,1.0,24.0,,188.0,Festive,16.0,46.0,6.0,0.0,0.0,1.0,0.0,300.0,2901.0,9087.0,41466.0
+Cultural,Business,Bus,Airbnb,China,,23.0,3.0,20.0,High,101.0,Peak,8.0,,19.0,1.0,0.0,0.0,1.0,100.0,901.0,5439.0,48024.0
+Culinary,Group Tour,Cruise Ship,3-Star Hotel,China,Morocco,16.0,5.0,53.0,Low,94.0,Shoulder,,26.0,2.0,0.0,1.0,,0.0,100.0,1077.0,4651.0,40436.0
+Beach,Educational,Car,Motel,China,,3.0,3.0,25.0,,61.0,Peak,17.0,23.0,17.0,1.0,0.0,,0.0,50.0,,5591.0,12998.0
+Cultural,Group Tour,Car,Camping,Germany,Maldives,7.0,5.0,52.0,,,Festive,10.0,27.0,8.0,0.0,,1.0,0.0,0.0,1467.0,2294.0,8013.0
+Wellness,,Motorcycle,Resort,Germany,Thailand,25.0,6.0,19.0,Upper-Middle,148.0,Peak,18.0,,6.0,0.0,0.0,0.0,0.0,300.0,4956.0,5232.0,24077.0
+Cultural,Solo,Motorcycle,Motel,UK,Morocco,49.0,5.0,,Ultra-High,4.0,Festive,10.0,0.0,17.0,1.0,,0.0,1.0,150.0,2909.0,4056.0,35624.0
+Beach,Solo,Airplane,Airbnb,Germany,Spain,3.0,1.0,54.0,High,,Shoulder,18.0,47.0,14.0,1.0,1.0,,1.0,200.0,,7084.0,45686.0
+City,,Cruise Ship,Motel,Germany,,15.0,3.0,43.0,Upper-Middle,40.0,Festive,9.0,10.0,,0.0,1.0,,0.0,100.0,1203.0,6695.0,11272.0
+Cultural,Backpacker,,Motel,Japan,Thailand,12.0,1.0,34.0,Middle,110.0,,16.0,9.0,,1.0,0.0,0.0,0.0,50.0,3938.0,3415.0,45361.0
+Culinary,,Bus,Airbnb,,Japan,33.0,7.0,44.0,Low,56.0,Peak,5.0,10.0,1.0,0.0,1.0,0.0,0.0,20.0,2462.0,,29491.0
+Cultural,Couple,Train,Airbnb,India,UAE,54.0,6.0,64.0,Ultra-High,201.0,Festive,18.0,17.0,12.0,1.0,0.0,1.0,0.0,,4864.0,9155.0,33449.0
+HISTORICAL,Luxury,Motorcycle,3-Star Hotel,China,Japan,37.0,3.0,44.0,,356.0,Shoulder,2.0,35.0,11.0,1.0,1.0,0.0,0.0,0.0,1958.0,6898.0,9503.0
+Culinary,Group Tour,Car,4-Star Hotel,China,Greece,34.0,4.0,36.0,Low,286.0,Off-Peak,18.0,55.0,6.0,0.0,,0.0,1.0,200.0,1513.0,922.0,34230.0
+Wildlife,Couple,Train,,Canada,Maldives,21.0,4.0,26.0,,,Peak,4.0,49.0,13.0,1.0,1.0,0.0,1.0,100.0,1076.0,,4386.0
+Beach,Group Tour,Airplane,Camping,UK,Italy,14.0,1.0,69.0,Low,113.0,Peak,,,16.0,1.0,0.0,0.0,0.0,200.0,2769.0,1539.0,3209.0
+,Family,,Hostel,France,Greece,,1.0,26.0,,92.0,,17.0,52.0,7.0,0.0,0.0,0.0,0.0,0.0,3327.0,2352.0,32760.0
+Cultural,Business,Cruise Ship,Airbnb,India,USA,,5.0,73.0,Low,248.0,Peak,4.0,10.0,3.0,0.0,0.0,0.0,1.0,50.0,3600.0,3084.0,5297.0
+Wildlife,Business,Train,Hostel,Brazil,Thailand,34.0,4.0,59.0,Low,315.0,Shoulder,2.0,,16.0,1.0,0.0,0.0,0.0,0.0,3189.0,4507.0,10356.0
+Cultural,,Car,Resort,Australia,Morocco,19.0,1.0,73.0,Upper-Middle,284.0,Peak,11.0,12.0,17.0,,1.0,1.0,1.0,150.0,255.0,3605.0,31667.0
+Culinary,Solo,Bus,Camping,Australia,,21.0,3.0,71.0,Middle,250.0,,18.0,31.0,10.0,0.0,0.0,0.0,1.0,100.0,953.0,7295.0,15328.0
+Cultural,Business,Airplane,4-Star Hotel,Australia,Maldives,23.0,,38.0,Middle,62.0,,6.0,42.0,7.0,,0.0,0.0,0.0,300.0,480.0,2515.0,1899.0
+adventure,Solo,Bus,5-Star Hotel,China,Greece,46.0,1.0,65.0,,106.0,Festive,12.0,15.0,13.0,1.0,1.0,0.0,,0.0,4998.0,,9308.0
+,Business,Bus,Airbnb,Australia,Thailand,37.0,2.0,28.0,Upper-Middle,273.0,,17.0,54.0,12.0,1.0,1.0,1.0,1.0,,1850.0,,11399.0
+beach ,Educational,,,Australia,France,,2.0,27.0,Low,,Peak,8.0,22.0,17.0,0.0,0.0,1.0,1.0,,1069.0,3968.0,17359.0
+Religious,,Airplane,Motel,Japan,Greece,47.0,,57.0,Ultra-High,240.0,Festive,1.0,,6.0,1.0,1.0,0.0,0.0,100.0,588.0,4741.0,49259.0
+Adventure,Family,Cruise Ship,Airbnb,France,Thailand,1.0,2.0,29.0,,354.0,Off-Peak,9.0,36.0,2.0,,0.0,1.0,1.0,,3761.0,,4751.0
+Cultural,Backpacker,Bus,Resort,,France,27.0,6.0,66.0,Ultra-High,,Festive,2.0,,3.0,1.0,0.0,1.0,0.0,,3017.0,9657.0,34422.0
+Historical,Business,Train,5-Star Hotel,Canada,UAE,56.0,6.0,31.0,Upper-Middle,25.0,Shoulder,4.0,14.0,7.0,1.0,0.0,,,0.0,1028.0,8957.0,37752.0
+Beach,Backpacker,Cruise Ship,3-Star Hotel,Japan,Japan,,4.0,30.0,Low,91.0,Off-Peak,15.0,38.0,3.0,0.0,1.0,0.0,0.0,100.0,3792.0,2250.0,25111.0
+Cultural,Backpacker,Train,4-Star Hotel,India,UAE,56.0,3.0,40.0,Low,,Festive,,14.0,2.0,0.0,0.0,0.0,1.0,300.0,502.0,5126.0,28988.0
+City,Luxury,Motorcycle,3-Star Hotel,UK,USA,44.0,5.0,67.0,Ultra-High,308.0,Peak,9.0,12.0,,1.0,0.0,1.0,0.0,200.0,155.0,2043.0,25317.0
+Religious,Business,Airplane,Resort,India,Greece,36.0,4.0,52.0,Upper-Middle,296.0,Off-Peak,11.0,46.0,9.0,1.0,1.0,0.0,0.0,150.0,,104.0,18764.0
+Beach,Business,Train,4-Star Hotel,Japan,France,,2.0,67.0,Middle,168.0,Off-Peak,12.0,,19.0,1.0,1.0,1.0,1.0,100.0,2459.0,,8882.0
+Mountain,,Car,Hostel,Japan,Maldives,58.0,,,High,91.0,Festive,,51.0,14.0,0.0,1.0,0.0,1.0,200.0,,4921.0,22476.0
+Mountain,Educational,Airplane,5-Star Hotel,,USA,3.0,3.0,74.0,Middle,,Shoulder,12.0,41.0,5.0,1.0,0.0,1.0,1.0,50.0,1718.0,977.0,41587.0
+,Solo,Motorcycle,4-Star Hotel,China,Maldives,39.0,6.0,62.0,Low,307.0,Shoulder,13.0,28.0,2.0,0.0,0.0,1.0,0.0,,609.0,8262.0,13678.0
+Cultural,Business,Cruise Ship,Hostel,Brazil,,31.0,2.0,36.0,Low,274.0,Off-Peak,10.0,12.0,,1.0,0.0,,0.0,50.0,2818.0,9586.0,6050.0
+Wildlife,Educational,Airplane,Airbnb,Japan,Italy,17.0,5.0,52.0,Upper-Middle,92.0,Peak,9.0,15.0,17.0,0.0,0.0,1.0,1.0,300.0,1323.0,1250.0,12966.0
+,Couple,Train,Hostel,France,,,,49.0,High,72.0,Off-Peak,1.0,21.0,16.0,1.0,0.0,1.0,0.0,50.0,2558.0,3319.0,48706.0
+Wellness,Solo,,4-Star Hotel,Germany,USA,20.0,3.0,59.0,Ultra-High,166.0,Off-Peak,11.0,30.0,3.0,0.0,1.0,0.0,1.0,50.0,,9142.0,21301.0
+Historical,,Bus,,,USA,2.0,5.0,27.0,Low,51.0,Peak,17.0,3.0,15.0,0.0,1.0,1.0,0.0,150.0,4418.0,829.0,42612.0
+Beach,,Motorcycle,Airbnb,India,Maldives,28.0,1.0,73.0,Upper-Middle,59.0,Festive,16.0,16.0,6.0,1.0,,,,150.0,2390.0,2634.0,40315.0
+City,Luxury,Car,Airbnb,USA,Morocco,11.0,6.0,73.0,Ultra-High,197.0,Shoulder,5.0,53.0,10.0,0.0,1.0,0.0,1.0,50.0,3070.0,2094.0,10709.0
+Cultural,,Car,Camping,,France,14.0,2.0,26.0,Low,78.0,Festive,12.0,6.0,18.0,0.0,1.0,1.0,0.0,300.0,939.0,1454.0,16803.0
+Wellness,Backpacker,Cruise Ship,Resort,,Spain,23.0,6.0,51.0,Ultra-High,55.0,Off-Peak,,37.0,6.0,1.0,,1.0,1.0,150.0,3335.0,,26402.0
+religious,Couple,Cruise Ship,4-Star Hotel,India,,52.0,6.0,54.0,Low,226.0,Off-Peak,2.0,11.0,16.0,,0.0,1.0,1.0,20.0,1311.0,9863.0,45311.0
+Wildlife,Solo,Airplane,Resort,France,Thailand,58.0,7.0,55.0,Upper-Middle,4.0,Off-Peak,19.0,50.0,3.0,0.0,0.0,1.0,0.0,100.0,2147.0,7766.0,5719.0
+Culinary,Solo,,Motel,Germany,Thailand,16.0,3.0,18.0,,299.0,,2.0,49.0,1.0,0.0,1.0,1.0,0.0,200.0,218.0,9380.0,15203.0
+,Group Tour,Train,4-Star Hotel,Australia,Maldives,26.0,2.0,43.0,Ultra-High,308.0,Festive,9.0,26.0,14.0,1.0,0.0,1.0,0.0,100.0,483.0,,10281.0
+,Backpacker,,Resort,India,UAE,31.0,7.0,29.0,High,138.0,Off-Peak,9.0,45.0,17.0,1.0,1.0,0.0,0.0,50.0,,5081.0,10959.0
+Mountain,Business,,Resort,,USA,29.0,6.0,26.0,Upper-Middle,295.0,Festive,6.0,42.0,,0.0,0.0,1.0,0.0,200.0,118.0,6036.0,18231.0
+Adventure,Couple,,Hostel,,Morocco,2.0,3.0,59.0,Upper-Middle,74.0,Festive,5.0,10.0,,1.0,1.0,1.0,1.0,50.0,723.0,9690.0,14805.0
+Religious,Couple,Bus,Hostel,Australia,UAE,51.0,2.0,20.0,Ultra-High,53.0,,,47.0,16.0,0.0,1.0,1.0,0.0,50.0,1076.0,5146.0,29002.0
+Wellness,Group Tour,Motorcycle,,India,Thailand,2.0,3.0,38.0,High,108.0,Festive,7.0,54.0,3.0,0.0,1.0,0.0,0.0,,834.0,9303.0,28268.0
+,Luxury,Train,Resort,,Italy,10.0,7.0,27.0,Ultra-High,297.0,Peak,2.0,1.0,16.0,0.0,,1.0,0.0,20.0,272.0,2870.0,24799.0
+,,Airplane,Hostel,Canada,Italy,19.0,,34.0,Middle,,Shoulder,17.0,51.0,,1.0,0.0,1.0,,300.0,4292.0,9000.0,45784.0
+,,Cruise Ship,,Canada,Thailand,21.0,2.0,48.0,High,173.0,Shoulder,16.0,47.0,,1.0,0.0,,0.0,,2968.0,3881.0,29198.0
+Beach,Educational,Cruise Ship,Camping,,,,4.0,37.0,Middle,361.0,Peak,17.0,1.0,11.0,1.0,1.0,1.0,1.0,50.0,3598.0,567.0,47789.0
+beach,Educational,Motorcycle,Hostel,India,Greece,40.0,1.0,68.0,High,293.0,Shoulder,18.0,53.0,14.0,0.0,1.0,0.0,1.0,100.0,109.0,7461.0,39327.0
+Historical,Backpacker,Airplane,5-Star Hotel,UK,Thailand,42.0,6.0,41.0,Upper-Middle,99.0,Shoulder,4.0,11.0,6.0,1.0,0.0,0.0,0.0,100.0,,5453.0,44925.0
+Wellness,,Bus,3-Star Hotel,Japan,France,44.0,4.0,56.0,High,188.0,Peak,,14.0,8.0,,,1.0,0.0,50.0,4163.0,571.0,14688.0
+WILDLIFE,Solo,Cruise Ship,Hostel,Germany,Italy,51.0,2.0,68.0,Middle,305.0,Festive,3.0,34.0,18.0,1.0,,1.0,1.0,20.0,2754.0,,38560.0
+Wellness,Solo,Motorcycle,Airbnb,Brazil,Italy,53.0,4.0,46.0,High,165.0,Off-Peak,11.0,38.0,7.0,1.0,,,0.0,100.0,4654.0,1934.0,6424.0
+Beach,Solo,Car,3-Star Hotel,,Japan,35.0,1.0,68.0,Ultra-High,324.0,,8.0,7.0,14.0,1.0,0.0,1.0,0.0,150.0,4229.0,731.0,9165.0
+Culinary,Luxury,Train,Camping,Australia,,2.0,6.0,56.0,Middle,48.0,Peak,2.0,28.0,16.0,0.0,1.0,0.0,0.0,0.0,1675.0,8426.0,36369.0
+City,Solo,Train,Airbnb,Australia,Morocco,,6.0,66.0,Low,189.0,Off-Peak,1.0,21.0,16.0,1.0,0.0,1.0,1.0,0.0,345.0,4517.0,12152.0
+,Couple,Airplane,,Japan,Thailand,55.0,7.0,61.0,Upper-Middle,187.0,Festive,3.0,9.0,,0.0,,1.0,0.0,100.0,3284.0,3275.0,8617.0
+Historical,Solo,Motorcycle,3-Star Hotel,Japan,Thailand,57.0,3.0,47.0,,93.0,,4.0,54.0,,0.0,1.0,0.0,0.0,20.0,2113.0,,39736.0
+,Group Tour,Bus,3-Star Hotel,India,USA,10.0,3.0,61.0,High,58.0,,4.0,56.0,10.0,0.0,1.0,1.0,,100.0,4884.0,5141.0,22313.0
+,Group Tour,Train,4-Star Hotel,Brazil,Morocco,31.0,,,Middle,88.0,Peak,16.0,59.0,16.0,0.0,0.0,0.0,0.0,150.0,986.0,6730.0,4865.0
+Culinary,Solo,Train,Airbnb,,UAE,16.0,5.0,40.0,Upper-Middle,33.0,Off-Peak,15.0,56.0,6.0,0.0,1.0,0.0,,0.0,238.0,7760.0,37274.0
+Historical,Group Tour,Airplane,Hostel,UK,,56.0,2.0,29.0,High,63.0,Festive,,55.0,7.0,0.0,1.0,1.0,0.0,20.0,1095.0,6284.0,31595.0
+Adventure,Family,Motorcycle,3-Star Hotel,Canada,,38.0,2.0,32.0,Low,297.0,Off-Peak,11.0,41.0,6.0,0.0,1.0,1.0,,100.0,4216.0,2400.0,9893.0
+Wildlife,Group Tour,Cruise Ship,4-Star Hotel,Canada,Morocco,43.0,5.0,,Upper-Middle,213.0,Shoulder,4.0,19.0,18.0,1.0,1.0,,1.0,50.0,2677.0,4178.0,29877.0
+Cultural,Family,,4-Star Hotel,USA,USA,8.0,1.0,36.0,Middle,286.0,Shoulder,16.0,32.0,4.0,0.0,1.0,1.0,0.0,20.0,1414.0,727.0,27481.0
+Adventure,Business,Bus,3-Star Hotel,China,Spain,16.0,5.0,36.0,High,268.0,Shoulder,,6.0,4.0,1.0,1.0,,,0.0,4224.0,5162.0,40081.0
+City,Group Tour,Car,Camping,France,Japan,15.0,3.0,57.0,High,154.0,Festive,9.0,11.0,,1.0,0.0,,1.0,100.0,498.0,1274.0,551.0
+City,Educational,Motorcycle,Motel,Brazil,UAE,,5.0,57.0,Ultra-High,314.0,Festive,7.0,56.0,12.0,1.0,1.0,0.0,0.0,100.0,2123.0,8067.0,49661.0
+Culinary,Solo,Bus,Camping,USA,,21.0,3.0,25.0,High,289.0,Festive,12.0,42.0,15.0,0.0,1.0,0.0,,,1178.0,8303.0,7922.0
+Cultural,Group Tour,Train,Camping,Canada,UAE,,4.0,47.0,Middle,21.0,Shoulder,13.0,35.0,8.0,1.0,1.0,,0.0,150.0,4651.0,5859.0,23909.0
+Mountain,,Bus,3-Star Hotel,France,Thailand,35.0,,53.0,Ultra-High,136.0,Shoulder,15.0,,7.0,0.0,1.0,1.0,1.0,200.0,3264.0,8332.0,33273.0
+Wellness,Business,,Hostel,,Greece,55.0,4.0,67.0,Upper-Middle,117.0,Off-Peak,18.0,19.0,16.0,1.0,1.0,,0.0,20.0,4044.0,588.0,46056.0
+,Luxury,Bus,Motel,Brazil,Japan,58.0,,24.0,Ultra-High,316.0,Festive,13.0,55.0,3.0,0.0,1.0,1.0,0.0,300.0,3948.0,9600.0,33287.0
+Adventure,Couple,Train,3-Star Hotel,USA,France,50.0,,51.0,Middle,176.0,Festive,16.0,12.0,5.0,1.0,0.0,1.0,0.0,300.0,407.0,,45280.0
+CULINARY,Backpacker,Airplane,Resort,France,UAE,30.0,4.0,66.0,Upper-Middle,363.0,Peak,17.0,46.0,8.0,1.0,1.0,1.0,1.0,100.0,2548.0,4172.0,39410.0
+,Educational,Car,Airbnb,Japan,UAE,46.0,5.0,44.0,Upper-Middle,164.0,Peak,9.0,,7.0,1.0,1.0,0.0,0.0,300.0,304.0,2728.0,15416.0
+Culinary,Backpacker,,Resort,Canada,Morocco,58.0,2.0,,,204.0,Festive,13.0,56.0,3.0,0.0,0.0,0.0,0.0,,3307.0,8688.0,14637.0
+CULINARY,Business,Motorcycle,Motel,Australia,UAE,38.0,,21.0,Middle,318.0,Off-Peak,2.0,36.0,11.0,0.0,,1.0,0.0,20.0,119.0,2959.0,98912.79208860449
+Culinary,Solo,Cruise Ship,,,USA,43.0,,21.0,Middle,,Peak,8.0,17.0,15.0,,1.0,1.0,0.0,50.0,2984.0,,2463.0
+,Solo,Car,5-Star Hotel,Brazil,Japan,29.0,6.0,64.0,Ultra-High,233.0,Shoulder,,39.0,7.0,0.0,0.0,,0.0,50.0,881.0,1422.0,35144.0
+WELLNESS,Luxury,Motorcycle,Resort,Canada,Italy,21.0,2.0,35.0,Ultra-High,227.0,Shoulder,14.0,4.0,18.0,0.0,,1.0,1.0,200.0,3354.0,3940.0,12635.0
+Wellness,Backpacker,Car,,France,USA,,1.0,31.0,,268.0,Festive,5.0,,11.0,,,,1.0,100.0,3649.0,2519.0,39100.0
+Wildlife,Educational,Airplane,Hostel,France,UAE,59.0,2.0,73.0,Low,,Off-Peak,10.0,15.0,,1.0,,0.0,0.0,300.0,1063.0,5158.0,27206.0
+Adventure,Educational,Motorcycle,Camping,,Morocco,54.0,4.0,44.0,Middle,,Peak,9.0,45.0,3.0,1.0,1.0,1.0,0.0,100.0,673.0,,23613.0
+Religious,,Cruise Ship,Motel,Germany,Morocco,45.0,5.0,59.0,Upper-Middle,14.0,Peak,7.0,8.0,10.0,1.0,1.0,0.0,0.0,0.0,4652.0,3993.0,23078.0
+City,Family,Airplane,Motel,China,Italy,,5.0,35.0,Middle,164.0,Shoulder,2.0,33.0,10.0,0.0,0.0,,,200.0,3412.0,6671.0,24161.0
+,Group Tour,Bus,,USA,,12.0,2.0,,Upper-Middle,250.0,Festive,12.0,,18.0,0.0,1.0,0.0,0.0,300.0,2063.0,3789.0,26587.0
+Mountain,Group Tour,Car,Resort,Japan,UAE,33.0,1.0,43.0,High,277.0,Festive,15.0,41.0,19.0,,1.0,1.0,0.0,,4385.0,7129.0,23807.0
+CULINARY,Business,Car,Camping,Australia,,5.0,3.0,43.0,Low,238.0,Festive,3.0,27.0,13.0,0.0,1.0,1.0,0.0,20.0,124.0,,23751.0
+City,Backpacker,Cruise Ship,Camping,Japan,Thailand,,7.0,66.0,,229.0,Peak,6.0,42.0,17.0,0.0,0.0,0.0,0.0,20.0,2843.0,7919.0,46067.0
+,Backpacker,Cruise Ship,4-Star Hotel,Canada,Spain,50.0,3.0,44.0,High,113.0,Shoulder,1.0,44.0,1.0,0.0,0.0,0.0,0.0,20.0,2423.0,,10244.0
+Wellness,Backpacker,Airplane,5-Star Hotel,Brazil,USA,15.0,1.0,54.0,Ultra-High,280.0,Festive,2.0,24.0,,1.0,1.0,,1.0,20.0,1469.0,9545.0,25276.0
+Religious,Luxury,Cruise Ship,Airbnb,USA,Thailand,24.0,2.0,65.0,Ultra-High,130.0,Peak,19.0,49.0,19.0,0.0,,0.0,0.0,50.0,2977.0,3419.0,1600.0
+Religious,,Train,5-Star Hotel,India,Morocco,10.0,1.0,66.0,High,144.0,Shoulder,12.0,41.0,1.0,,0.0,1.0,0.0,0.0,1694.0,6556.0,5953.0
+Wildlife,Business,,Hostel,,,,2.0,26.0,Low,,Shoulder,17.0,22.0,3.0,1.0,,0.0,,50.0,3557.0,,47807.0
+ADVENTURE,Couple,Cruise Ship,Motel,Australia,Italy,53.0,,,Ultra-High,51.0,Shoulder,13.0,25.0,6.0,1.0,0.0,1.0,0.0,150.0,1044.0,,35856.0
+Culinary,,Car,Camping,Brazil,UAE,50.0,6.0,46.0,High,86.0,Off-Peak,2.0,55.0,14.0,0.0,0.0,1.0,0.0,200.0,785.0,8158.0,46224.0
+MOUNTAIN,Group Tour,Motorcycle,4-Star Hotel,Brazil,Greece,28.0,7.0,53.0,Middle,351.0,Off-Peak,10.0,11.0,11.0,0.0,0.0,1.0,0.0,300.0,1513.0,3647.0,12017.0
+Beach,Business,,Resort,Australia,Greece,55.0,5.0,,Upper-Middle,,Peak,10.0,49.0,3.0,0.0,0.0,,1.0,300.0,3358.0,,43387.0
+Wildlife,Backpacker,Cruise Ship,5-Star Hotel,Canada,Maldives,1.0,1.0,37.0,Low,,,7.0,58.0,2.0,0.0,1.0,0.0,0.0,,,4624.0,24027.0
+WILDLIFE,Family,Motorcycle,Hostel,India,UAE,35.0,1.0,26.0,Low,63.0,Festive,19.0,0.0,12.0,1.0,1.0,,0.0,0.0,4620.0,7166.0,14080.0
+Wildlife,Group Tour,Motorcycle,Hostel,China,USA,48.0,6.0,27.0,Upper-Middle,330.0,Festive,4.0,1.0,,1.0,0.0,,0.0,20.0,2118.0,5695.0,17612.0
+Beach,Solo,Cruise Ship,Camping,USA,,17.0,2.0,65.0,,14.0,Peak,19.0,45.0,12.0,0.0,0.0,1.0,0.0,300.0,733.0,7501.0,33644.0
+Adventure,Luxury,Motorcycle,Resort,,Italy,33.0,3.0,35.0,Middle,,Shoulder,12.0,35.0,13.0,0.0,1.0,0.0,0.0,100.0,454.0,1790.0,49830.0
+ADVENTURE,Couple,Car,,,Spain,33.0,1.0,24.0,Middle,324.0,Festive,7.0,3.0,8.0,1.0,,0.0,1.0,20.0,2245.0,6039.0,6914.0
+RELIGIOUS,,Airplane,4-Star Hotel,UK,France,42.0,,,Upper-Middle,362.0,Shoulder,13.0,25.0,14.0,1.0,1.0,1.0,1.0,100.0,4299.0,9728.0,7998.0
+Cultural,Luxury,Train,Camping,Canada,France,45.0,4.0,69.0,,154.0,Shoulder,,12.0,6.0,1.0,1.0,1.0,,50.0,4335.0,,15921.0
+Historical,Solo,Car,Resort,Brazil,Thailand,52.0,2.0,18.0,Low,339.0,Off-Peak,2.0,0.0,15.0,,1.0,0.0,0.0,200.0,,150.0,38210.0
+religious,Couple,Airplane,Hostel,India,Maldives,20.0,4.0,24.0,Middle,277.0,Peak,2.0,52.0,19.0,1.0,1.0,0.0,0.0,300.0,,8626.0,19611.0
+,Educational,Airplane,Hostel,USA,Italy,10.0,5.0,66.0,Low,284.0,Peak,1.0,43.0,14.0,0.0,0.0,,0.0,150.0,2991.0,7486.0,37125.0
+mountain,Backpacker,Train,3-Star Hotel,Australia,Thailand,18.0,5.0,46.0,Upper-Middle,260.0,Shoulder,8.0,3.0,13.0,1.0,,0.0,0.0,300.0,2483.0,68.0,32679.0
+Historical,Family,Car,4-Star Hotel,India,Maldives,22.0,5.0,55.0,Upper-Middle,108.0,Festive,,52.0,,1.0,0.0,0.0,1.0,200.0,3548.0,3928.0,26561.0
+Wildlife,Solo,Car,3-Star Hotel,,Maldives,49.0,2.0,48.0,Ultra-High,56.0,Off-Peak,7.0,47.0,16.0,1.0,0.0,,,,,9290.0,22860.0
+City,Business,Cruise Ship,Hostel,France,France,59.0,7.0,62.0,Middle,98.0,,16.0,48.0,4.0,0.0,1.0,1.0,,300.0,529.0,730.0,15540.0
+City,Business,Train,Resort,India,Thailand,40.0,3.0,54.0,Ultra-High,,Off-Peak,,51.0,10.0,1.0,1.0,1.0,0.0,200.0,920.0,,2760.0
+Mountain,Backpacker,Cruise Ship,4-Star Hotel,UK,Morocco,,7.0,,Upper-Middle,86.0,Festive,12.0,44.0,6.0,0.0,,,0.0,200.0,879.0,2326.0,34813.0
+Wildlife,Business,Airplane,Hostel,Canada,UAE,1.0,7.0,57.0,Middle,58.0,Festive,6.0,46.0,19.0,1.0,,,0.0,300.0,862.0,3692.0,326331.3996582044
+WILDLIFE,Backpacker,Car,5-Star Hotel,,Morocco,,7.0,41.0,Ultra-High,210.0,Peak,2.0,21.0,13.0,1.0,,1.0,0.0,200.0,1206.0,6860.0,19583.0
+City,Educational,,4-Star Hotel,,Italy,37.0,2.0,,Low,,Festive,5.0,21.0,4.0,0.0,0.0,1.0,0.0,300.0,847.0,5209.0,30368.0
+,Solo,,Motel,India,Thailand,23.0,1.0,64.0,Low,0.0,Shoulder,12.0,26.0,17.0,0.0,0.0,0.0,0.0,300.0,2252.0,7119.0,31752.0
+Culinary,Luxury,Cruise Ship,Airbnb,Germany,Japan,19.0,6.0,67.0,Middle,101.0,Shoulder,,42.0,12.0,0.0,,1.0,1.0,50.0,578.0,5539.0,15869.0
+Culinary,Family,Train,Airbnb,Canada,Spain,28.0,7.0,37.0,Middle,21.0,Peak,8.0,16.0,1.0,0.0,0.0,1.0,0.0,300.0,801.0,1586.0,47583.0
+Historical,Backpacker,Cruise Ship,Camping,UK,Maldives,,7.0,65.0,Upper-Middle,,Shoulder,16.0,13.0,,,1.0,1.0,0.0,200.0,1211.0,5387.0,34941.0
+,Business,Bus,3-Star Hotel,Germany,Thailand,14.0,1.0,71.0,,255.0,Shoulder,7.0,12.0,17.0,0.0,1.0,1.0,0.0,,3492.0,5013.0,19004.0
+Religious,Couple,Airplane,,India,Greece,13.0,6.0,28.0,Ultra-High,,Festive,3.0,44.0,5.0,1.0,0.0,1.0,0.0,100.0,,7387.0,14160.0
+City,Backpacker,Motorcycle,Hostel,Japan,Morocco,44.0,4.0,35.0,,324.0,Off-Peak,11.0,12.0,,1.0,1.0,0.0,1.0,50.0,1762.0,5957.0,21251.0
+Beach,,Cruise Ship,,USA,USA,7.0,6.0,24.0,Middle,132.0,Festive,14.0,22.0,2.0,1.0,0.0,1.0,,100.0,4506.0,1468.0,26390.0
+Adventure,Backpacker,Airplane,5-Star Hotel,UK,Italy,21.0,5.0,54.0,Low,223.0,Festive,2.0,56.0,19.0,0.0,1.0,1.0,,150.0,670.0,1455.0,39249.0
+RELIGIOUS,Family,Airplane,Resort,France,UAE,49.0,,63.0,High,153.0,Off-Peak,14.0,0.0,2.0,0.0,0.0,1.0,0.0,100.0,1971.0,8893.0,25786.0
+Beach,Educational,Car,,Brazil,Japan,45.0,1.0,74.0,Low,,Shoulder,10.0,5.0,12.0,0.0,0.0,0.0,1.0,50.0,3087.0,,20964.0
+culinary ,Family,Cruise Ship,Resort,UK,Japan,36.0,4.0,37.0,Low,300.0,Off-Peak,,23.0,13.0,1.0,1.0,0.0,0.0,0.0,923.0,7509.0,8116.0
+Beach,Luxury,Train,,Japan,France,23.0,4.0,34.0,Ultra-High,8.0,Off-Peak,16.0,13.0,6.0,1.0,0.0,0.0,0.0,300.0,4813.0,7045.0,23028.0
+Cultural,Solo,Motorcycle,Camping,Australia,Japan,28.0,1.0,74.0,Middle,88.0,,18.0,10.0,11.0,1.0,0.0,1.0,0.0,,3160.0,,35939.0
+Historical,Business,Airplane,4-Star Hotel,India,Japan,18.0,5.0,57.0,,353.0,Off-Peak,19.0,,14.0,1.0,0.0,0.0,1.0,50.0,3182.0,2779.0,44442.0
+Mountain,Business,,Hostel,,Maldives,46.0,7.0,30.0,Ultra-High,240.0,Peak,3.0,26.0,,0.0,1.0,1.0,0.0,0.0,2449.0,2637.0,34263.0
+,Luxury,Airplane,4-Star Hotel,,Greece,12.0,,28.0,Low,253.0,Off-Peak,13.0,47.0,4.0,,0.0,0.0,,200.0,926.0,,28436.0
+Beach,Backpacker,Cruise Ship,Resort,India,Thailand,,4.0,26.0,Upper-Middle,169.0,Peak,12.0,28.0,4.0,1.0,1.0,0.0,,100.0,881.0,,12720.0
+Mountain,Solo,Airplane,4-Star Hotel,Germany,,31.0,,,High,116.0,Off-Peak,3.0,35.0,17.0,1.0,1.0,1.0,1.0,50.0,4092.0,9529.0,15465.0
+MOUNTAIN,Educational,,Resort,Germany,UAE,,1.0,35.0,Middle,255.0,,8.0,41.0,4.0,1.0,0.0,,,200.0,4580.0,3412.0,42951.0
+,Family,Cruise Ship,3-Star Hotel,China,France,34.0,6.0,18.0,Low,208.0,Festive,11.0,3.0,15.0,0.0,0.0,0.0,1.0,300.0,4122.0,6297.0,4552.0
+Mountain,Backpacker,Airplane,Hostel,,Greece,9.0,6.0,25.0,,159.0,Off-Peak,11.0,35.0,15.0,0.0,1.0,1.0,1.0,20.0,4507.0,288.0,40340.0
+Wildlife,Backpacker,Car,,UK,Maldives,41.0,1.0,53.0,Low,214.0,Festive,10.0,15.0,4.0,0.0,1.0,1.0,1.0,300.0,1034.0,7045.0,12398.0
+,,Train,Hostel,Brazil,Greece,,3.0,71.0,Middle,201.0,Off-Peak,8.0,3.0,5.0,0.0,1.0,0.0,0.0,150.0,,2230.0,23496.0
+Historical,Backpacker,,4-Star Hotel,Canada,Morocco,,3.0,73.0,Middle,209.0,Peak,10.0,22.0,,,0.0,0.0,1.0,50.0,4227.0,668.0,9499.0
+Religious,,Motorcycle,4-Star Hotel,Australia,Morocco,11.0,2.0,59.0,Ultra-High,351.0,Festive,5.0,12.0,4.0,1.0,0.0,1.0,0.0,100.0,4421.0,9707.0,43980.0
+Mountain,Couple,Cruise Ship,Camping,USA,Japan,22.0,1.0,35.0,Upper-Middle,185.0,Shoulder,15.0,,8.0,1.0,0.0,0.0,1.0,50.0,3457.0,9492.0,17436.0
+Cultural,Solo,Cruise Ship,4-Star Hotel,France,Italy,26.0,,46.0,Middle,238.0,Festive,18.0,54.0,13.0,0.0,1.0,1.0,0.0,20.0,3724.0,5554.0,28023.0
+,Educational,Bus,Camping,Brazil,Japan,40.0,2.0,50.0,Low,194.0,Peak,14.0,,,0.0,,0.0,0.0,,1314.0,3587.0,7184.0
+Wellness,,Cruise Ship,5-Star Hotel,USA,Spain,40.0,3.0,34.0,,356.0,Shoulder,12.0,42.0,17.0,1.0,,1.0,0.0,0.0,280.0,8152.0,36255.0
+Mountain,,Bus,Camping,France,,54.0,1.0,51.0,Middle,275.0,Festive,14.0,12.0,6.0,1.0,,1.0,0.0,200.0,522.0,2128.0,47519.0
+Wildlife,Couple,Cruise Ship,Hostel,,Spain,3.0,7.0,,Ultra-High,330.0,Shoulder,18.0,17.0,2.0,0.0,1.0,,1.0,300.0,3877.0,,20608.0
+,Family,Bus,,Canada,Greece,17.0,1.0,,Ultra-High,249.0,,12.0,,4.0,1.0,0.0,0.0,0.0,50.0,,7224.0,13772.0
+,Business,,Camping,UK,Morocco,47.0,3.0,30.0,,302.0,Off-Peak,8.0,21.0,2.0,1.0,0.0,0.0,1.0,150.0,1842.0,4155.0,17379.0
+wildlife,Educational,Cruise Ship,4-Star Hotel,Brazil,Spain,37.0,3.0,36.0,Low,101.0,Peak,17.0,16.0,10.0,,1.0,0.0,,200.0,3403.0,7360.0,40282.0
+Beach,Couple,Motorcycle,Hostel,Brazil,USA,27.0,2.0,34.0,Low,58.0,Peak,5.0,30.0,12.0,1.0,0.0,0.0,,,1854.0,6411.0,16307.0
+Wildlife,Backpacker,Airplane,4-Star Hotel,Germany,Spain,17.0,,63.0,Low,144.0,Festive,12.0,40.0,16.0,1.0,1.0,1.0,0.0,,3818.0,,24131.0
+Beach,Family,Bus,3-Star Hotel,USA,Japan,46.0,1.0,,,312.0,Shoulder,,44.0,6.0,1.0,1.0,0.0,0.0,300.0,953.0,,24821.0
+Religious,,Cruise Ship,Airbnb,USA,Japan,20.0,5.0,,Low,68.0,Off-Peak,7.0,6.0,18.0,0.0,0.0,0.0,,150.0,3594.0,220.0,20713.568296923637
+Beach,Educational,Airplane,5-Star Hotel,UK,Italy,21.0,6.0,44.0,High,151.0,,6.0,8.0,8.0,0.0,1.0,1.0,0.0,300.0,2058.0,5976.0,44373.0
+,,Train,4-Star Hotel,,Spain,,5.0,57.0,Upper-Middle,178.0,Peak,19.0,45.0,3.0,1.0,0.0,0.0,1.0,20.0,,3292.0,37731.0
+,Business,Airplane,4-Star Hotel,USA,France,36.0,2.0,,Upper-Middle,150.0,,7.0,1.0,,0.0,0.0,1.0,1.0,200.0,3751.0,1994.0,22778.0
+Religious,Luxury,Airplane,Airbnb,,,6.0,6.0,19.0,Upper-Middle,114.0,Peak,6.0,33.0,6.0,,1.0,0.0,0.0,100.0,4959.0,1971.0,29290.0
+Culinary,,Airplane,5-Star Hotel,,Thailand,,5.0,,Middle,267.0,,4.0,13.0,12.0,,1.0,0.0,0.0,100.0,4734.0,3552.0,10497.0
+Beach,Business,Airplane,Camping,China,Greece,52.0,6.0,72.0,High,22.0,Off-Peak,16.0,25.0,12.0,1.0,0.0,0.0,,150.0,2993.0,386.0,20849.0
+Mountain,,Cruise Ship,Camping,UK,,,5.0,73.0,Upper-Middle,151.0,Peak,19.0,27.0,13.0,1.0,0.0,0.0,,20.0,1970.0,6011.0,14943.0
+City,,Cruise Ship,,China,France,39.0,6.0,50.0,Middle,145.0,,2.0,21.0,1.0,0.0,0.0,1.0,0.0,150.0,3626.0,9751.0,19213.0
+Wellness,Group Tour,Cruise Ship,,Australia,France,31.0,3.0,44.0,Upper-Middle,93.0,Off-Peak,18.0,59.0,3.0,0.0,1.0,0.0,1.0,,3725.0,9734.0,17128.0
+City,Backpacker,,4-Star Hotel,Germany,,23.0,1.0,41.0,Ultra-High,,Off-Peak,15.0,15.0,,1.0,0.0,1.0,0.0,150.0,1337.0,2711.0,41143.0
+,Luxury,Motorcycle,5-Star Hotel,UK,,13.0,3.0,28.0,High,167.0,Shoulder,17.0,17.0,11.0,1.0,,1.0,0.0,200.0,798.0,8081.0,6138.0
+City,Solo,Motorcycle,Resort,Australia,France,1.0,2.0,47.0,Upper-Middle,337.0,Off-Peak,5.0,0.0,8.0,1.0,0.0,1.0,,20.0,576.0,,10511.0
+Culinary,,Cruise Ship,,Canada,USA,4.0,1.0,61.0,High,174.0,Off-Peak,6.0,49.0,,1.0,0.0,1.0,1.0,20.0,765.0,6548.0,28209.0
+,Luxury,Car,Resort,France,USA,35.0,1.0,24.0,Middle,172.0,,18.0,57.0,16.0,1.0,1.0,,0.0,150.0,2651.0,4121.0,44796.0
+,Solo,Bus,Airbnb,China,,31.0,,67.0,Ultra-High,,Peak,9.0,29.0,13.0,1.0,1.0,1.0,0.0,300.0,264.0,8760.0,324215.2980633413
+Cultural,Educational,Motorcycle,Camping,India,Japan,,3.0,63.0,Upper-Middle,92.0,Off-Peak,16.0,24.0,7.0,0.0,1.0,0.0,0.0,150.0,,3969.0,39129.0
+Religious,Solo,Bus,Airbnb,Australia,Japan,49.0,1.0,38.0,Ultra-High,,Peak,17.0,16.0,15.0,0.0,1.0,0.0,,0.0,257.0,5348.0,47643.0
+Beach,Solo,Cruise Ship,3-Star Hotel,UK,,33.0,7.0,21.0,Upper-Middle,289.0,Off-Peak,14.0,40.0,13.0,1.0,0.0,1.0,,200.0,324.0,655.0,44126.0
+Wildlife,Group Tour,Train,Resort,Canada,Thailand,51.0,6.0,67.0,Ultra-High,261.0,,18.0,25.0,,0.0,,0.0,0.0,100.0,1009.0,4830.0,42400.0
+Cultural,Backpacker,Car,3-Star Hotel,Canada,Japan,22.0,3.0,52.0,Ultra-High,81.0,,13.0,11.0,16.0,,0.0,0.0,1.0,150.0,444.0,9876.0,44193.0
+Wellness,Solo,Cruise Ship,,Germany,Thailand,22.0,4.0,51.0,Low,230.0,,10.0,55.0,,1.0,0.0,0.0,0.0,100.0,,6258.0,23893.0
+Mountain,Educational,Airplane,Camping,,Thailand,35.0,6.0,32.0,Middle,136.0,Peak,,49.0,1.0,0.0,0.0,,0.0,20.0,557.0,2284.0,32600.0
+,Business,Motorcycle,Motel,Brazil,France,32.0,,24.0,Middle,152.0,Peak,11.0,33.0,19.0,1.0,0.0,1.0,,150.0,789.0,5890.0,7178.0
+,Solo,Cruise Ship,5-Star Hotel,Canada,Maldives,47.0,1.0,50.0,Low,330.0,Peak,13.0,16.0,19.0,1.0,1.0,0.0,0.0,300.0,3442.0,5995.0,20481.0
+Mountain,Business,Motorcycle,Airbnb,India,UAE,59.0,,43.0,Middle,78.0,,16.0,58.0,,0.0,1.0,1.0,1.0,20.0,2488.0,1135.0,42977.0
+Culinary,Solo,Motorcycle,Airbnb,Canada,Morocco,,4.0,62.0,Ultra-High,,Shoulder,13.0,16.0,12.0,0.0,0.0,1.0,0.0,,1122.0,5654.0,46564.0
+ADVENTURE,Group Tour,Car,Motel,Canada,,38.0,7.0,51.0,High,360.0,Shoulder,11.0,17.0,3.0,0.0,1.0,,0.0,50.0,170.0,9171.0,47897.0
+,Educational,Train,,Brazil,UAE,58.0,4.0,29.0,,,,10.0,,14.0,1.0,,0.0,1.0,0.0,3646.0,7537.0,21709.0
+Adventure,Solo,Car,Hostel,Australia,Japan,5.0,4.0,,,285.0,Off-Peak,16.0,37.0,8.0,0.0,,1.0,1.0,150.0,,5448.0,44193.0
+Mountain,Family,Airplane,,,Morocco,50.0,7.0,49.0,Middle,183.0,Shoulder,7.0,50.0,11.0,0.0,0.0,0.0,0.0,0.0,611.0,7635.0,1920.0
+Culinary,Solo,Cruise Ship,5-Star Hotel,Brazil,,24.0,3.0,25.0,High,216.0,Off-Peak,9.0,53.0,15.0,0.0,0.0,0.0,1.0,20.0,399.0,2295.0,5938.0
+,Luxury,Airplane,,Japan,,26.0,1.0,39.0,Middle,80.0,Peak,2.0,7.0,9.0,1.0,1.0,0.0,0.0,150.0,1115.0,5048.0,18785.0
+Beach,Solo,Train,Hostel,Brazil,Italy,17.0,3.0,61.0,High,335.0,Peak,,39.0,18.0,0.0,0.0,0.0,,200.0,1778.0,2897.0,43945.0
+Wellness,Business,Car,4-Star Hotel,,Thailand,48.0,6.0,44.0,Ultra-High,133.0,Festive,6.0,13.0,3.0,1.0,0.0,0.0,1.0,100.0,4625.0,,7862.0
+Wildlife,,Airplane,Resort,,Spain,8.0,5.0,52.0,Upper-Middle,21.0,Shoulder,2.0,7.0,17.0,0.0,1.0,1.0,1.0,150.0,3463.0,9248.0,42198.0
+City,Luxury,,Airbnb,Brazil,France,37.0,6.0,68.0,,301.0,Off-Peak,3.0,37.0,7.0,0.0,0.0,1.0,0.0,150.0,3667.0,1884.0,37109.0
+Historical,Couple,Cruise Ship,5-Star Hotel,Germany,Spain,5.0,6.0,25.0,High,212.0,Peak,6.0,4.0,19.0,1.0,1.0,,0.0,50.0,4753.0,3919.0,33716.0
+histrocal,Backpacker,Airplane,Resort,India,Maldives,19.0,2.0,39.0,Middle,350.0,Festive,5.0,52.0,3.0,0.0,0.0,1.0,0.0,300.0,4994.0,558.0,17353.0
+Wildlife,Couple,Airplane,Resort,UK,Italy,31.0,2.0,32.0,Upper-Middle,269.0,Shoulder,13.0,,18.0,1.0,0.0,0.0,0.0,0.0,,5032.0,5406.0
+Beach,Family,Train,4-Star Hotel,China,Italy,33.0,1.0,68.0,Middle,7.0,,4.0,,13.0,1.0,0.0,,1.0,,3666.0,7591.0,12030.0
+Mountain,Couple,Cruise Ship,Airbnb,Germany,Italy,7.0,6.0,35.0,Upper-Middle,,Peak,18.0,6.0,0.0,1.0,0.0,1.0,0.0,200.0,4282.0,4339.0,8649.0
+Culinary,Backpacker,Cruise Ship,Resort,UK,USA,13.0,5.0,62.0,Ultra-High,259.0,Off-Peak,10.0,2.0,6.0,1.0,1.0,1.0,1.0,50.0,1029.0,1005.0,14482.0
+Religious,Backpacker,Car,3-Star Hotel,USA,Spain,35.0,4.0,,Ultra-High,141.0,Shoulder,9.0,48.0,,0.0,1.0,0.0,0.0,50.0,4689.0,312.0,44472.0
+Wildlife,,Motorcycle,5-Star Hotel,Australia,Greece,40.0,,25.0,,27.0,Festive,11.0,2.0,1.0,0.0,1.0,1.0,1.0,,,4363.0,22370.0
+Wellness,Educational,Car,4-Star Hotel,Japan,France,56.0,2.0,39.0,Low,,Festive,13.0,19.0,19.0,1.0,1.0,1.0,0.0,,692.0,8023.0,28206.0
+City,Group Tour,Train,Airbnb,Japan,France,,7.0,58.0,Middle,,Festive,7.0,17.0,8.0,1.0,1.0,0.0,1.0,20.0,4073.0,671.0,37748.0
+Culinary,,Motorcycle,5-Star Hotel,UK,,9.0,2.0,40.0,,68.0,,5.0,0.0,4.0,0.0,1.0,0.0,1.0,20.0,1455.0,4885.0,26615.0
+Religious,Educational,Bus,3-Star Hotel,India,Greece,21.0,4.0,,,,Peak,15.0,27.0,19.0,0.0,1.0,1.0,0.0,150.0,488.0,8982.0,40969.0
+Cultural,Couple,Motorcycle,5-Star Hotel,China,Italy,38.0,5.0,64.0,,52.0,Shoulder,9.0,30.0,,0.0,,0.0,0.0,150.0,,,25618.0
+Religious,Couple,Bus,Motel,Australia,Maldives,59.0,,19.0,Middle,218.0,Off-Peak,11.0,51.0,16.0,0.0,1.0,1.0,0.0,0.0,,5837.0,40461.0
+Wildlife,Luxury,Cruise Ship,3-Star Hotel,China,Italy,46.0,5.0,68.0,Ultra-High,246.0,Festive,8.0,6.0,5.0,0.0,0.0,1.0,0.0,50.0,1075.0,6791.0,41523.0
+,Solo,Cruise Ship,,UK,Greece,14.0,1.0,30.0,Low,101.0,Peak,12.0,58.0,,0.0,0.0,0.0,,150.0,4626.0,3350.0,25134.0
+Beach,Educational,Car,,Brazil,Thailand,2.0,3.0,,Low,349.0,Peak,15.0,47.0,17.0,1.0,0.0,,0.0,300.0,2863.0,4165.0,32202.0
+Historical,Group Tour,Car,Airbnb,France,Morocco,23.0,7.0,25.0,Ultra-High,174.0,Festive,13.0,37.0,17.0,0.0,1.0,0.0,0.0,,3271.0,4362.0,14933.0
+city,Business,Train,4-Star Hotel,UK,Morocco,49.0,3.0,28.0,,53.0,Festive,11.0,50.0,16.0,0.0,0.0,0.0,,0.0,2325.0,2346.0,70689.08769346158
+Mountain,Couple,Motorcycle,,USA,Greece,50.0,5.0,49.0,Ultra-High,245.0,Peak,16.0,42.0,1.0,1.0,1.0,1.0,1.0,150.0,517.0,2976.0,44933.0
+Wellness,Educational,Cruise Ship,4-Star Hotel,Australia,Maldives,41.0,5.0,30.0,,72.0,,,55.0,0.0,1.0,0.0,1.0,0.0,50.0,2995.0,4530.0,24009.0
+Wellness,Educational,Cruise Ship,Hostel,Brazil,Japan,54.0,7.0,,Low,,,17.0,10.0,,1.0,0.0,0.0,0.0,50.0,4944.0,4969.0,30392.0
+,Business,Cruise Ship,Airbnb,USA,Greece,14.0,3.0,41.0,High,170.0,Peak,12.0,,7.0,1.0,0.0,0.0,0.0,100.0,1860.0,,30346.0
+Historical,Business,Motorcycle,Resort,UK,Thailand,34.0,4.0,41.0,,202.0,,16.0,15.0,11.0,1.0,0.0,1.0,0.0,50.0,,,8239.0
+City,Group Tour,Car,5-Star Hotel,India,Morocco,33.0,5.0,42.0,High,224.0,Shoulder,17.0,,,0.0,1.0,1.0,0.0,100.0,1348.0,522.0,22928.647528568836
